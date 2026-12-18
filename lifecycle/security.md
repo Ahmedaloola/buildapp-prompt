@@ -120,3 +120,19 @@ In {project name}, when signing in through an external provider (Google, Apple, 
 ## Request body size limits — [shared | detailed | free]
 
 In the {project name} API server, enforce a strict cap on JSON request body size (such as 100KB–1MB for normal routes) and on uploads before parsing them into memory, returning `HTTP 413 Payload Too Large` for anything over the limit, to prevent memory-exhaustion DoS. Source: Gemini batch 08.
+
+## OAuth 2.0 with PKCE and exact callback matching — [shared | easy | free]
+
+In {project name} OAuth sign-in, always use PKCE (for web and mobile alike), bind every request to a random `state` value verified on return to prevent CSRF, and configure redirect URIs with exact full matching and no wildcards (`*`). Source: Gemini batch 09.
+
+## JWT verification hardening — [shared | detailed | free]
+
+On the {project name} server, never accept `alg: none` or trust the algorithm named inside the token. Pin the expected algorithm in code (such as `RS256` or `EdDSA` for asymmetric keys) and always verify `iss`, `aud`, `exp`, and `nbf` before granting any permission. Source: Gemini batch 09.
+
+## Never publish sensitive or metadata files — [shared | easy | free]
+
+Before launching the {project name} site or API, verify that `.git/`, `.env`, backup files (`.sql`/`.zip`/`.bak`), and production source maps (`.map`) are not reachable through the browser, since they expose source structure and internal configuration. Source: Gemini batch 09.
+
+## Team RBAC and never losing the last owner — [shared | detailed | free]
+
+In {project name} team or group accounts, define explicit limited roles (such as `owner`, `admin`, `member`, `viewer`) with permissions written on the server, and prevent deleting or demoting the last `owner` before ownership is formally transferred to another member. Source: Gemini batch 09.

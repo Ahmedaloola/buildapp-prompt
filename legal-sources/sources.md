@@ -16,3 +16,7 @@
 ## التحقق
 
 - آخر تحقق من الروابط: [TEXT_HERE: التاريخ]
+
+## Saudi e-commerce compliance — [shared | detailed | free]
+
+If {project name} is an online store or sells goods or services inside Saudi Arabia, review the official Ministry of Commerce compliance checklist, the executive regulation of the E-Commerce Law, and the cybersecurity guidance for e-commerce service providers: clear merchant and registration details, invoices, exchange and return policy, and transparent pricing and costs before payment. Source: Gemini batch 09; Saudi Ministry of Commerce — https://mc.gov.sa/ar/ECC/pages/default.aspx

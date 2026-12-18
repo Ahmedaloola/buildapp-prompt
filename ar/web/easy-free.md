@@ -56,3 +56,9 @@
 - **الهدف:** مديرو كلمات المرور يعبئون بأمان والمستخدم لا يُمنع من اللصق.
 - **البرومبت:** في نماذج الحساب داخل موقع {اسم المشروع}، أضف سمات `autocomplete` القياسية (`email` و`username` و`current-password` و`new-password` و`one-time-code`) لمساعدة مديري كلمات المرور والمتصفحات على التعبئة الآمنة، ولا تحظر لصق كلمة المرور (`onPaste`) في حقول الدخول.
 - **المصدر:** دفعة Gemini الثامنة.
+
+### حماية الموارد الخاصة عبر Cross-Origin-Resource-Policy — [web | سهل | مجاني]
+
+- **الهدف:** منع المواقع الخارجية من تحميل مواردك الحساسة في وضع `no-cors`.
+- **النص:** في استجابات API والملفات الخاصة داخل موقع {اسم المشروع} أرسل ترويسة `Cross-Origin-Resource-Policy: same-origin`، أو `same-site` فقط للموارد المشتركة بين نطاقاتك الفرعية، لتقليل مخاطر هجمات التسرب عبر المتصفح XS-Leaks/XSSI.
+- **المصدر:** دفعة Gemini التاسعة؛ MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Resource-Policy

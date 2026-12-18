@@ -62,3 +62,9 @@
 - **Goal:** balances, personal data, and verification codes never show in the system app-switcher snapshot.
 - **Prompt:** On {project name} iOS screens showing financial balances, personal data, or verification codes, show a blur layer or neutral logo when the app becomes inactive (`scenePhase == .inactive` or `.background`) so sensitive data never appears in the snapshot the system saves for the app switcher.
 - **Source:** Gemini batch 08.
+
+### Native iOS back gesture and unsaved changes — [apple | easy | free]
+
+- **Goal:** users keep the edge-swipe back gesture and only get warned when work would be lost.
+- **Prompt:** In {project name} on iOS, preserve the edge-swipe back gesture (`interactivePopGestureRecognizer`) and never disable it without cause. Ask for light confirmation only when closing a form with unsaved changes, instead of blocking exit entirely.
+- **Source:** Gemini batch 09.

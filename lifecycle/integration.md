@@ -56,3 +56,7 @@ Connect {project name} production to crash tracking and instant alerts (such as 
 ## Per-user quota ledger for variable-cost features — [shared | detailed | paid]
 
 When {project name} runs variable-cost features (AI calls, file conversion, SMS, maps), keep a quota ledger in the database that actually debits the balance on the server before executing the request and refunds the remainder on failure, with daily and monthly caps per account and per API key. Source: Gemini batch 08.
+
+## Outbound email authentication (SPF / DKIM / DMARC) — [shared | detailed | paid]
+
+Before sending verification, invoice, or notification mail from the {project name} domain, configure the official DNS records: `SPF` naming authorized servers, `DKIM` cryptographically signing messages, and `DMARC` starting in monitoring then moving to quarantine/reject, protecting users from impersonation and keeping mail out of spam. Source: Gemini batch 09.

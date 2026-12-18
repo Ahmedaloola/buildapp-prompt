@@ -64,3 +64,7 @@ Design {project name} error responses in one fixed shape across every endpoint: 
 ## Strip debug logs from production builds — [shared | easy | free]
 
 Configure the {project name} build to remove or disable development `console.log`, `print`, and `Log.d` statements in production builds, and never print tokens, auth responses, or personal data even in shared development environments. Source: Gemini batch 08.
+
+## Clear API versions and unified field naming — [shared | easy | free]
+
+In the {project name} API, prefix every route with a clear version (`/v1/...`), unify field naming across all responses (`snake_case` or `camelCase`, never mixed), and never change the meaning of an existing field without a new version (`/v2/`) so older platforms keep working. Source: Gemini batch 09.

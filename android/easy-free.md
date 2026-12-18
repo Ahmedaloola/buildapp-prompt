@@ -62,3 +62,9 @@
 - **Goal:** passwords, recovery codes, and financial data cannot be screenshotted or recorded.
 - **Prompt:** On {project name} Android activities or screens showing passwords, recovery codes, or sensitive financial data, enable `WindowManager.LayoutParams.FLAG_SECURE` to block screenshots, screen recording, and content appearing in the Recents screen.
 - **Source:** Gemini batch 08.
+
+### Predictive Back and draft protection on Android — [android | easy | free]
+
+- **Goal:** pressing back in multi-step forms never silently discards unsaved work.
+- **Prompt:** In {project name} Android form and multi-step screens, use `OnBackPressedDispatcher` (or `BackHandler` in Compose) to catch the back press and offer draft saving or cancel confirmation when unsaved edits exist, respecting predictive back behavior on recent versions.
+- **Source:** Gemini batch 09.

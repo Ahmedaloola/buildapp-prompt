@@ -40,3 +40,7 @@ Provide in {project name} a path for users to export their personal data and rec
 ## Grace period and ownership transfer for shared content — [shared | detailed | free]
 
 Where {project name} has team data, shared projects, or subscriptions, design a clear grace-period policy before final deletion of departed members or deleted files, with ownership transfer to another team admin so group data never breaks when one personal account is deleted. This complements the real account deletion rule above. Source: Gemini batch 08.
+
+## Fast rollback playbook — [shared | detailed | paid]
+
+For every production release of {project name}, keep the previous version ready for instant restore with step-by-step rollback instructions executable within minutes during a critical failure: revert the code, disable the feature flag, and confirm the database stays compatible with the previous version without losing new data. Source: Gemini batch 09.

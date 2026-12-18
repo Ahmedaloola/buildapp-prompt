@@ -56,3 +56,9 @@
 - **Goal:** push notifications only ever reach the account currently signed in on the device.
 - **Prompt:** In {project name} on iOS, bind the device push token (`deviceToken`) to an account only after server-verified sign-in, and delete that binding immediately on sign-out or account deletion so a previous user's notifications never reach a new user on the same device. This complements the push notification hygiene rule.
 - **Source:** Gemini batch 08.
+
+### Associated Domains and the app-site association file — [apple | detailed | free]
+
+- **Goal:** Universal Links and Web Credentials bind the iOS app to its web domain correctly.
+- **Prompt:** When linking {project name} on iOS to a web domain, match the `<Application Identifier Prefix>.<Bundle Identifier>` format inside `apple-app-site-association` with the Associated Domains Entitlement in Xcode. Host the file at `https://{domain}/.well-known/apple-app-site-association` with a valid certificate and no redirects. Note Apple fetches it within 24 hours and devices refresh it roughly weekly.
+- **Source:** Gemini batch 09; Apple Developer — https://developer.apple.com/documentation/xcode/supporting-associated-domains

@@ -44,3 +44,9 @@
 - **الهدف:** بصمة نظام حقيقية تحرس مفاتيح حقيقية، لا شاشات قفل وهمية.
 - **البرومبت:** لتفعيل بصمة الإصبع أو الوجه في تطبيق {اسم المشروع} على Android استخدم مكتبة النظام الرسمية `androidx.biometric` أي `BiometricPrompt` ولا ترسم شاشة تحقق وهمية، وافحص قدرة الجهاز أولًا عبر `BiometricManager.canAuthenticate(...)`، واربط الحالات الحساسة بـ `CryptoObject` يفتح مفتاحًا داخل `AndroidKeyStore` مع مسار بديل واضح بكلمة المرور عند غياب البصمة أو فشلها.
 - **المصدر:** Gemini الدفعة السابعة؛ Android Developers — https://developer.android.com/identity/sign-in/biometric-auth
+
+### أنواع خدمات المقدمة في Android 14+ — [android | مفصل | مجاني]
+
+- **الهدف:** تصريح نوع الخدمة الدقيق وإذنه المطابق حتى لا ينهار التطبيق أو يُرفض من المتجر.
+- **النص:** إذا استخدم تطبيق {اسم المشروع} خدمات مقدمة لرفع ملفات أو تتبع موقع أو تشغيل صوت، فصرّح بنوع الخدمة الدقيق `foregroundServiceType` وإذنه المطابق في `AndroidManifest.xml` وعند استدعاء `startForeground()`، وإلا سيرمي النظام `SecurityException` أو `MissingForegroundServiceTypeException`. وتجنّب الأنواع المحجوزة للنظام أو غير المطابقة لوظيفة التطبيق لتفادي رفض Google Play.
+- **المصدر:** دفعة Gemini التاسعة؛ Android Developers — https://developer.android.com/develop/background-work/services/fgs/service-types

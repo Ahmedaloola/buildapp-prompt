@@ -68,3 +68,9 @@
 - **Goal:** password managers fill credentials safely and users are never blocked from pasting.
 - **Prompt:** In {project name} account forms, add standard `autocomplete` attributes (`email`, `username`, `current-password`, `new-password`, `one-time-code`) so password managers and browsers autofill safely, and never block pasting a password (`onPaste`) in sign-in fields.
 - **Source:** Gemini batch 08.
+
+### Cross-Origin-Resource-Policy for private resources — [web | easy | free]
+
+- **Goal:** external sites cannot load your sensitive resources in `no-cors` mode.
+- **Prompt:** In {project name} API and private-file responses, send `Cross-Origin-Resource-Policy: same-origin` (or `same-site` only for resources shared across your own subdomains) to stop external sites loading sensitive resources and reduce XS-Leaks/XSSI risk.
+- **Source:** Gemini batch 09; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Resource-Policy

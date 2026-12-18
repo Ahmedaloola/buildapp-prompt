@@ -50,3 +50,9 @@
 - **Goal:** private data never sits in browser or intermediary caches.
 - **Prompt:** On the {project name} site, send `Cache-Control: no-store, private` on every API response carrying account, payment, token, or profile data, and on admin pages, so sensitive data is never kept in browser cache or CDN/proxy intermediaries on shared devices and networks.
 - **Source:** Gemini batch 07.
+
+### Core Web Vitals CI gate — [web | detailed | paid]
+
+- **Goal:** main-page performance never regresses past the agreed threshold.
+- **Prompt:** Before merging main interface changes in {project name}, run automated measurement (such as Lighthouse CI) on core pages for LCP, CLS, and INP, and block the merge when performance regresses past the agreed threshold.
+- **Source:** Gemini batch 09.

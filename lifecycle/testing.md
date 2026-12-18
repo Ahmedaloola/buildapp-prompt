@@ -44,3 +44,7 @@ Add three automated test layers to {project name} running in CI before merge: un
 ## Automated authorization matrix tests — [shared | detailed | paid]
 
 Create in the {project name} CI pipeline an automated test table that hits every sensitive endpoint with four identities: signed out, a normal user who does not own the resource, the resource owner, and an admin. The first two must always receive `401`/`403`/`404` without leaking a single field of the record. Source: Gemini batch 08.
+
+## API contract drift and broken-link checks in CI — [shared | detailed | paid]
+
+Add an automated check to the {project name} deployment pipeline comparing actual API response schemas against the documented contract (`api-contract.json` or OpenAPI) to catch any removed field or type change that could break mobile apps, plus an automated check of internal and legal links so none returns `404`. Source: Gemini batch 09.

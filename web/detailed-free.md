@@ -62,3 +62,9 @@
 - **Goal:** window messaging never leaks data to or accepts commands from the wrong origin.
 - **Prompt:** If {project name} uses `window.postMessage` between a window and an `<iframe>`, always set the explicit target origin when sending instead of `'*'` for any non-public data. In the `message` listener, first verify `event.origin` matches the allowlist exactly, then validate the data structure before acting on it.
 - **Source:** Gemini batch 08.
+
+### DOM security for user-supplied links — [web | detailed | free]
+
+- **Goal:** injected `javascript:` or `data:` links never execute in the page.
+- **Prompt:** In {project name} web interfaces, before passing any link from users or the database into `href` or `src`, verify the protocol is `https:`, `http:`, or a relative path only, and reject dangerous `javascript:` and `data:` protocols that run scripts on click.
+- **Source:** Gemini batch 09.

@@ -43,3 +43,9 @@
 - **الهدف:** الإشعارات تصل فقط للحساب المسجل حاليًا على الجهاز.
 - **البرومبت:** في تطبيق {اسم المشروع} على iOS، لا تربط رمز إشعار الجهاز (`deviceToken`) بالحساب إلا بعد تسجيل دخول موثق من الخادم، واحذف هذا الربط فور تسجيل الخروج أو حذف الحساب حتى لا تصل إشعارات مستخدم سابق إلى مستخدم جديد على نفس الجهاز. تكمل قاعدة نظافة إشعارات الدفع.
 - **المصدر:** دفعة Gemini الثامنة.
+
+### Associated Domains واستضافة ملف الربط في Apple — [apple | مفصل | مجاني]
+
+- **الهدف:** ربط تطبيق iOS بنطاق الويب بشكل صحيح لروابط Universal Links وبيانات اعتماد الويب.
+- **النص:** عند ربط تطبيق {اسم المشروع} على iOS بنطاق ويب طابق صيغة `<Application Identifier Prefix>.<Bundle Identifier>` داخل ملف `apple-app-site-association` مع خاصية Associated Domains Entitlement في Xcode، واستضف الملف على `https://{النطاق}/.well-known/apple-app-site-association` بشهادة صالحة دون تحويلات، مع الانتباه إلى أن شبكة Apple تجلب الملف خلال 24 ساعة وتحدّثه الأجهزة دوريًا تقريبًا مرة أسبوعيًا.
+- **المصدر:** دفعة Gemini التاسعة؛ Apple Developer — https://developer.apple.com/documentation/xcode/supporting-associated-domains

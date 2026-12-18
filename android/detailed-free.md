@@ -56,3 +56,9 @@
 - **Goal:** real system biometrics guarding real keys, no fake lock screens.
 - **Prompt:** For fingerprint or face unlock in {project name} on Android, use the official `androidx.biometric` library (`BiometricPrompt`) and never draw a fake verification screen. Check capability first with `BiometricManager.canAuthenticate(...)`, bind sensitive actions to a `CryptoObject` that unlocks a key inside `AndroidKeyStore`, and provide a clear password fallback when biometrics are absent or fail.
 - **Source:** Gemini batch 07; Android Developers — https://developer.android.com/identity/sign-in/biometric-auth
+
+### Foreground service types on Android 14+ — [android | detailed | free]
+
+- **Goal:** foreground services declare their exact type and matching permission, avoiding crashes and Play rejection.
+- **Prompt:** If {project name} uses foreground services for uploads, location tracking, or audio, declare the exact `foregroundServiceType` and its matching permission in `AndroidManifest.xml` and when calling `startForeground()`. Otherwise the system throws `SecurityException` or `MissingForegroundServiceTypeException`. Avoid system-reserved types or types that do not match the app's function.
+- **Source:** Gemini batch 09; Android Developers — https://developer.android.com/develop/background-work/services/fgs/service-types
