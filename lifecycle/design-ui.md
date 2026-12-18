@@ -40,3 +40,7 @@ Interactive targets on phones are at least 44×44px, horizontal scrolling is for
 ## RTL/LTR direction engineering with logical properties — [shared | detailed | free]
 
 In bilingual {project name} interfaces, use logical direction properties (`margin-inline-start`, `padding-inline-end`, `inset-inline`) instead of fixed `left`/`right`, so screens mirror automatically when switching between Arabic and English. Mirror only directional icons (arrows, back, forward); keep brand, media, and time icons as they are. Format numbers, dates, and currencies through `Intl` for the user's locale, never by manual string joining. Source: Gemini batch 04.
+
+## Keyboard and screen-reader accessibility — [shared | easy | free]
+
+In {project name}, every button, field, and link must be keyboard-focusable on the web with a clear `focus-visible` outline and a logical reading order. Add `aria-label` on web or `accessibilityLabel` on mobile to every icon-only button, tie every input to an explicit `label`, and never rely on color alone to show error or success. Source: Gemini batch 05.

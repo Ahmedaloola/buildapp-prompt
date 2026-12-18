@@ -60,3 +60,19 @@ In {project name}, never store passwords in plain text or hash them with fast br
 ## Admin permissions and audit log — [shared | detailed | paid]
 
 In the {project name} admin panel, enforce MFA/2FA on every admin account, and keep an append-only audit table recording who acted (`actor_id`), the action (`action`), the affected resource (`target_id`), before and after values with no secrets, the IP address, and the timestamp. Development and support accounts get no bulk delete or export permission except for documented need. Source: Gemini batch 04.
+
+## OWASP Cheat Sheet Series as the security reference — [shared | easy | free]
+
+Before shipping any sensitive security feature in {project name} (authentication, sessions, file upload, encryption, SSRF), review its dedicated checklist in the OWASP Cheat Sheet Series instead of relying on memory or random articles, and verify every substantial item that fits the platform. Source: Gemini batch 05; OWASP Cheat Sheet Series — https://cheatsheetseries.owasp.org/
+
+## Least-privilege database account — [shared | easy | free]
+
+In {project name}, never connect the web app or API with the database owner account (`postgres`/`root`/`admin`). Create a dedicated app account with only `SELECT`/`INSERT`/`UPDATE`/`DELETE` on the required tables, no `DROP` or `ALTER`, and use a separate account that runs exclusively inside the migrations pipeline. Source: Gemini batch 05.
+
+## Key rotation with dual-key overlap and expiry alerts — [shared | detailed | paid]
+
+For every external service key and encryption certificate in {project name}, rotate on a schedule (for example every 90 days for sensitive keys) with dual-key overlap: add the new key, deploy it, then revoke the old one after confirming no requests still use it. Alert automatically 30 days and 7 days before any SSL certificate, signing certificate, or key expires. Source: Gemini batch 05.
+
+## Incident response runbook — [shared | detailed | paid]
+
+Keep a short emergency file ready in the {project name} repository defining the first 60 minutes after a breach or data leak is discovered: isolate the service or trigger the kill switch, revoke and rotate keys and sessions immediately, snapshot logs for investigation before wiping anything, then decide whether users or the competent authority must be notified under local legal deadlines, with draft notification templates ready. Source: Gemini batch 05.

@@ -36,3 +36,7 @@ Estimate realistic days per phase — design, code, integration, testing, publis
 ## Budget caps before paid services — [shared | detailed | paid]
 
 Before calling any paid service, tie the project budget to a consumption table: split the set amount across database, hosting, backups, then paid APIs, and enforce a daily or monthly spending cap with automatic stop barriers so attacks or retry loops cannot drain the balance. Source: Gemini, batch 02.
+
+## Architecture decision records (ADR) — [shared | easy | free]
+
+When a consequential technical decision is made in {project name} (database choice, auth provider, storage pattern, core library), create a short file in `docs/adr/` with the date, problem and context, the decision taken, rejected alternatives and why, and expected consequences. This stops any later AI model or developer from breaking earlier decisions unknowingly. Source: Gemini batch 05.

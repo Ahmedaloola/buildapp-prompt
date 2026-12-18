@@ -38,3 +38,9 @@
 - **Goal:** login return paths cannot bounce users to attacker sites.
 - **Prompt:** In {project name} sign-in and return routes (such as `?next=` or `?redirect=`), never pass the value straight to `window.location` or `res.redirect`. Validate on the server that the destination is an internal relative path starting with a single `/` (not `//`, no external protocol) or matches an explicit domain allowlist, and reject anything else back to the home page.
 - **Source:** Gemini batch 04.
+
+### Subresource Integrity for external resources — [web | detailed | free]
+
+- **Goal:** a tampered CDN file never runs on the site.
+- **Prompt:** If {project name} must load JavaScript or CSS from an external CDN (self-hosting is preferred), add `integrity="sha384-..."` with `crossorigin="anonymous"` to the `<script>` or `<link>` tag. The browser verifies the cryptographic hash and refuses to run the file if it was tampered with or the supply chain was compromised.
+- **Source:** Gemini batch 05; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity

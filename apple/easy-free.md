@@ -32,3 +32,9 @@
 - **Goal:** permission prompts users understand and accept.
 - **Prompt:** Before requesting any iOS permission in {project name} (camera, location, notifications, photos), write an explicit purpose string in `Info.plist` stating the direct benefit in the user's language, not generic wording. Never ask at first launch; ask at the moment the feature needs it, with a clear path if the user declines.
 - **Source:** Gemini batch 03.
+
+### Dynamic Type support on iOS — [apple | easy | free]
+
+- **Goal:** text stays readable at every system font size.
+- **Prompt:** In {project name} on Apple platforms, use semantic font styles (`Font.body`, `Font.headline`, and similar in SwiftUI) instead of fixed point sizes, and confirm text wraps or scrolls vertically when the system font is enlarged, so no important button or title gets clipped.
+- **Source:** Gemini batch 05.

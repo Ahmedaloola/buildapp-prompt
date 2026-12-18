@@ -26,3 +26,9 @@
 - الهدف: التوكنات وبيانات الجلسة ما تدخل النسخ السحابي ولا النقل بين الأجهزة.
 - البرومبت: في تطبيق {اسم المشروع} الموجه لـ Android 12 فأعلى (API 31+) حدّد صراحة قواعد النسخ الاحتياطي والنقل بين الأجهزة بملف XML مرتبط بالخاصية `android:dataExtractionRules` في `AndroidManifest.xml`، إضافة إلى `android:fullBackupContent` للإصدارات الأقدم. استثنِ ملفات التوكنات وقواعد البيانات الحساسة وملفات `SharedPreferences` الخاصة بالجلسة من النسخ السحابي تلقائيًا، أو عطّل النسخ الاحتياطي للتطبيقات التي لا تحتاجه.
 - المصدر: Gemini الدفعة الرابعة؛ Android Developers — https://developer.android.com/identity/data/autobackup
+
+### تقليص الكود وتعتيمه عبر R8 في إصدارات Android — [android | مفصّل | مجاني]
+
+- الهدف: حزمة إصدار أصغر وأسرع وكود معتّم.
+- البرومبت: في إعدادات `release` لتطبيق {اسم المشروع} على Android فعّل `isMinifyEnabled = true` و`isShrinkResources = true` مع `proguard-android-optimize.txt` لإزالة الكود والموارد غير المستخدمة وتعتيم أسماء الفئات والطرق وتقليل الحجم وتسريع الإقلاع. واكتب قواعد `keep` ضيقة فقط للنماذج المعتمدة على Reflection أو التسلسل، وارفع ملف `mapping.txt` إلى Play Console لفك تشفير تقارير الأعطال.
+- المصدر: Gemini الدفعة الخامسة؛ Android Developers — https://developer.android.com/topic/performance/app-optimization/enable-app-optimization

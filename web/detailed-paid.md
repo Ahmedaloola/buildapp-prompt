@@ -32,3 +32,9 @@
 - **Goal:** public pages index once, cleanly, with shareable metadata.
 - **Prompt:** For indexable public pages in {project name}, set an absolute `canonical` tag per page to avoid duplicate content, ship `robots.txt` blocking the admin panel and private routes, and auto-update `sitemap.xml`. Give every page unique `title`, `description`, and Open Graph tags, and make core content available in the returned HTML without depending entirely on late browser fetching.
 - **Source:** Gemini batch 04.
+
+### Healthchecks and graceful shutdown — [web | detailed | paid]
+
+- **Goal:** deploys and restarts never drop in-flight requests.
+- **Prompt:** In the {project name} server, expose two separate endpoints: `/healthz` proving the process is alive and responding immediately, and `/readyz` verifying the database and critical dependencies. Handle `SIGTERM` by stopping new requests, finishing in-flight ones, then closing database connections cleanly before restart during deploys.
+- **Source:** Gemini batch 05.

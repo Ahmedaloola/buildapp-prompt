@@ -38,3 +38,9 @@
 - **Goal:** tokens and session data never ride into cloud backup or device transfer.
 - **Prompt:** In {project name} for Android 12 and above (API 31+), declare backup and device-transfer rules explicitly in an XML file linked by `android:dataExtractionRules` in `AndroidManifest.xml`, plus `android:fullBackupContent` for older versions. Exclude token files, sensitive databases, and session `SharedPreferences` from cloud backup automatically, or disable backup for apps that do not need it.
 - **Source:** Gemini batch 04; Android Developers — https://developer.android.com/identity/data/autobackup
+
+### R8 code shrinking and obfuscation in release builds — [android | detailed | free]
+
+- **Goal:** smaller, faster release packages with obfuscated code.
+- **Prompt:** In the `release` build of {project name} on Android, enable `isMinifyEnabled = true` and `isShrinkResources = true` with `proguard-android-optimize.txt` to remove unused code and resources, obfuscate class and method names, and speed up startup. Write narrow `keep` rules only for models relying on reflection or serialization, and upload `mapping.txt` to Play Console to de-obfuscate crash reports.
+- **Source:** Gemini batch 05; Android Developers — https://developer.android.com/topic/performance/app-optimization/enable-app-optimization

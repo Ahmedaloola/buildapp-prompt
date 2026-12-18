@@ -40,3 +40,7 @@ Wrap main screens and modules in {project name} in error boundaries that show a 
 ## Soft delete versus hard delete policy — [shared | detailed | free]
 
 Before building user and transaction tables in {project name}, decide explicitly per table: soft delete (`deleted_at`) or hard delete. Hard-delete authentication and personal content on account deletion, or anonymize identifiers for financial records that must legally be kept. Where `deleted_at` is used, add a data-layer rule that excludes deleted rows from every read query automatically. This completes the account-deletion rule in lifecycle/publishing. Source: Gemini batch 04.
+
+## Race conditions and optimistic locking — [shared | detailed | free]
+
+In operations that deduct balance, reserve stock, or consume a coupon in {project name}, verify and deduct inside one database transaction using optimistic locking (a `version` column confirming the row did not change) or a unique constraint. The read-then-check-in-code-then-write pattern is forbidden, because concurrent requests can overdraw the balance. Source: Gemini batch 05.

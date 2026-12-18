@@ -38,3 +38,9 @@
 - **Goal:** browsers never fall back to plain HTTP on the production domain.
 - **Prompt:** On the production domain of {project name}, permanently redirect HTTP to HTTPS with `301`, and send `Strict-Transport-Security: max-age=31536000; includeSubDomains` on HTTPS responses only, never on HTTP responses. Verify every subdomain supports HTTPS before enabling `includeSubDomains` or `preload`.
 - **Source:** Gemini batch 04; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security
+
+### Bundle budget and code splitting — [web | easy | free]
+
+- **Goal:** the first page stays light and fast.
+- **Prompt:** In the {project name} web app, cap the initial JavaScript loaded on the home page (for example 200KB gzipped as a starting limit), and lazy-load secondary routes, admin panels, and heavy charts with dynamic imports. Never add a whole library just to call one function that can be imported alone or written locally.
+- **Source:** Gemini batch 05.

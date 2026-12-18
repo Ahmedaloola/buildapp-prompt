@@ -40,3 +40,7 @@ When launching a sensitive feature or a paid external service in {project name},
 ## Push notification hygiene — [shared | easy | free]
 
 In {project name}, never put personal, medical, or financial data in push notification text, because it can appear on the lock screen; send a short generic notice and fetch details inside the app after session verification. Clean up expired or invalid device tokens automatically when the push provider errors, and let users control notification categories in settings. Source: Gemini batch 04.
+
+## Forced-upgrade gate and retiring old versions — [shared | detailed | paid]
+
+Using the `client_version` sent with {project name} requests, provide a server version check defining `min_supported_version` and `latest_version` per platform. On a security flaw or breaking contract change, return `HTTP 426 Upgrade Required` with a clear update screen and direct store link; for stable old versions, show a non-blocking update notice. This builds on the client_version field in the contract-first schema. Source: Gemini batch 05.

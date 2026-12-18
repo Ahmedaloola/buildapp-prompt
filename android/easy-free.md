@@ -38,3 +38,9 @@
 - **Goal:** the Play listing matches what the app and its SDKs actually collect.
 - **Prompt:** Before uploading {project name} to Google Play, complete the Data safety section in Play Console accurately, covering everything the app and every embedded SDK collects and shares, matching the privacy policy exactly. If the app offers account creation, provide account deletion both inside the app and through a dedicated external web link, and keep the privacy policy on a public, active, non-geo-blocked URL, not a PDF.
 - **Source:** Gemini batch 04; Google Play Console Help — https://support.google.com/googleplay/android-developer/answer/10787469?hl=en
+
+### Edge-to-edge and WindowInsets safety — [android | easy | free]
+
+- **Goal:** no button or content hidden under system bars or keyboard.
+- **Prompt:** In {project name} on Android, respect status bar, navigation bar, and keyboard areas through `WindowInsets` (`safeDrawing` or `imePadding` in Compose, `ViewCompat.setOnApplyWindowInsetsListener` in Views). Test the main screens with gesture navigation, three-button navigation, and the keyboard open, confirming the submit button and content stay visible.
+- **Source:** Gemini batch 05.
