@@ -15,4 +15,8 @@
 ## المهارات الحالية
 
 - [humanizer-ar-en.md](humanizer-ar-en.md) — natural Arabic/English interface text, banned AI phrases.
-- [deep-platform-audit.md](deep-platform-audit.md) — full platform security/speed setup and the missing-research handoff.
+- [deep-platform-audit.md](deep-platform-audit.md) — full platform security/speed setup and the missing-research handoff. [shared | detailed | free]
+- [brand-color-engine.md](brand-color-engine.md) — organized palettes, contrast gates, button-state colors, brand identity tokens. [shared | detailed | free base + paid extensions]
+- [humanizer-ar-en.md](humanizer-ar-en.md) tag: [shared | detailed | free].
+
+Every skill and every unit inside it is classified free or paid, with platform and level; no unclassified unit enters the cart.
