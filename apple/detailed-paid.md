@@ -44,3 +44,9 @@
 - **Goal:** sensitive requests provably come from a genuine, unmodified copy of the app.
 - **Prompt:** For sensitive requests in {project name} on iOS, enable `DCAppAttestService` to prove the request comes from an original unmodified app build. Check `service.isSupported` first, use a unique random server challenge of at least 16 bytes, verify the `attestation` object on the server not in the app, keep Sandbox and production fully separate, and respect gradual rollout of `attestKey` requests.
 - **Source:** Gemini batch 08; Apple Developer — https://developer.apple.com/documentation/devicecheck/establishing-your-app-s-integrity
+
+### TestFlight gate before public launch — [apple | detailed | paid]
+
+- **Goal:** critical paths proven on real devices before the public sees a major update.
+- **Prompt:** In {project name} on iOS, never ship a major update straight to the public. Distribute it first through TestFlight (internal testers, then external if needed), enable crash report collection from Xcode Organizer, and verify critical paths (sign-in, purchase, payment, deletion) on real devices across iOS versions before launch.
+- **Source:** Gemini batch 10.

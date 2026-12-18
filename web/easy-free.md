@@ -74,3 +74,9 @@
 - **Goal:** external sites cannot load your sensitive resources in `no-cors` mode.
 - **Prompt:** In {project name} API and private-file responses, send `Cross-Origin-Resource-Policy: same-origin` (or `same-site` only for resources shared across your own subdomains) to stop external sites loading sensitive resources and reduce XS-Leaks/XSSI risk.
 - **Source:** Gemini batch 09; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Resource-Policy
+
+### Self-hosted fonts without text flash — [web | easy | free]
+
+- **Goal:** text appears instantly and no third-party font host sees your visitors.
+- **Prompt:** In {project name}, prefer self-hosting `WOFF2` font files instead of external providers that reduce privacy and add a DNS lookup. Set `font-display: swap` and preload only the core fonts so text shows immediately without delay.
+- **Source:** Gemini batch 10.

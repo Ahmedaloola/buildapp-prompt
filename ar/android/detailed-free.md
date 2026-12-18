@@ -50,3 +50,9 @@
 - **الهدف:** تصريح نوع الخدمة الدقيق وإذنه المطابق حتى لا ينهار التطبيق أو يُرفض من المتجر.
 - **النص:** إذا استخدم تطبيق {اسم المشروع} خدمات مقدمة لرفع ملفات أو تتبع موقع أو تشغيل صوت، فصرّح بنوع الخدمة الدقيق `foregroundServiceType` وإذنه المطابق في `AndroidManifest.xml` وعند استدعاء `startForeground()`، وإلا سيرمي النظام `SecurityException` أو `MissingForegroundServiceTypeException`. وتجنّب الأنواع المحجوزة للنظام أو غير المطابقة لوظيفة التطبيق لتفادي رفض Google Play.
 - **المصدر:** دفعة Gemini التاسعة؛ Android Developers — https://developer.android.com/develop/background-work/services/fgs/service-types
+
+### مفاتيح المرور Passkeys عبر Credential Manager — [android | مفصل | مجاني]
+
+- **الهدف:** تسجيل دخول مقاوم للتصيد عبر تدفق النظام الرسمي.
+- **النص:** لتقديم مفاتيح مرور في تطبيق {اسم المشروع} على Android استخدم `CredentialManager` عبر `createCredential` بدل تدفق كلمات مرور مخصص فقط. استخدم معرّف مستخدم عشوائيًا (16 بايت) بلا بريد أو اسم شخصي، وتحقق في الخادم من أن أصل المفتاح يطابق قائمة السماح المبنية على بصمة `SHA-256` لشهادة توقيع التطبيق.
+- **المصدر:** دفعة Gemini العاشرة؛ Android Developers — https://developer.android.com/identity/passkeys/create-passkeys

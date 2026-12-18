@@ -68,3 +68,15 @@
 - **Goal:** injected `javascript:` or `data:` links never execute in the page.
 - **Prompt:** In {project name} web interfaces, before passing any link from users or the database into `href` or `src`, verify the protocol is `https:`, `http:`, or a relative path only, and reject dangerous `javascript:` and `data:` protocols that run scripts on click.
 - **Source:** Gemini batch 09.
+
+### OWASP Top 10 web risk review — [web | detailed | free]
+
+- **Goal:** every relevant web risk becomes a real test, not a theory list.
+- **Prompt:** Before launching the {project name} website or web app, review it against the current OWASP Top 10 (2025) risk categories — broken access control, cryptographic failures, injection, insecure design, and security misconfiguration among them — and turn each relevant risk into an actual test case.
+- **Source:** Gemini batch 10; OWASP Top 10 — https://owasp.org/projects/top-ten
+
+### Cross-Origin-Embedder-Policy isolation — [web | detailed | free]
+
+- **Goal:** page isolation for advanced features without breaking embedded resources.
+- **Prompt:** When {project name} needs page isolation (such as features requiring `crossOriginIsolated`), send `Cross-Origin-Embedder-Policy: require-corp` only after confirming every embedded external resource sends a `CORP` header or is requested with CORS (`crossorigin`). Trial it first as `Cross-Origin-Embedder-Policy-Report-Only` so external images and fonts do not break.
+- **Source:** Gemini batch 10; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy

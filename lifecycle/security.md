@@ -136,3 +136,11 @@ Before launching the {project name} site or API, verify that `.git/`, `.env`, ba
 ## Team RBAC and never losing the last owner — [shared | detailed | free]
 
 In {project name} team or group accounts, define explicit limited roles (such as `owner`, `admin`, `member`, `viewer`) with permissions written on the server, and prevent deleting or demoting the last `owner` before ownership is formally transferred to another member. Source: Gemini batch 09.
+
+## Prototype pollution and mass-assignment guard — [shared | detailed | free]
+
+On the {project name} server (especially JavaScript/TypeScript), never merge user JSON directly into system objects (`Object.assign` or unfiltered spread) or save it straight into an ORM. Ignore keys such as `__proto__`, `constructor`, and `prototype`, and extract only explicitly allowed fields through a validation allowlist before any save. Source: Gemini batch 10.
+
+## Anti-scraping for public lists — [shared | detailed | paid]
+
+For public read-only routes in {project name} (prices, catalog, directory, search results), cap allowed pagination depth, apply graduated rate limits per IP, and never expose simple sequential IDs (`1, 2, 3`) in public URLs; use unpredictable identifiers (`UUID` or `Slug`). Source: Gemini batch 10.

@@ -62,3 +62,9 @@
 - **Goal:** Universal Links and Web Credentials bind the iOS app to its web domain correctly.
 - **Prompt:** When linking {project name} on iOS to a web domain, match the `<Application Identifier Prefix>.<Bundle Identifier>` format inside `apple-app-site-association` with the Associated Domains Entitlement in Xcode. Host the file at `https://{domain}/.well-known/apple-app-site-association` with a valid certificate and no redirects. Note Apple fetches it within 24 hours and devices refresh it roughly weekly.
 - **Source:** Gemini batch 09; Apple Developer — https://developer.apple.com/documentation/xcode/supporting-associated-domains
+
+### Least-privilege Entitlements in Xcode — [apple | detailed | free]
+
+- **Goal:** no unused capability widens the attack surface or stalls review.
+- **Prompt:** Before archiving {project name} for the App Store, review the `.entitlements` file and remove every unused capability (such as iCloud, Push, Keychain Sharing, or Background Modes); each enabled capability expands the attack surface and can complicate store review for no benefit.
+- **Source:** Gemini batch 10.

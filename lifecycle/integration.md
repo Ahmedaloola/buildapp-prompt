@@ -60,3 +60,7 @@ When {project name} runs variable-cost features (AI calls, file conversion, SMS,
 ## Outbound email authentication (SPF / DKIM / DMARC) — [shared | detailed | paid]
 
 Before sending verification, invoice, or notification mail from the {project name} domain, configure the official DNS records: `SPF` naming authorized servers, `DKIM` cryptographically signing messages, and `DMARC` starting in monitoring then moving to quarantine/reject, protecting users from impersonation and keeping mail out of spam. Source: Gemini batch 09.
+
+## Generate API clients from one contract (OpenAPI Codegen) — [shared | detailed | paid]
+
+When {project name} runs on more than one platform (Web, iOS, Android), generate data models and API call functions for each platform automatically from one contract file (`openapi.yaml` or `api-contract.json`) inside the build pipeline. This prevents field name and type drift between teams and surfaces errors at compile time, not in production. Source: Gemini batch 10.

@@ -44,3 +44,9 @@
 - **Goal:** the final signing key stays with the store and the upload key never leaks.
 - **Prompt:** Enable Play App Signing in Google Play Console for {project name} so the store holds the final signing key, and store the upload key and its passwords only inside encrypted CI secrets, never committed to Git or shared in chats or email.
 - **Source:** Gemini batch 08.
+
+### Google Play pre-launch report review — [android | detailed | paid]
+
+- **Goal:** crashes, accessibility, performance, and security warnings caught on real devices before production.
+- **Prompt:** When uploading an internal test build of {project name} to Google Play Console, review the automated pre-launch report for crashes, accessibility issues, performance problems, and security warnings across real devices before promoting to the production track.
+- **Source:** Gemini batch 10.

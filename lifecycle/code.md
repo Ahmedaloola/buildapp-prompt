@@ -68,3 +68,7 @@ Configure the {project name} build to remove or disable development `console.log
 ## Clear API versions and unified field naming — [shared | easy | free]
 
 In the {project name} API, prefix every route with a clear version (`/v1/...`), unify field naming across all responses (`snake_case` or `camelCase`, never mixed), and never change the meaning of an existing field without a new version (`/v2/`) so older platforms keep working. Source: Gemini batch 09.
+
+## Connection pooling without leaks — [shared | easy | free]
+
+In the {project name} API server, reuse a fixed connection pool for the database and HTTP clients instead of opening a new connection per request. Cap pool size to match the database plan, and close resources and files inside `finally`/`using`/`defer` blocks so the service never collapses under load from connection exhaustion. Source: Gemini batch 10.

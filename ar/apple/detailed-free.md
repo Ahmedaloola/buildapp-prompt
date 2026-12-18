@@ -49,3 +49,9 @@
 - **الهدف:** ربط تطبيق iOS بنطاق الويب بشكل صحيح لروابط Universal Links وبيانات اعتماد الويب.
 - **النص:** عند ربط تطبيق {اسم المشروع} على iOS بنطاق ويب طابق صيغة `<Application Identifier Prefix>.<Bundle Identifier>` داخل ملف `apple-app-site-association` مع خاصية Associated Domains Entitlement في Xcode، واستضف الملف على `https://{النطاق}/.well-known/apple-app-site-association` بشهادة صالحة دون تحويلات، مع الانتباه إلى أن شبكة Apple تجلب الملف خلال 24 ساعة وتحدّثه الأجهزة دوريًا تقريبًا مرة أسبوعيًا.
 - **المصدر:** دفعة Gemini التاسعة؛ Apple Developer — https://developer.apple.com/documentation/xcode/supporting-associated-domains
+
+### مبدأ أقل امتياز لملف الصلاحيات Entitlements — [apple | مفصل | مجاني]
+
+- **الهدف:** لا قدرة غير مستخدمة توسع سطح الهجوم أو تعيق المراجعة.
+- **النص:** قبل أرشفة تطبيق {اسم المشروع} لـ App Store راجع ملف `.entitlements` وأزل أي صلاحية أو قدرة غير مستخدمة فعليًا مثل iCloud أو Push أو Keychain Sharing أو Background Modes؛ فكل قدرة مفعّلة توسع سطح الهجوم وقد تعيق مراجعة المتجر دون فائدة.
+- **المصدر:** دفعة Gemini العاشرة.

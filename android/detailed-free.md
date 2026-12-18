@@ -62,3 +62,9 @@
 - **Goal:** foreground services declare their exact type and matching permission, avoiding crashes and Play rejection.
 - **Prompt:** If {project name} uses foreground services for uploads, location tracking, or audio, declare the exact `foregroundServiceType` and its matching permission in `AndroidManifest.xml` and when calling `startForeground()`. Otherwise the system throws `SecurityException` or `MissingForegroundServiceTypeException`. Avoid system-reserved types or types that do not match the app's function.
 - **Source:** Gemini batch 09; Android Developers — https://developer.android.com/develop/background-work/services/fgs/service-types
+
+### Passkeys with Credential Manager on Android — [android | detailed | free]
+
+- **Goal:** phishing-resistant sign-in through the official system flow.
+- **Prompt:** For passkey sign-in in {project name} on Android, use `CredentialManager` (`createCredential`) instead of building a custom password-only flow. Use a random user ID (16 bytes) containing no email or personal name, and verify on the server that the key origin matches the official allowlist built from the app signing certificate `SHA-256` fingerprint.
+- **Source:** Gemini batch 10; Android Developers — https://developer.android.com/identity/passkeys/create-passkeys

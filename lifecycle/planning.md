@@ -40,3 +40,7 @@ Before calling any paid service, tie the project budget to a consumption table: 
 ## Architecture decision records (ADR) — [shared | easy | free]
 
 When a consequential technical decision is made in {project name} (database choice, auth provider, storage pattern, core library), create a short file in `docs/adr/` with the date, problem and context, the decision taken, rejected alternatives and why, and expected consequences. This stops any later AI model or developer from breaking earlier decisions unknowingly. Source: Gemini batch 05.
+
+## Standard README and runbook — [shared | easy | free]
+
+Include a short, practical `README.md` at the {project name} repository root: requirements, local run/test/build commands, environment variable names (never secret values), how to run migrations, and the deploy and rollback path, so any later developer or AI model can run the project within minutes without guessing. Source: Gemini batch 10.

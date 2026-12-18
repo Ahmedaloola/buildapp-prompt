@@ -48,3 +48,7 @@ In {project name}, every button, field, and link must be keyboard-focusable on t
 ## Long forms never lose user input — [shared | easy | free]
 
 In multi-field create and edit forms in {project name}, preserve everything the user typed when validation fails or the network drops; never reset the fields. Move focus to the first field with an error, with a specific message under it, and keep a temporary local draft for long forms that is cleared immediately on successful submission. Source: Gemini batch 06.
+
+## Confirm critical actions, undo simple ones — [shared | detailed | free]
+
+In {project name} interfaces, separate simple deletions (an `Undo` bar for a few seconds, no annoying dialog) from irreversible operations (deleting an account or project, cancelling a paid subscription), which require a clear confirmation dialog naming exactly what will be deleted, with a warning button separate from the cancel button. Source: Gemini batch 10.

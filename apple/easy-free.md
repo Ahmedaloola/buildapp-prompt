@@ -68,3 +68,9 @@
 - **Goal:** users keep the edge-swipe back gesture and only get warned when work would be lost.
 - **Prompt:** In {project name} on iOS, preserve the edge-swipe back gesture (`interactivePopGestureRecognizer`) and never disable it without cause. Ask for light confirmation only when closing a form with unsaved changes, instead of blocking exit entirely.
 - **Source:** Gemini batch 09.
+
+### Network status monitoring with NWPathMonitor — [apple | easy | free]
+
+- **Goal:** disconnection reads as a calm state, never a cryptic technical error.
+- **Prompt:** In {project name} on iOS, use `NWPathMonitor` to track connectivity changes, show a quiet status bar when offline instead of vague technical errors, retry failed requests smoothly when the network returns, and always offer a retry button.
+- **Source:** Gemini batch 10.

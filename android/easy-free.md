@@ -68,3 +68,9 @@
 - **Goal:** pressing back in multi-step forms never silently discards unsaved work.
 - **Prompt:** In {project name} Android form and multi-step screens, use `OnBackPressedDispatcher` (or `BackHandler` in Compose) to catch the back press and offer draft saving or cancel confirmation when unsaved edits exist, respecting predictive back behavior on recent versions.
 - **Source:** Gemini batch 09.
+
+### Background work with WorkManager — [android | easy | free]
+
+- **Goal:** deferred work that survives without draining battery or being killed.
+- **Prompt:** In {project name} on Android, use `WorkManager` for deferred or guaranteed work (sync, postponed uploads, cache cleanup) instead of long background threads or continuous services that drain battery and get killed by the system.
+- **Source:** Gemini batch 10.
