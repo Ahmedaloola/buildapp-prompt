@@ -51,7 +51,7 @@ In the {project name} architecture, keep three clear layers: controllers/routes 
 
 ## Money as integers or Decimal — [shared | easy | free]
 
-In the database and server calculations of {project name}, never store prices, balances, or taxes in floating point (`float`/`double`) because of binary rounding errors. Use the smallest currency unit as an integer (`BIGINT`, such as halalas or cents) with an ISO-4217 `currency` column, or an exact `NUMERIC`/`DECIMAL` type. Source: Gemini batch 07.
+In the database and server calculations of {project name}, never store prices, balances, or taxes in floating point (`float`/`double`) because of binary rounding errors. Use the smallest currency unit as an integer (`BIGINT`, such as cents) with an ISO-4217 `currency` column, or an exact `NUMERIC`/`DECIMAL` type. Source: Gemini batch 07.
 
 ## ETag/If-Match against silent overwrites — [shared | detailed | free]
 

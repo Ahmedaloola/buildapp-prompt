@@ -75,7 +75,7 @@ For every external service key and encryption certificate in {project name}, rot
 
 ## Incident response runbook — [shared | detailed | paid]
 
-Keep a short emergency file ready in the {project name} repository defining the first 60 minutes after a breach or data leak is discovered: isolate the service or trigger the kill switch, revoke and rotate keys and sessions immediately, snapshot logs for investigation before wiping anything, then decide whether users or the competent authority must be notified under local legal deadlines, with draft notification templates ready. Source: Gemini batch 05.
+Keep a short emergency file ready in the {project name} repository defining the first 60 minutes after a breach or data leak is discovered: isolate the service or trigger the kill switch, revoke and rotate keys and sessions immediately, snapshot logs for investigation before wiping anything, then research what notification duties apply in the user's country and meet them, with draft notification templates ready. Source: Gemini batch 05.
 
 ## Single-use recovery and verification links — [shared | easy | free]
 

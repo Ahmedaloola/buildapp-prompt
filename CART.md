@@ -43,7 +43,7 @@
 - [x] [skills/README.md](skills/README.md) — مهارات الأمان والمهارات الإلزامية التي يقرأها الذكاء الاصطناعي قبل التنفيذ.
 - [x] [lifecycle/security.md](lifecycle/security.md) — مرحلة الأمان، مع مرحلة التطوير الحالية من [lifecycle/](lifecycle/): planning، design-ui، code، integration، testing، publishing.
 - [x] قواعد الأسرار: لا مفاتيح API ولا كلمات سر ولا بيانات مستخدمين في أي ملف منقول من هنا أو في مستودع عام؛ الأسرار في مستودعك الـ Private وإعدادات بيئته فقط.
-- [x] [legal-sources/README.md](legal-sources/README.md) — أساسيات الكوكيز والشروط والخصوصية حسب دولتك من مصادر رسمية فقط.
+- [x] [legal-sources/README.md](legal-sources/README.md) — قواعد عامة منشورة وقاعدة بحث قانون دولتك وقت بناء مشروعك، بلا قانون دولة محددة.
 
 ## قواعد السلة
 

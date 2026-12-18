@@ -43,7 +43,7 @@
 - [x] [skills/README.md](skills/README.md) — المهارات الإلزامية قبل التنفيذ.
 - [x] [lifecycle/security.md](lifecycle/security.md) — مرحلة الأمان.
 - [x] قواعد الأسرار: لا مفاتيح ولا كلمات سر ولا بيانات مستخدمين في مستودع عام؛ الأسرار في مستودعك الخاص وإعدادات بيئته فقط.
-- [x] [legal-sources/README.md](legal-sources/README.md) — أساسيات الكوكيز والشروط والخصوصية من مصادر رسمية.
+- [x] [legal-sources/README.md](legal-sources/README.md) — قواعد عامة منشورة وقاعدة بحث قانون دولتك وقت بناء مشروعك، بلا قانون دولة محددة.
 
 ## قواعد السلة
 

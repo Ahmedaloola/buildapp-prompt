@@ -1,22 +1,21 @@
-# مصادر موثوقة — Sources
+# مصادر عامة منشورة — Sources
 
 > التصنيف الإلزامي: كل وحدة هنا تُوسم في عنوانها [منصة | مستوى easy/detailed | free مجاني أو paid مدفوع]، بدون استثناء.
-مصادر حكومية وتطوير رسمية يعتمد عليها هذا المستودع. عناوين وروابط رسمية فقط، بلا شرح مخترع.
 
-## حكومية وتنظيمية
+لا كلام حكومي ولا قانون دولة محددة هنا: الأشياء العامة المنشورة بس، مثل OWASP وMDN ووثائق Apple وAndroid وW3C، وذي ما تعتبر حكومية. والقانوني قاعدة بحث بس: ذكاء المستخدم يبحث قانون دولة مستخدمه وقت بناء مشروعه ويطبق ما يجده، ومو شغلنا نكتب قوانين كل دولة.
 
-- [TEXT_HERE: الجهة — الرابط الرسمي]
+## مصادر عامة منشورة
 
-## تطوير ومنصات رسمية
-
+- OWASP — https://owasp.org
+- MDN Web Docs — https://developer.mozilla.org
 - Apple Developer — https://developer.apple.com
 - Android Developers — https://developer.android.com
-- MDN Web Docs — https://developer.mozilla.org
+- W3C — https://www.w3.org
 
-## التحقق
+## ابحث قانون دولة المستخدم — [مشترك | مفصل | مجاني]
 
-- آخر تحقق من الروابط: [TEXT_HERE: التاريخ]
+القوانين تختلف من دولة لدولة. إذا احتاج {اسم المشروع} أي امتثال قانوني، فذكاء المستخدم هو اللي يبحث قانون دولة مستخدمه وقت بناء مشروعه ويطبق ما يجده. مو شغلنا نكتب قوانين كل دولة، ولا وحدة هنا قانون دولة محددة. وإذا ما قدر يتحقق يكتب [TEXT_HERE] بدل اختراع نص قانوني.
 
 ## Research the law of the user's country — [shared | detailed | free]
 
-Laws differ from country to country. When {project name} needs any legal compliance (e-commerce, privacy, consumer rights, taxes, or otherwise), the user's own AI researches the law of the user's country from that country's official government sources at the time it builds the project, and applies what it finds. This repository does not write out every country's full laws, and no unit here is a specific country's law. If the AI cannot verify an official source, it writes [TEXT_HERE] instead of inventing legal text.
+No government talk and no specific country's law here: only general published material, such as OWASP, MDN, Apple and Android documentation, and W3C, none of which counts as government content. Legal matters are a research rule only: the user's AI researches the law of the user's country when building their project and applies what it finds; writing every country's laws is not this repository's job. If the AI cannot verify what applies, it writes [TEXT_HERE] instead of inventing legal text.
