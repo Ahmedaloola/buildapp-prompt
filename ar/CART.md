@@ -1,0 +1,52 @@
+# السلة — CART 🛒
+
+السلة تحمل ملفات المشروع كلها. نزّل المشروع كاملًا من GitHub أولًا، ثم انسخ هذا الملف نسختك الخاصة وعلّم على ما تريده واترك ما لا تريده. الأمان وحده واجب دائمًا كما في قسمه تحت.
+
+## خطوات البدء
+
+1. نزّل المشروع كاملًا: زر Code ثم Download ZIP، أو انسخه بأمر clone.
+2. انسخ `CART.md` نسختك الخاصة واشتغل عليها، واترك الأصل نظيفًا.
+3. اختر منصاتك وفعّل مفاتيحها فقط:
+   - [ ] `LINK_WEB` — مشروعك موقع.
+   - [ ] `LINK_APPLE` — مشروعك تطبيق Apple.
+   - [ ] `LINK_ANDROID` — مشروعك تطبيق Android.
+   - [ ] `FUTURE_PLATFORM` — تنوي إضافة منصة لاحقًا؛ جهّز قاعدة البيانات والواجهة البرمجية من البداية.
+4. علّم على ملفاتك من أقسام المنصات تحت.
+5. أنشئ مستودعًا خاصًا Private لمشروعك؛ كودك ومفاتيحك وبياناتك لا توضع في مستودع عام أبدًا.
+6. انسخ المختار إلى مستودعك الخاص، واجعل الذكاء الاصطناعي يقرأ الملفات المختارة ومهارات `skills/` ومرحلة `lifecycle/` المناسبة وقسم الأمان قبل التنفيذ.
+
+## المواقع — LINK_WEB
+
+- [ ] [web/easy-free.md](web/easy-free.md) — سهل، مجاني
+- [ ] [web/easy-paid.md](web/easy-paid.md) — سهل، مدفوع
+- [ ] [web/detailed-free.md](web/detailed-free.md) — مفصّل، مجاني
+- [ ] [web/detailed-paid.md](web/detailed-paid.md) — مفصّل، مدفوع
+
+## Apple — LINK_APPLE
+
+- [ ] [apple/easy-free.md](apple/easy-free.md) — سهل، مجاني
+- [ ] [apple/easy-paid.md](apple/easy-paid.md) — سهل، مدفوع
+- [ ] [apple/detailed-free.md](apple/detailed-free.md) — مفصّل، مجاني
+- [ ] [apple/detailed-paid.md](apple/detailed-paid.md) — مفصّل، مدفوع
+
+## Android — LINK_ANDROID
+
+- [ ] [android/easy-free.md](android/easy-free.md) — سهل، مجاني
+- [ ] [android/easy-paid.md](android/easy-paid.md) — سهل، مدفوع
+- [ ] [android/detailed-free.md](android/detailed-free.md) — مفصّل، مجاني
+- [ ] [android/detailed-paid.md](android/detailed-paid.md) — مفصّل، مدفوع
+
+## الأمان — واجب دائمًا 🔒
+
+هذا القسم لا يُلغى ولا يحتاج اختيارًا: يعمل تلقائيًا مع أي اختيار في السلة، ولا يُسأل عنه إلا إذا وجب السؤال فعلًا كتعارض أو قرار منتج.
+
+- [x] [skills/README.md](skills/README.md) — المهارات الإلزامية قبل التنفيذ.
+- [x] [lifecycle/security.md](lifecycle/security.md) — مرحلة الأمان.
+- [x] قواعد الأسرار: لا مفاتيح ولا كلمات سر ولا بيانات مستخدمين في مستودع عام؛ الأسرار في مستودعك الخاص وإعدادات بيئته فقط.
+- [x] [legal-sources/README.md](legal-sources/README.md) — أساسيات الكوكيز والشروط والخصوصية من مصادر رسمية.
+
+## قواعد السلة
+
+- مفتاح منصة غير مفعّل يعني لا برومبتات من تلك المنصة، والأمان يبقى مفعّلًا على كل حال.
+- المشترك بين المنصات يُنسخ مرة واحدة، لا يُكرر لكل منصة.
+- ما لم تعلّم عليه لا يدخل مشروعك، وما في قسم الأمان يدخل دائمًا.

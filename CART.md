@@ -33,7 +33,7 @@
 
 - [ ] [android/easy-free.md](android/easy-free.md) — سهل، مجاني
 - [ ] [android/easy-paid.md](android/easy-paid.md) — سهل، مدفوع
-- [ ] [android/detailed-free.md](android/detailed-paid.md) — مفصّل، مجاني
+- [ ] [android/detailed-free.md](android/detailed-free.md) — مفصّل، مجاني
 - [ ] [android/detailed-paid.md](android/detailed-paid.md) — مفصّل، مدفوع
 
 ## الأمان — واجب دائمًا 🔒
