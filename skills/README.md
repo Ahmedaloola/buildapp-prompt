@@ -14,4 +14,5 @@
 
 ## المهارات الحالية
 
-بانتظار أول دفعة.
+- [humanizer-ar-en.md](humanizer-ar-en.md) — natural Arabic/English interface text, banned AI phrases.
+- [deep-platform-audit.md](deep-platform-audit.md) — full platform security/speed setup and the missing-research handoff.

@@ -23,3 +23,7 @@
 ## التحقق قبل الانتقال للمرحلة التالية
 
 - [ ] [TEXT_HERE]
+
+## Pre-launch break test
+
+Before delivering any version, actually test: does any secret key appear in the frontend? Can a normal user read another user's data by changing an ID? Is there a request limit that protects the free tier and the budget from being drained? Security is mandatory and never optional. Source: Gemini, PATCH_BATCH_01.
