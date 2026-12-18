@@ -56,3 +56,9 @@
 - **Goal:** smaller bundle, faster screens, less memory on budget devices.
 - **Prompt:** In {project name} on Android, use Vector Drawables for icons and simple graphics, convert large raster images to compressed WebP at suitable densities, and keep the AAB small so screens load fast and memory stays light on low-end devices.
 - **Source:** Gemini batch 07.
+
+### FLAG_SECURE on sensitive Android screens — [android | easy | free]
+
+- **Goal:** passwords, recovery codes, and financial data cannot be screenshotted or recorded.
+- **Prompt:** On {project name} Android activities or screens showing passwords, recovery codes, or sensitive financial data, enable `WindowManager.LayoutParams.FLAG_SECURE` to block screenshots, screen recording, and content appearing in the Recents screen.
+- **Source:** Gemini batch 08.

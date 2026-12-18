@@ -36,3 +36,7 @@ If {project name} offers account creation, add a clear account-deletion option i
 ## User data export and service shutdown plan — [shared | detailed | paid]
 
 Provide in {project name} a path for users to export their personal data and records in a standard readable format (JSON or CSV) after step-up identity verification, so they can keep a copy before deleting the account or if a feature or the service shuts down later. Source: Gemini batch 07.
+
+## Grace period and ownership transfer for shared content — [shared | detailed | free]
+
+Where {project name} has team data, shared projects, or subscriptions, design a clear grace-period policy before final deletion of departed members or deleted files, with ownership transfer to another team admin so group data never breaks when one personal account is deleted. This complements the real account deletion rule above. Source: Gemini batch 08.

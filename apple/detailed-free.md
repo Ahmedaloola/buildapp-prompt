@@ -50,3 +50,9 @@
 - **Goal:** no SDK surprises at App Store review.
 - **Prompt:** Before uploading any {project name} release to App Store Connect, audit every third-party library (Swift Packages / CocoaPods) for the required `PrivacyInfo.xcprivacy` privacy manifests and Apple-required signatures, and remove any unused analytics or ads SDK because it adds privacy obligations and can cause review rejection.
 - **Source:** Gemini batch 07.
+
+### Safe APNs device token management on iOS — [apple | detailed | free]
+
+- **Goal:** push notifications only ever reach the account currently signed in on the device.
+- **Prompt:** In {project name} on iOS, bind the device push token (`deviceToken`) to an account only after server-verified sign-in, and delete that binding immediately on sign-out or account deletion so a previous user's notifications never reach a new user on the same device. This complements the push notification hygiene rule.
+- **Source:** Gemini batch 08.

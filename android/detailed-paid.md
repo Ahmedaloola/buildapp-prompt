@@ -38,3 +38,9 @@
 - **Goal:** fast first launch and no frozen-app reports after rollout.
 - **Prompt:** To improve first-run experience in {project name} on Android, set a cold-start time budget and add Baseline Profiles for critical paths (home screen, sign-in, main list) to cut frame jank and ANR rates before widening the staged rollout on Google Play.
 - **Source:** Gemini batch 07.
+
+### Play App Signing and upload key protection in CI — [android | detailed | paid]
+
+- **Goal:** the final signing key stays with the store and the upload key never leaks.
+- **Prompt:** Enable Play App Signing in Google Play Console for {project name} so the store holds the final signing key, and store the upload key and its passwords only inside encrypted CI secrets, never committed to Git or shared in chats or email.
+- **Source:** Gemini batch 08.

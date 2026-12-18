@@ -38,3 +38,9 @@
 - **Goal:** paid features unlock only on server-verified Apple transactions.
 - **Prompt:** When selling subscriptions or in-app purchases in {project name} on iOS, never unlock paid features from a local flag on the user's device. Verify signed transactions (JWS) on the server and listen to App Store Server Notifications to sync renewal, cancellation, and refunds into the database automatically.
 - **Source:** Gemini batch 04.
+
+### iOS App Attest integrity verification — [apple | detailed | paid]
+
+- **Goal:** sensitive requests provably come from a genuine, unmodified copy of the app.
+- **Prompt:** For sensitive requests in {project name} on iOS, enable `DCAppAttestService` to prove the request comes from an original unmodified app build. Check `service.isSupported` first, use a unique random server challenge of at least 16 bytes, verify the `attestation` object on the server not in the app, keep Sandbox and production fully separate, and respect gradual rollout of `attestKey` requests.
+- **Source:** Gemini batch 08; Apple Developer — https://developer.apple.com/documentation/devicecheck/establishing-your-app-s-integrity

@@ -52,3 +52,7 @@ When submitting a sensitive form in {project name} (order, transfer, ticket, boo
 ## Proactive monitoring and critical alerts — [shared | detailed | paid]
 
 Connect {project name} production to crash tracking and instant alerts (such as Sentry or the hosting provider) with at least three rules: 5xx error rate above 1% for 5 minutes; repeated failure receiving payment or notification webhooks; and p95 response time crossing the approved threshold. Send alerts to a clear operational channel, not a neglected inbox. Source: Gemini batch 06.
+
+## Per-user quota ledger for variable-cost features — [shared | detailed | paid]
+
+When {project name} runs variable-cost features (AI calls, file conversion, SMS, maps), keep a quota ledger in the database that actually debits the balance on the server before executing the request and refunds the remainder on failure, with daily and monthly caps per account and per API key. Source: Gemini batch 08.

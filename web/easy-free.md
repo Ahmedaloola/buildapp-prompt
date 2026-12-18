@@ -56,3 +56,15 @@
 - **Goal:** no secret key ever ships to the browser.
 - **Prompt:** In modern {project name} web projects, never put a secret key behind client-exposed prefixes such as `NEXT_PUBLIC_`, `VITE_`, or `REACT_APP_`. Add an automated post-build step that scans the output files (`dist/` or `.next/static/`) for secret key patterns and fails the deploy pipeline on any match.
 - **Source:** Gemini batch 07.
+
+### Cross-Origin-Opener-Policy window isolation — [web | easy | free]
+
+- **Goal:** external pages cannot reach your app window through `window.opener`.
+- **Prompt:** In {project name} responses, send `Cross-Origin-Opener-Policy: same-origin` to stop external pages accessing your window via `window.opener`. If the site relies on popups for payment or external sign-in (OAuth), use `same-origin-allow-popups` as the balanced alternative.
+- **Source:** Gemini batch 08; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Opener-Policy
+
+### Standard autocomplete attributes in account forms — [web | easy | free]
+
+- **Goal:** password managers fill credentials safely and users are never blocked from pasting.
+- **Prompt:** In {project name} account forms, add standard `autocomplete` attributes (`email`, `username`, `current-password`, `new-password`, `one-time-code`) so password managers and browsers autofill safely, and never block pasting a password (`onPaste`) in sign-in fields.
+- **Source:** Gemini batch 08.

@@ -56,3 +56,9 @@
 - **Goal:** web interfaces usable by everyone, verified against a real standard.
 - **Prompt:** When building and reviewing {project name} web interfaces, follow W3C WCAG 2.2 level AA across its four principles (perceivable, operable, understandable, robust), especially never hiding the focused element behind fixed bars, allowing authentication without complex cognitive tests where possible, and providing clear text alternatives for images and media.
 - **Source:** Gemini batch 07; W3C WCAG 2.2 — https://www.w3.org/TR/WCAG22/
+
+### Safe cross-window postMessage communication — [web | detailed | free]
+
+- **Goal:** window messaging never leaks data to or accepts commands from the wrong origin.
+- **Prompt:** If {project name} uses `window.postMessage` between a window and an `<iframe>`, always set the explicit target origin when sending instead of `'*'` for any non-public data. In the `message` listener, first verify `event.origin` matches the allowlist exactly, then validate the data structure before acting on it.
+- **Source:** Gemini batch 08.

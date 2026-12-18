@@ -108,3 +108,15 @@ Add to {project name} security settings a list of active sessions showing device
 ## Data classification and column-level encryption — [shared | detailed | paid]
 
 Before designing the {project name} database, classify every column as public, internal, personal, or highly sensitive (such as national ID or bank accounts). Apply application-level `AES-256-GCM` encryption to highly sensitive columns, storing the `key_version` in the same row so re-encryption during key rotation stays manageable. Source: Gemini batch 07.
+
+## Safe text search and ReDoS prevention — [shared | detailed | free]
+
+In {project name} search and filter fields, cap search text length (such as 100 characters) and use a full-text search index (FTS) or parameterized queries instead of building dynamic regular expressions from user input on the server. This prevents catastrophic backtracking freezing the main thread and slowing the database. Source: Gemini batch 08.
+
+## Prevent account takeover via unverified OAuth linking — [shared | easy | free]
+
+In {project name}, when signing in through an external provider (Google, Apple, or others), never auto-merge with an existing local account based on email alone unless the provider confirmed email ownership (`email_verified === true`) or the user explicitly verifies with their local password. Source: Gemini batch 08.
+
+## Request body size limits — [shared | detailed | free]
+
+In the {project name} API server, enforce a strict cap on JSON request body size (such as 100KB–1MB for normal routes) and on uploads before parsing them into memory, returning `HTTP 413 Payload Too Large` for anything over the limit, to prevent memory-exhaustion DoS. Source: Gemini batch 08.

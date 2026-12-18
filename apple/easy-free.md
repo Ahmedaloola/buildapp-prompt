@@ -56,3 +56,9 @@
 - **Goal:** subscribers can always recover and manage what they paid for.
 - **Prompt:** If {project name} on iOS offers subscriptions or non-consumable purchases, add a clear Restore Purchases button in the subscription screen or settings, a direct link to Apple's subscription management page, and a clear explanation of renewal price, period, and cancellation terms before the purchase button.
 - **Source:** Gemini batch 07.
+
+### Hide sensitive screens in the iOS app switcher — [apple | easy | free]
+
+- **Goal:** balances, personal data, and verification codes never show in the system app-switcher snapshot.
+- **Prompt:** On {project name} iOS screens showing financial balances, personal data, or verification codes, show a blur layer or neutral logo when the app becomes inactive (`scenePhase == .inactive` or `.background`) so sensitive data never appears in the snapshot the system saves for the app switcher.
+- **Source:** Gemini batch 08.

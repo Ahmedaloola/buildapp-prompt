@@ -40,3 +40,7 @@ Before launch or paid marketing campaigns for {project name}, run a load test (s
 ## Automated test pyramid in CI — [shared | detailed | paid]
 
 Add three automated test layers to {project name} running in CI before merge: unit tests for calculations, business rules, and discounts; integration tests verifying permission rules against a real test database; and contract tests guaranteeing API responses match the agreed schema so older mobile apps never break. This builds on the E2E smoke suite above. Source: Gemini batch 06.
+
+## Automated authorization matrix tests — [shared | detailed | paid]
+
+Create in the {project name} CI pipeline an automated test table that hits every sensitive endpoint with four identities: signed out, a normal user who does not own the resource, the resource owner, and an admin. The first two must always receive `401`/`403`/`404` without leaking a single field of the record. Source: Gemini batch 08.

@@ -56,3 +56,11 @@ In the database and server calculations of {project name}, never store prices, b
 ## ETag/If-Match against silent overwrites — [shared | detailed | free]
 
 In shared or sensitive edit forms in {project name}, return a version token (`ETag` or numeric `version`) with the response. On `PUT`/`PATCH` the server verifies the version (`If-Match` or `version`) and rejects conflicting edits with `HTTP 409 Conflict`, offering the user a refresh instead of silently erasing someone else's changes. Source: Gemini batch 07.
+
+## Unified API error code structure — [shared | easy | free]
+
+Design {project name} error responses in one fixed shape across every endpoint: a stable programmable `code` string (such as `AUTH_TOKEN_EXPIRED` or `QUOTA_EXCEEDED`), a short `message` translated to the user's language, and a `request_id` for tracing. The client must never match human message text to make logic decisions. Source: Gemini batch 08.
+
+## Strip debug logs from production builds — [shared | easy | free]
+
+Configure the {project name} build to remove or disable development `console.log`, `print`, and `Log.d` statements in production builds, and never print tokens, auth responses, or personal data even in shared development environments. Source: Gemini batch 08.
