@@ -1,0 +1,88 @@
+# Web — المواقع — سهل مجاني (Easy Free)
+
+برومبتات قصيرة جاهزة بأدوات مجانية، للمبتدئ أو للبداية السريعة.
+
+> الحالة: بانتظار أول دفعة. لا يُلصق هنا إلا ما يخص Web — المواقع بنوع «سهل مجاني» فقط، وكل برومبت في قسمه المستقل.
+
+## قالب إضافة برومبت
+
+انسخ هذا القالب لكل برومبت جديد، ولا تكدّس البرومبتات تحت بعضها بدون أقسام:
+
+### [TEXT_HERE: اسم البرومبت]
+
+- **التصنيف الإلزامي:** منصة | مستوى (easy/detailed) | نوع (free مجاني/paid مدفوع)
+- **الهدف:** [TEXT_HERE]
+- **متى يُستخدم:** [TEXT_HERE]
+- **الأدوات المطلوبة:** [TEXT_HERE]
+- **المتغيرات:** [TEXT_HERE]
+
+**البرومبت:**
+
+```text
+[TEXT_HERE]
+```
+
+- **ملاحظات:** [TEXT_HERE]
+- **المصدر / المساهم:** [TEXT_HERE]
+
+## البرومبتات
+
+### Strict CORS on the server — [web | easy | free]
+
+- **Goal:** no cross-origin hole in the web/API server.
+- **Prompt:** In the web and API server of {project name}, never set `Access-Control-Allow-Origin: *` together with `Access-Control-Allow-Credentials: true`. Define an exact origin allowlist for production and development through environment variables, and reject unused headers and HTTP methods.
+- **Source:** Gemini batch 03.
+
+### HSTS and permanent HTTPS — [web | easy | free]
+
+- **Goal:** browsers never fall back to plain HTTP on the production domain.
+- **Prompt:** On the production domain of {project name}, permanently redirect HTTP to HTTPS with `301`, and send `Strict-Transport-Security: max-age=31536000; includeSubDomains` on HTTPS responses only, never on HTTP responses. Verify every subdomain supports HTTPS before enabling `includeSubDomains` or `preload`.
+- **Source:** Gemini batch 04; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security
+
+### Bundle budget and code splitting — [web | easy | free]
+
+- **Goal:** the first page stays light and fast.
+- **Prompt:** In the {project name} web app, cap the initial JavaScript loaded on the home page (for example 200KB gzipped as a starting limit), and lazy-load secondary routes, admin panels, and heavy charts with dynamic imports. Never add a whole library just to call one function that can be imported alone or written locally.
+- **Source:** Gemini batch 05.
+
+### Permissions-Policy browser capability lockdown — [web | easy | free]
+
+- **Goal:** embedded scripts and iframes cannot request device permissions behind the user.
+- **Prompt:** On the {project name} site, send a `Permissions-Policy` header disabling unneeded browser capabilities by default (for example `microphone=(), camera=(), geolocation=()`). If a feature is required, scope it to your own origin only `(self)` or to explicitly trusted origins.
+- **Source:** Gemini batch 06; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy
+
+### Build bundle scan for leaked secret env vars — [web | easy | free]
+
+- **Goal:** no secret key ever ships to the browser.
+- **Prompt:** In modern {project name} web projects, never put a secret key behind client-exposed prefixes such as `NEXT_PUBLIC_`, `VITE_`, or `REACT_APP_`. Add an automated post-build step that scans the output files (`dist/` or `.next/static/`) for secret key patterns and fails the deploy pipeline on any match.
+- **Source:** Gemini batch 07.
+
+### Cross-Origin-Opener-Policy window isolation — [web | easy | free]
+
+- **Goal:** external pages cannot reach your app window through `window.opener`.
+- **Prompt:** In {project name} responses, send `Cross-Origin-Opener-Policy: same-origin` to stop external pages accessing your window via `window.opener`. If the site relies on popups for payment or external sign-in (OAuth), use `same-origin-allow-popups` as the balanced alternative.
+- **Source:** Gemini batch 08; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Opener-Policy
+
+### Standard autocomplete attributes in account forms — [web | easy | free]
+
+- **Goal:** password managers fill credentials safely and users are never blocked from pasting.
+- **Prompt:** In {project name} account forms, add standard `autocomplete` attributes (`email`, `username`, `current-password`, `new-password`, `one-time-code`) so password managers and browsers autofill safely, and never block pasting a password (`onPaste`) in sign-in fields.
+- **Source:** Gemini batch 08.
+
+### Cross-Origin-Resource-Policy for private resources — [web | easy | free]
+
+- **Goal:** external sites cannot load your sensitive resources in `no-cors` mode.
+- **Prompt:** In {project name} API and private-file responses, send `Cross-Origin-Resource-Policy: same-origin` (or `same-site` only for resources shared across your own subdomains) to stop external sites loading sensitive resources and reduce XS-Leaks/XSSI risk.
+- **Source:** Gemini batch 09; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Resource-Policy
+
+### Self-hosted fonts without text flash — [web | easy | free]
+
+- **Goal:** text appears instantly and no third-party font host sees your visitors.
+- **Prompt:** In {project name}, prefer self-hosting `WOFF2` font files instead of external providers that reduce privacy and add a DNS lookup. Set `font-display: swap` and preload only the core fonts so text shows immediately without delay.
+- **Source:** Gemini batch 10.
+
+### Protected cookie prefixes (__Host- and __Secure-) — [web | easy | free]
+
+- **Goal:** session cookies a subdomain cannot overwrite or read.
+- **Prompt:** In {project name}, harden sensitive session cookies with the `__Host-` name prefix, which forces the browser to require `Secure`, `Path=/`, and no `Domain` attribute so subdomains cannot replace or read the cookie; use `__Secure-` to bind to HTTPS only when a specific subdomain is needed.
+- **Source:** Gemini batch 11; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie

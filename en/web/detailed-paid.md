@@ -1,0 +1,64 @@
+# Web — المواقع — مفصّل مدفوع (Detailed Paid)
+
+برومبتات مفصّلة خطوة خطوة بأدوات أو خدمات مدفوعة.
+
+> الحالة: بانتظار أول دفعة. لا يُلصق هنا إلا ما يخص Web — المواقع بنوع «مفصّل مدفوع» فقط، وكل برومبت في قسمه المستقل.
+
+## قالب إضافة برومبت
+
+انسخ هذا القالب لكل برومبت جديد، ولا تكدّس البرومبتات تحت بعضها بدون أقسام:
+
+### [TEXT_HERE: اسم البرومبت]
+
+- **التصنيف الإلزامي:** منصة | مستوى (easy/detailed) | نوع (free مجاني/paid مدفوع)
+- **الهدف:** [TEXT_HERE]
+- **متى يُستخدم:** [TEXT_HERE]
+- **الأدوات المطلوبة:** [TEXT_HERE]
+- **المتغيرات:** [TEXT_HERE]
+
+**البرومبت:**
+
+```text
+[TEXT_HERE]
+```
+
+- **ملاحظات:** [TEXT_HERE]
+- **المصدر / المساهم:** [TEXT_HERE]
+
+## البرومبتات
+
+### Technical SEO and canonical readiness — [web | detailed | paid]
+
+- **Goal:** public pages index once, cleanly, with shareable metadata.
+- **Prompt:** For indexable public pages in {project name}, set an absolute `canonical` tag per page to avoid duplicate content, ship `robots.txt` blocking the admin panel and private routes, and auto-update `sitemap.xml`. Give every page unique `title`, `description`, and Open Graph tags, and make core content available in the returned HTML without depending entirely on late browser fetching.
+- **Source:** Gemini batch 04.
+
+### Healthchecks and graceful shutdown — [web | detailed | paid]
+
+- **Goal:** deploys and restarts never drop in-flight requests.
+- **Prompt:** In the {project name} server, expose two separate endpoints: `/healthz` proving the process is alive and responding immediately, and `/readyz` verifying the database and critical dependencies. Handle `SIGTERM` by stopping new requests, finishing in-flight ones, then closing database connections cleanly before restart during deploys.
+- **Source:** Gemini batch 05.
+
+### Safe Service Worker caching, no private data — [web | detailed | paid]
+
+- **Goal:** offline speed without leaking one user's data to the next.
+- **Prompt:** If the {project name} site uses a Service Worker for offline support or speed, cache only public static interface files (CSS/JS/public images). Never store account-private API responses or token-protected content in shared Cache Storage, and clear the cache on sign-out so a previous user's data never appears on a shared device.
+- **Source:** Gemini batch 06.
+
+### No-store caching for sensitive responses — [web | detailed | paid]
+
+- **Goal:** private data never sits in browser or intermediary caches.
+- **Prompt:** On the {project name} site, send `Cache-Control: no-store, private` on every API response carrying account, payment, token, or profile data, and on admin pages, so sensitive data is never kept in browser cache or CDN/proxy intermediaries on shared devices and networks.
+- **Source:** Gemini batch 07.
+
+### Core Web Vitals CI gate — [web | detailed | paid]
+
+- **Goal:** main-page performance never regresses past the agreed threshold.
+- **Prompt:** Before merging main interface changes in {project name}, run automated measurement (such as Lighthouse CI) on core pages for LCP, CLS, and INP, and block the merge when performance regresses past the agreed threshold.
+- **Source:** Gemini batch 09.
+
+### BREACH awareness for compressed responses — [web | detailed | paid]
+
+- **Goal:** short secrets cannot be inferred from compression size differences.
+- **Prompt:** In {project name}, never mix short secrets or static CSRF tokens into the same compressed (`Gzip`/`Brotli`) HTML/JSON response that reflects user-controlled input in the same request. Keep CSRF tokens in separate headers or cookies, or randomize the token per request (masking), so the secret cannot be inferred from compression size differences.
+- **Source:** Gemini batch 11.
