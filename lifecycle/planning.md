@@ -32,3 +32,7 @@ Before building any screen, define one shared data contract (`api-contract.json`
 ## Timeline gate — [shared | detailed | free]
 
 Estimate realistic days per phase — design, code, integration, testing, publishing — and name every task that needs a human: accounts, API keys, store approvals. Source: Gemini, PATCH_BATCH_01.
+
+## Budget caps before paid services — [shared | detailed | paid]
+
+Before calling any paid service, tie the project budget to a consumption table: split the set amount across database, hosting, backups, then paid APIs, and enforce a daily or monthly spending cap with automatic stop barriers so attacks or retry loops cannot drain the balance. Source: Gemini, batch 02.

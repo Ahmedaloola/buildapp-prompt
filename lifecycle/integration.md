@@ -24,3 +24,7 @@
 ## التحقق قبل الانتقال للمرحلة التالية
 
 - [ ] [TEXT_HERE]
+
+## Offline-first sync queue — [shared | detailed | free]
+
+The connection layer is asynchronous and offline-first: when the connection drops or the server is down, edits are stored locally in the project's own store and queued, then synced automatically when the connection returns, with conflict checks before applying. No data may be lost to a disconnect, and no shallow sync code. Source: Gemini, batch 02.

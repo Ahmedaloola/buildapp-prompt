@@ -28,3 +28,7 @@ Paid extension: derive the palette from one brand hue with fixed saturation/ligh
 Paid extension: simulate deuteranopia/protanopia on charts and status colors; status must survive by shape, label, or position. Test the primary screen outdoors-level brightness: if the main action disappears in glare, raise its contrast or size.
 
 Source: Ahmed's rule change 2026-12-18 — colors and design are required as an organized skill; Gemini PATCH_BATCH_01 destination restored.
+
+## Palette by product type, before any interface — [shared | easy+detailed | free]
+
+Before writing any interface, pick the palette for the product type: white or black with one accent color for AI products, stronger contrast and measured gradients for commerce and finance. Button, background, and border roles follow the palette-roles section above. Source: Gemini, batch 02.
