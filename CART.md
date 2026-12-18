@@ -42,6 +42,7 @@ Priority order on any conflict: security > accuracy and no invention > completen
 
 هذا القسم لا يُلغى ولا يحتاج اختيارًا ولا طلبًا منك: يُفعَّل تلقائيًا مع أي اختيار في السلة، مهما كانت منصتك أو مستواك. لا يُسأل عنه إلا إذا وجب السؤال فعلًا، مثل تعارض بين قاعدتين أو قرار منتج يغيّر التنفيذ.
 
+- [x] [skills/classification-letters.md](skills/classification-letters.md) — كود حرفين لكل وحدة: الأهمية أولًا (A قاتل، B أساسي، C تحسين) ثم التصنيف (S أمان، W ويب، I آبل، D أندرويد، L دورة حياة، K مهارة)، مثال `A-S`؛ ابحث بالكود أو بحرف واحد، وكل وحدة جديدة تأخذ كودها.
 - [x] [skills/model-knowledge.md](skills/model-knowledge.md) — معرفة النماذج من الخطوة ٢؛ **إجباري: أي ذكاء اصطناعي يقرأ السلة والملف ذا قبل الشغل**، لأن السلة بدون قراءتها ممكن تكون عشوائية ومو منطقية، وقراءتها تعرّفه وش مختار ووش واجب ووش فرّغته النماذج قبله.
 - [x] [skills/README.md](skills/README.md) — مهارات الأمان والمهارات الإلزامية التي يقرأها الذكاء الاصطناعي قبل التنفيذ.
 - [x] [lifecycle/security.md](lifecycle/security.md) — مرحلة الأمان، مع مرحلة التطوير الحالية من [lifecycle/](lifecycle/): planning، design-ui، code، integration، testing، publishing.

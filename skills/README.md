@@ -14,6 +14,7 @@
 
 ## المهارات الحالية
 
+- [classification-letters.md](classification-letters.md) — two-letter code per unit: importance (A critical, B core, C improvement) then category (S/W/I/D/L/K), e.g. `A-S`. [shared | detailed | free]
 - [model-knowledge.md](model-knowledge.md) — what each model emptied about itself in Step 2; read with the cart before working. [shared | detailed | free]
 - [humanizer-ar-en.md](humanizer-ar-en.md) — natural Arabic/English interface text, banned AI phrases.
 - [deep-platform-audit.md](deep-platform-audit.md) — full platform security/speed setup and the missing-research handoff. [shared | detailed | free]

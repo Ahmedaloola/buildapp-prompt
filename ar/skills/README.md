@@ -4,6 +4,7 @@
 
 كل مهارة ملف مستقل بقواعد واضحة قابلة للتنفيذ والتحقق، لا كلام عام. قالب كتابة مهارة جديدة في [skill-template.md](skill-template.md).
 
+- [classification-letters.md](classification-letters.md) — كود حرفين لكل وحدة: الأهمية (A قاتل، B أساسي، C تحسين) ثم التصنيف (S/W/I/D/L/K)، مثال `A-S`. [مشترك | مفصّل | مجاني]
 - [model-knowledge.md](model-knowledge.md) — وش فرّغه كل نموذج عن نفسه في الخطوة ٢؛ يُقرأ مع السلة قبل الشغل. [مشترك | مفصّل | مجاني]
 - [humanizer-ar-en.md](humanizer-ar-en.md) — نصوص واجهة عربية وإنجليزية طبيعية، وعبارات ذكاء اصطناعي محظورة.
 - [deep-platform-audit.md](deep-platform-audit.md) — إعداد أمان وسرعة المنصة كاملة، وبروتوكول العجز عن البحث. [مشترك | مفصّل | مجاني]
