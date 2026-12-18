@@ -14,6 +14,7 @@
 
 ## المهارات الحالية
 
+- [model-knowledge.md](model-knowledge.md) — what each model emptied about itself in Step 2; read with the cart before working. [shared | detailed | free]
 - [humanizer-ar-en.md](humanizer-ar-en.md) — natural Arabic/English interface text, banned AI phrases.
 - [deep-platform-audit.md](deep-platform-audit.md) — full platform security/speed setup and the missing-research handoff. [shared | detailed | free]
 - [brand-color-engine.md](brand-color-engine.md) — organized palettes, contrast gates, button-state colors, brand identity tokens. [shared | detailed | free base + paid extensions]
