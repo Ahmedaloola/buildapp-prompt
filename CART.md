@@ -2,6 +2,8 @@
 
 السلة تحمل كل ملفات المشروع كاملة. نزّل المشروع كله من GitHub أولًا، ثم انسخ هذا الملف نسختك الخاصة وعلّم فيه على ما تريده واترك ما لا تريده. لا تأخذ كل شيء؛ خذ ما يناسب منصاتك ومستواك وميزانيتك — ما عدا الأمان: واجب دائمًا كما في قسمه تحت.
 
+Priority order on any conflict: security > accuracy and no invention > completeness of scope > brevity and presentation. The cart is a stage-based loader: activate only your current stage's rules plus the core security rules.
+
 ## خطوات البدء
 
 1. **نزّل المشروع كاملًا** من GitHub: زر **Code ← Download ZIP** أو `git clone`، حتى تكون كل الملفات عندك وتتقضى منها محليًا.

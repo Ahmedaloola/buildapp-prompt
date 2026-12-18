@@ -15,6 +15,19 @@ Everything a model says in **Step 2** (emptying its knowledge) is filed here as 
 
 <!-- New Step 2 units are filed here, one section per model, each unit classified. -->
 
-### Awaiting first Step 2
+### Gemini — Step 2
 
-- [shared | detailed | free] No model has emptied its knowledge yet. The first Step 2 output will be filed here verbatim in classified units.
+- [shared | detailed | free] **Lost in the Middle:** Attention is highest at the start and end of a prompt and weakens in the middle; put the fatal constants in the first 10% and the final verification gate and output format in the last 10%.
+- [shared | detailed | free] **Negative Prompting:** A prohibition keeps the concept active; turn every "don't" into a positive instruction with a check, such as implementing each function in full or writing [TEXT_HERE] and stopping, with no TODO or mock left behind.
+- [shared | detailed | free] **Completion and sycophancy bias:** Give the model explicit permission to stop and say "I don't know"; stopping when information is missing is success, not failure.
+- [shared | detailed | free] **Instruction Dilution:** Treat the cart as a stage-based loader; activate only the current stage's rules plus the core security rules, because a focused few get executed more than a crowded many.
+- [shared | detailed | free] **Verification Anchor:** Attach a verification proof to every important rule, such as stating where the server checked resource ownership, how injection was prevented, and which environment variable stayed out of the client.
+- [shared | detailed | free] **Draft → Attack → Fix:** Build the slice, then review it as an independent reviewer against identifier tampering, malicious input, and an exposed secret, and fix failures before showing the result.
+- [shared | detailed | free] **Precedence:** When rules conflict, security wins, then accuracy and no invention, then completeness of the requested scope, then brevity and presentation.
+- [shared | detailed | free] **Output Contract:** Use a strict output template and unified variables such as {project name}, {domain}, {platform}, and {country}, defined once.
+- [shared | detailed | free] **Token Anchoring:** Keep explanations in natural Arabic in the Arabic version while leaving technical terms in their exact English form, such as HttpOnly, SameSite, RLS, PKCE, and CSP.
+- [shared | detailed | free] **Named gap:** Name the requested batch's domain instead of only saying "don't repeat"; repeats drop and depth rises.
+- [shared | detailed | free] **Freshness Tagging:** Put a [verify live at build time] tag beside any version number, plan limit, or store policy that changes over time.
+- [shared | detailed | free] **Micro Contrast Pairs:** A two-line weak-versus-correct example, kept exact, teaches the standard faster than a long explanation.
+- [shared | detailed | free] **Token Efficiency:** Pass models a compact index of name plus a 5–8 word fingerprint of each idea, and keep the full detail with Muse.
+- [shared | detailed | free] **Its private boundary:** It does not reveal internal architecture, weights, training data, system prompts, or an internal version that is not visible to it.
