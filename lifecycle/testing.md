@@ -48,3 +48,7 @@ Create in the {project name} CI pipeline an automated test table that hits every
 ## API contract drift and broken-link checks in CI — [shared | detailed | paid]
 
 Add an automated check to the {project name} deployment pipeline comparing actual API response schemas against the documented contract (`api-contract.json` or OpenAPI) to catch any removed field or type change that could break mobile apps, plus an automated check of internal and legal links so none returns `404`. Source: Gemini batch 09.
+
+## Mandatory regression test for every found bug — [shared | easy | free]
+
+In the {project name} development workflow, every bug found in production or testing is closed only after adding an automated test that fails before the fix and passes after it, so the same bug cannot return during refactoring or library updates. Source: Gemini batch 11.

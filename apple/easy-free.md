@@ -74,3 +74,9 @@
 - **Goal:** disconnection reads as a calm state, never a cryptic technical error.
 - **Prompt:** In {project name} on iOS, use `NWPathMonitor` to track connectivity changes, show a quiet status bar when offline instead of vague technical errors, retry failed requests smoothly when the network returns, and always offer a retry button.
 - **Source:** Gemini batch 10.
+
+### Reduce Motion and high contrast on iOS — [apple | easy | free]
+
+- **Goal:** interface respects the user's motion and contrast preferences.
+- **Prompt:** In {project name} on iOS, honor `accessibilityReduceMotion` by stopping decorative motion and heavy transitions in favor of a simple fade, and use semantic system colors so the interface adapts automatically to Increase Contrast and dark mode.
+- **Source:** Gemini batch 11.

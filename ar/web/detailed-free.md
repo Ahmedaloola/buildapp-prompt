@@ -68,3 +68,9 @@
 - **الهدف:** عزل الصفحة للميزات المتقدمة دون كسر الموارد المضمنة.
 - **النص:** عند حاجة موقع {اسم المشروع} لعزل الصفحة، مثل ميزات تتطلب `crossOriginIsolated`، أرسل `Cross-Origin-Embedder-Policy: require-corp` بعد التأكد أن كل مورد خارجي مضمن يرسل ترويسة `CORP` أو يُطلب بوضع CORS. جرّب أولًا `Cross-Origin-Embedder-Policy-Report-Only` حتى لا تتعطل الصور أو الخطوط الخارجية.
 - **المصدر:** دفعة Gemini العاشرة؛ MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy
+
+### حماية الموقع من XSS عبر ملفات SVG المرفوعة — [web | مفصل | مجاني]
+
+- **الهدف:** SVG مرفوع من مستخدم لا ينفذ سكربت داخل نطاق الموقع أبدًا.
+- **البرومبت:** لا تعرض ملفات `SVG` التي رفعها المستخدمون مباشرة داخل `<iframe>` أو `<object>` أو بشكل مضمّن (`inline <svg>`) في موقع {اسم المشروع} لأن SVG يدعم تنفيذ JavaScript. حوّل الصور المرفوعة إلى صيغة نقطية آمنة (`WebP`/`PNG`) أو اعرض SVG عبر وسم `<img>` من نطاق منفصل مع ترويسة `Content-Disposition: attachment` عند التنزيل المباشر.
+- **المصدر:** دفعة Gemini الحادية عشرة.

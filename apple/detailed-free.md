@@ -68,3 +68,9 @@
 - **Goal:** no unused capability widens the attack surface or stalls review.
 - **Prompt:** Before archiving {project name} for the App Store, review the `.entitlements` file and remove every unused capability (such as iCloud, Push, Keychain Sharing, or Background Modes); each enabled capability expands the attack surface and can complicate store review for no benefit.
 - **Source:** Gemini batch 10.
+
+### Native encryption with CryptoKit and Secure Enclave — [apple | detailed | free]
+
+- **Goal:** signing, hashing, and encryption through Apple's official framework, private keys never leaving secure hardware.
+- **Prompt:** When {project name} on Apple platforms needs a digital signature, hashing, or data encryption, use the official `CryptoKit` framework (`SHA256`, `HMAC`, `AES.GCM`, `ChaChaPoly`) instead of unverified third-party libraries. For highly sensitive private signing keys, create them inside the `SecureEnclave` so the private key never leaves the secure hardware.
+- **Source:** Gemini batch 11; Apple Developer — https://developer.apple.com/documentation/cryptokit

@@ -50,3 +50,9 @@
 - **Goal:** critical paths proven on real devices before the public sees a major update.
 - **Prompt:** In {project name} on iOS, never ship a major update straight to the public. Distribute it first through TestFlight (internal testers, then external if needed), enable crash report collection from Xcode Organizer, and verify critical paths (sign-in, purchase, payment, deletion) on real devices across iOS versions before launch.
 - **Source:** Gemini batch 10.
+
+### Encryption compliance declaration in Xcode — [apple | detailed | paid]
+
+- **Goal:** no export-compliance delay on every TestFlight or App Store upload.
+- **Prompt:** In the `Info.plist` of {project name} on iOS, set `ITSAppUsesNonExemptEncryption` accurately according to actual encryption use (for example standard HTTPS/ATS only, or system exemptions), so TestFlight and App Store review are not delayed by encryption export questions on every upload.
+- **Source:** Gemini batch 11.

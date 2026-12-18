@@ -80,3 +80,9 @@
 - **Goal:** page isolation for advanced features without breaking embedded resources.
 - **Prompt:** When {project name} needs page isolation (such as features requiring `crossOriginIsolated`), send `Cross-Origin-Embedder-Policy: require-corp` only after confirming every embedded external resource sends a `CORP` header or is requested with CORS (`crossorigin`). Trial it first as `Cross-Origin-Embedder-Policy-Report-Only` so external images and fonts do not break.
 - **Source:** Gemini batch 10; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy
+
+### SVG upload XSS guard — [web | detailed | free]
+
+- **Goal:** user-uploaded SVG never executes script inside the site origin.
+- **Prompt:** Never render user-uploaded `SVG` files directly inside an `<iframe>`, `<object>`, or inline `<svg>` in {project name}, because SVG can execute JavaScript. Convert uploaded images to a safe raster format (`WebP`/`PNG`), or serve SVG through an `<img>` tag from a separate domain with `Content-Disposition: attachment` on direct download.
+- **Source:** Gemini batch 11.

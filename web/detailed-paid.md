@@ -56,3 +56,9 @@
 - **Goal:** main-page performance never regresses past the agreed threshold.
 - **Prompt:** Before merging main interface changes in {project name}, run automated measurement (such as Lighthouse CI) on core pages for LCP, CLS, and INP, and block the merge when performance regresses past the agreed threshold.
 - **Source:** Gemini batch 09.
+
+### BREACH awareness for compressed responses — [web | detailed | paid]
+
+- **Goal:** short secrets cannot be inferred from compression size differences.
+- **Prompt:** In {project name}, never mix short secrets or static CSRF tokens into the same compressed (`Gzip`/`Brotli`) HTML/JSON response that reflects user-controlled input in the same request. Keep CSRF tokens in separate headers or cookies, or randomize the token per request (masking), so the secret cannot be inferred from compression size differences.
+- **Source:** Gemini batch 11.

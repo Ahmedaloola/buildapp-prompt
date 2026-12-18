@@ -68,3 +68,9 @@
 - **Goal:** phishing-resistant sign-in through the official system flow.
 - **Prompt:** For passkey sign-in in {project name} on Android, use `CredentialManager` (`createCredential`) instead of building a custom password-only flow. Use a random user ID (16 bytes) containing no email or personal name, and verify on the server that the key origin matches the official allowlist built from the app signing certificate `SHA-256` fingerprint.
 - **Source:** Gemini batch 10; Android Developers — https://developer.android.com/identity/passkeys/create-passkeys
+
+### Strict validation of external Intent data on Android — [android | detailed | free]
+
+- **Goal:** exported components treat every incoming value as untrusted.
+- **Prompt:** In any `Activity`, `Service`, or `Receiver` in {project name} that is openable from outside the app (`exported="true"`), treat all values in `intent.extras` and `intent.data` as untrusted input: verify presence, type, length, and range, and never perform internal redirection using an `Intent` passed from an external party.
+- **Source:** Gemini batch 11.

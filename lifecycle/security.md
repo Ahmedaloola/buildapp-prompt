@@ -144,3 +144,15 @@ On the {project name} server (especially JavaScript/TypeScript), never merge use
 ## Anti-scraping for public lists — [shared | detailed | paid]
 
 For public read-only routes in {project name} (prices, catalog, directory, search results), cap allowed pagination depth, apply graduated rate limits per IP, and never expose simple sequential IDs (`1, 2, 3`) in public URLs; use unpredictable identifiers (`UUID` or `Slug`). Source: Gemini batch 10.
+
+## GraphQL depth and complexity limits — [shared | detailed | free]
+
+If {project name} exposes a GraphQL API, cap query depth and query complexity so nested circular queries cannot exhaust the processor. Disable `Introspection` in production so the internal data schema is not exposed, and enforce authorization inside every resolver, not only at the route level. Source: Gemini batch 11.
+
+## Short-lived signed URLs for private files — [shared | easy | free]
+
+When generating temporary access links (signed URLs) for private files or images in {project name}, give them the shortest practical lifetime (such as 5 to 15 minutes for immediate view or download). Never store the signed URL itself in the database; store only the internal file path and generate the link on request after checking permission. Source: Gemini batch 11.
+
+## Session fixation prevention — [shared | detailed | free]
+
+In {project name}, generate a brand-new session ID and invalidate the previous one on successful sign-in, on privilege elevation (such as entering admin mode), and when two-factor authentication is enabled. Never accept a session ID arriving from a URL (`?sid=`). Source: Gemini batch 11.

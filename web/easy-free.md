@@ -80,3 +80,9 @@
 - **Goal:** text appears instantly and no third-party font host sees your visitors.
 - **Prompt:** In {project name}, prefer self-hosting `WOFF2` font files instead of external providers that reduce privacy and add a DNS lookup. Set `font-display: swap` and preload only the core fonts so text shows immediately without delay.
 - **Source:** Gemini batch 10.
+
+### Protected cookie prefixes (__Host- and __Secure-) — [web | easy | free]
+
+- **Goal:** session cookies a subdomain cannot overwrite or read.
+- **Prompt:** In {project name}, harden sensitive session cookies with the `__Host-` name prefix, which forces the browser to require `Secure`, `Path=/`, and no `Domain` attribute so subdomains cannot replace or read the cookie; use `__Secure-` to bind to HTTPS only when a specific subdomain is needed.
+- **Source:** Gemini batch 11; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie

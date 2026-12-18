@@ -64,3 +64,15 @@ Before sending verification, invoice, or notification mail from the {project nam
 ## Generate API clients from one contract (OpenAPI Codegen) — [shared | detailed | paid]
 
 When {project name} runs on more than one platform (Web, iOS, Android), generate data models and API call functions for each platform automatically from one contract file (`openapi.yaml` or `api-contract.json`) inside the build pipeline. This prevents field name and type drift between teams and surfaces errors at compile time, not in production. Source: Gemini batch 10.
+
+## Transactional outbox pattern — [shared | detailed | free]
+
+In {project name}, when one action must update the database and send an event to an external service (mail, notification, accounting, sync), write the event into an `outbox` table inside the same database transaction that updates the record. A background worker processes the table and sends events, guaranteeing none is lost if the network fails at save time. Source: Gemini batch 11.
+
+## Distributed tracing with OpenTelemetry — [shared | detailed | paid]
+
+When {project name} has multiple services or depends on external APIs, pass one unified `trace_id` from the frontend through the API to the database and background jobs (using OpenTelemetry or equivalent), cutting diagnosis time for failures and slowness instead of searching disconnected logs blindly. Source: Gemini batch 11.
+
+## Payments: general idea and worldwide providers — [shared | detailed | paid]
+
+Explain payments in {project name} as a general idea first: checkout, payment provider, webhook confirmation on the server, refunds, and subscriptions, using the famous payment services used across countries (such as Stripe, PayPal, Adyen, Checkout.com, and wallet payments like Apple Pay and Google Pay) as the general options. Availability and conditions differ from country to country — a provider may be addable in one country while another country has its own conditions — so the user's AI researches the conditions of the user's country at build time instead of assuming one country's setup applies everywhere. Source: Ahmed's rule, batch 11 session.

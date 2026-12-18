@@ -74,3 +74,9 @@
 - **Goal:** deferred work that survives without draining battery or being killed.
 - **Prompt:** In {project name} on Android, use `WorkManager` for deferred or guaranteed work (sync, postponed uploads, cache cleanup) instead of long background threads or continuous services that drain battery and get killed by the system.
 - **Source:** Gemini batch 10.
+
+### Immutable PendingIntent by default on Android — [android | easy | free]
+
+- **Goal:** external apps cannot mutate your intents or borrow your permissions.
+- **Prompt:** When creating a `PendingIntent` for notifications, widgets, or alarms in {project name} on Android, always use `PendingIntent.FLAG_IMMUTABLE` unless the system explicitly requires mutability, so external apps cannot alter the intent destination or data and abuse your app's permissions.
+- **Source:** Gemini batch 11.
