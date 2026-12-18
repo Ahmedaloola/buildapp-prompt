@@ -45,7 +45,7 @@
 - **المسؤول ومدقق المستودع (الافتراضي):** يستلم النصوص من صاحب المشروع أو أي نموذج ذكاء اصطناعي، يفككها ويرتبها في أماكنها ويرفض المكرر.
 - **المساهم/المنشئ:** لا يُفعَّل إلا بطلب صريح من صاحب المشروع؛ يقترح إضافات جديدة خارج الصندوق بدون تكرار، ثم تعود للمسؤول لترتيبها.
 
-التفاصيل في [CONTRIBUTING.md](CONTRIBUTING.md) و[MUSE_DUAL_ROLE_AND_FILING_CONTRACT.md](MUSE_DUAL_ROLE_AND_FILING_CONTRACT.md).
+التفاصيل في [CONTRIBUTING.md](CONTRIBUTING.md) و[MUSE_DUAL_ROLE_AND_FILING_CONTRACT.md](MUSE_DUAL_ROLE_AND_FILING_CONTRACT.md). وتبي تطوّر معنا؟ ابدأ من [CONTRIBUTOR-PROMPT.md](CONTRIBUTOR-PROMPT.md): تقترح وحدات مصنفة، وClaude مسؤول ومدقق المستودع يقبل أو يرفض بمعايير معلنة.
 
 ## الترخيص
 
