@@ -44,3 +44,15 @@
 - **Goal:** a real iPad layout, not a stretched phone screen.
 - **Prompt:** If {project name} supports iPad as well as iPhone, use adaptive layout systems (`horizontalSizeClass`/`verticalSizeClass` in SwiftUI or Auto Layout) instead of fixed sizes. Verify sheets, the keyboard, and Split View all show content fully without clipping or overlap.
 - **Source:** Gemini batch 06.
+
+### App Privacy disclosures in App Store Connect — [apple | easy | free]
+
+- **Goal:** privacy labels that match reality exactly, no review rejection.
+- **Prompt:** Before submitting {project name} to Apple review, fill the App Privacy section in App Store Connect precisely, covering every data type the app or its embedded third-party SDKs collect, whether data is linked to the user's identity, and whether it is used for tracking, matching `PrivacyInfo.xcprivacy` and the privacy policy word for word.
+- **Source:** Gemini batch 07; Apple Developer — https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/
+
+### Restore Purchases and subscription management on iOS — [apple | easy | free]
+
+- **Goal:** subscribers can always recover and manage what they paid for.
+- **Prompt:** If {project name} on iOS offers subscriptions or non-consumable purchases, add a clear Restore Purchases button in the subscription screen or settings, a direct link to Apple's subscription management page, and a clear explanation of renewal price, period, and cancellation terms before the purchase button.
+- **Source:** Gemini batch 07.

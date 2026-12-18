@@ -92,3 +92,19 @@ In {project name} interfaces, rely on the framework's auto-escaping, and never u
 ## Step-up authentication for critical operations — [shared | detailed | paid]
 
 In {project name}, even with a valid session, require a fresh quick verification (password, biometrics, or a recent OTP) before high-risk operations: changing email or phone number, changing the password, adding a payout method, creating an API key, or deleting the account. Source: Gemini batch 06.
+
+## OWASP ASVS verification level — [shared | detailed | free]
+
+When designing or reviewing security requirements in {project name}, pick the verification level under OWASP ASVS 5.0.0: L1 for critical basics, L2 for commercial apps handling sensitive data, L3 for sensitive finance or health apps. Turn the authentication, session, authorization, and encryption items into testable acceptance criteria before release. Source: Gemini batch 07; OWASP ASVS — https://asvs.owasp.org/
+
+## Safe downloads for user-uploaded files — [shared | easy | free]
+
+When {project name} lets users download files others uploaded, serve them with `Content-Disposition: attachment`, a sanitized filename (no control characters or relative paths), and `X-Content-Type-Options: nosniff`. Prefer a separate domain for uploaded content so malicious HTML/SVG never executes inside the main app origin. Source: Gemini batch 07.
+
+## Active device sessions and remote sign-out — [shared | detailed | free]
+
+Add to {project name} security settings a list of active sessions showing device type, platform, last activity, and approximate location if available, with "sign out this device" and "end all other sessions" actions. The action must revoke the refresh token on the server immediately, not at expiry. Source: Gemini batch 07.
+
+## Data classification and column-level encryption — [shared | detailed | paid]
+
+Before designing the {project name} database, classify every column as public, internal, personal, or highly sensitive (such as national ID or bank accounts). Apply application-level `AES-256-GCM` encryption to highly sensitive columns, storing the `key_version` in the same row so re-encryption during key rotation stays manageable. Source: Gemini batch 07.

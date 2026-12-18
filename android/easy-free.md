@@ -50,3 +50,9 @@
 - **Goal:** rotating or resizing never restarts the user's flow.
 - **Prompt:** In {project name} on Android, never close the app or send the user back to the start of a flow on rotation or window resize (split screen, foldables). Hold screen state in a `ViewModel`, evaluate layout with Window Size Classes, and test the main screens in portrait and landscape.
 - **Source:** Gemini batch 06.
+
+### WebP and Vector graphics to shrink the AAB — [android | easy | free]
+
+- **Goal:** smaller bundle, faster screens, less memory on budget devices.
+- **Prompt:** In {project name} on Android, use Vector Drawables for icons and simple graphics, convert large raster images to compressed WebP at suitable densities, and keep the AAB small so screens load fast and memory stays light on low-end devices.
+- **Source:** Gemini batch 07.

@@ -32,3 +32,7 @@ Before the final build, assemble a store-readiness pack for the user's country: 
 ## Real in-app account deletion — [shared | easy | free]
 
 If {project name} offers account creation, add a clear account-deletion option in settings. It must actually delete the account record and its linked personal data, not merely deactivate it, explain what gets deleted and what must legally be kept (such as tax invoices), and handle active subscriptions. Never force the user to contact support to finish deletion. Source: Gemini batch 03; Apple App Store Review Guidelines 5.1.1(v) — https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/
+
+## User data export and service shutdown plan — [shared | detailed | paid]
+
+Provide in {project name} a path for users to export their personal data and records in a standard readable format (JSON or CSV) after step-up identity verification, so they can keep a copy before deleting the account or if a feature or the service shuts down later. Source: Gemini batch 07.

@@ -48,3 +48,11 @@ In operations that deduct balance, reserve stock, or consume a coupon in {projec
 ## Separate business logic from transport and UI layers — [shared | detailed | free]
 
 In the {project name} architecture, keep three clear layers: controllers/routes receive the request and verify identity and inputs only; services hold business rules, calculations, and permission checks; repositories talk to the database. Payment or permission rules must never be written inside UI components or route files directly. Source: Gemini batch 06.
+
+## Money as integers or Decimal — [shared | easy | free]
+
+In the database and server calculations of {project name}, never store prices, balances, or taxes in floating point (`float`/`double`) because of binary rounding errors. Use the smallest currency unit as an integer (`BIGINT`, such as halalas or cents) with an ISO-4217 `currency` column, or an exact `NUMERIC`/`DECIMAL` type. Source: Gemini batch 07.
+
+## ETag/If-Match against silent overwrites — [shared | detailed | free]
+
+In shared or sensitive edit forms in {project name}, return a version token (`ETag` or numeric `version`) with the response. On `PUT`/`PATCH` the server verifies the version (`If-Match` or `version`) and rejects conflicting edits with `HTTP 409 Conflict`, offering the user a refresh instead of silently erasing someone else's changes. Source: Gemini batch 07.

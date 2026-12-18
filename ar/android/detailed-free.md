@@ -38,3 +38,9 @@
 - **الهدف:** لا اتصال غير مشفر ولا شهادة مستخدم تتسرب للإصدار.
 - **البرومبت:** في {اسم المشروع} على Android، أنشئ `res/xml/network_security_config.xml` واربطه في `AndroidManifest.xml` عبر `android:networkSecurityConfig`. اضبط `cleartextTrafficPermitted="false"` داخل `<base-config>` لمنع أي HTTP غير مشفر في الإنتاج، واقصر شهادات التصحيح المضافة من المستخدم (`<certificates src="user" />`) داخل `<debug-overrides>` فقط حتى لا تتسرب لنسخة الإصدار.
 - **المصدر:** Gemini الدفعة السادسة؛ Android Developers — https://developer.android.com/privacy-and-security/security-config
+
+### المصادقة البيومترية عبر BiometricPrompt — [android | مفصل | مجاني]
+
+- **الهدف:** بصمة نظام حقيقية تحرس مفاتيح حقيقية، لا شاشات قفل وهمية.
+- **البرومبت:** لتفعيل بصمة الإصبع أو الوجه في تطبيق {اسم المشروع} على Android استخدم مكتبة النظام الرسمية `androidx.biometric` أي `BiometricPrompt` ولا ترسم شاشة تحقق وهمية، وافحص قدرة الجهاز أولًا عبر `BiometricManager.canAuthenticate(...)`، واربط الحالات الحساسة بـ `CryptoObject` يفتح مفتاحًا داخل `AndroidKeyStore` مع مسار بديل واضح بكلمة المرور عند غياب البصمة أو فشلها.
+- **المصدر:** Gemini الدفعة السابعة؛ Android Developers — https://developer.android.com/identity/sign-in/biometric-auth

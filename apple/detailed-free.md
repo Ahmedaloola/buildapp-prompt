@@ -44,3 +44,9 @@
 - **Goal:** tracking consent asked correctly, with every state handled.
 - **Prompt:** If {project name} collects data and shares it with other companies to track the user across apps or websites, call `ATTrackingManager.requestTrackingAuthorization` only after the app becomes active and after a clear pre-prompt screen, with an explicit direct string in `NSUserTrackingUsageDescription` in `Info.plist`. Handle the four states (`notDetermined`, `denied`, `restricted`, `authorized`) separately and re-check the status every session.
 - **Source:** Gemini batch 06; Apple Developer — https://developer.apple.com/documentation/apptrackingtransparency
+
+### Third-party package audit before archiving — [apple | detailed | free]
+
+- **Goal:** no SDK surprises at App Store review.
+- **Prompt:** Before uploading any {project name} release to App Store Connect, audit every third-party library (Swift Packages / CocoaPods) for the required `PrivacyInfo.xcprivacy` privacy manifests and Apple-required signatures, and remove any unused analytics or ads SDK because it adds privacy obligations and can cause review rejection.
+- **Source:** Gemini batch 07.

@@ -32,3 +32,9 @@
 - **Goal:** a bad release reaches few users and stops fast.
 - **Prompt:** When publishing a major {project name} update on Google Play, never roll out to 100% at once. Start at 5%–10%, watch crash-free rate and ANR in Play Console and Firebase/Sentry for 24–48 hours, then expand to 25%, 50%, and 100%. Be ready to halt the rollout immediately if crashes rise.
 - **Source:** Gemini batch 05.
+
+### Baseline Profiles, cold start, and ANR monitoring — [android | detailed | paid]
+
+- **Goal:** fast first launch and no frozen-app reports after rollout.
+- **Prompt:** To improve first-run experience in {project name} on Android, set a cold-start time budget and add Baseline Profiles for critical paths (home screen, sign-in, main list) to cut frame jank and ANR rates before widening the staged rollout on Google Play.
+- **Source:** Gemini batch 07.

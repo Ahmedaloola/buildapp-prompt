@@ -50,3 +50,9 @@
 - **Goal:** embedded scripts and iframes cannot request device permissions behind the user.
 - **Prompt:** On the {project name} site, send a `Permissions-Policy` header disabling unneeded browser capabilities by default (for example `microphone=(), camera=(), geolocation=()`). If a feature is required, scope it to your own origin only `(self)` or to explicitly trusted origins.
 - **Source:** Gemini batch 06; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy
+
+### Build bundle scan for leaked secret env vars — [web | easy | free]
+
+- **Goal:** no secret key ever ships to the browser.
+- **Prompt:** In modern {project name} web projects, never put a secret key behind client-exposed prefixes such as `NEXT_PUBLIC_`, `VITE_`, or `REACT_APP_`. Add an automated post-build step that scans the output files (`dist/` or `.next/static/`) for secret key patterns and fails the deploy pipeline on any match.
+- **Source:** Gemini batch 07.

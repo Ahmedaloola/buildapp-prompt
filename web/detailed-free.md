@@ -50,3 +50,9 @@
 - **Goal:** hiding admin buttons is never the protection.
 - **Prompt:** In {project name}, never rely on hiding admin panel buttons in the frontend or putting them behind a secret URL; check the `admin` role on the server for every admin API and route before returning a single byte. Where possible, separate the admin panel onto its own subdomain with shorter-lived sessions and stricter rate limits.
 - **Source:** Gemini batch 06.
+
+### WCAG 2.2 AA accessibility compliance — [web | detailed | free]
+
+- **Goal:** web interfaces usable by everyone, verified against a real standard.
+- **Prompt:** When building and reviewing {project name} web interfaces, follow W3C WCAG 2.2 level AA across its four principles (perceivable, operable, understandable, robust), especially never hiding the focused element behind fixed bars, allowing authentication without complex cognitive tests where possible, and providing clear text alternatives for images and media.
+- **Source:** Gemini batch 07; W3C WCAG 2.2 — https://www.w3.org/TR/WCAG22/

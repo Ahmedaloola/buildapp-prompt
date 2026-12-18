@@ -44,3 +44,9 @@
 - **Goal:** offline speed without leaking one user's data to the next.
 - **Prompt:** If the {project name} site uses a Service Worker for offline support or speed, cache only public static interface files (CSS/JS/public images). Never store account-private API responses or token-protected content in shared Cache Storage, and clear the cache on sign-out so a previous user's data never appears on a shared device.
 - **Source:** Gemini batch 06.
+
+### No-store caching for sensitive responses — [web | detailed | paid]
+
+- **Goal:** private data never sits in browser or intermediary caches.
+- **Prompt:** On the {project name} site, send `Cache-Control: no-store, private` on every API response carrying account, payment, token, or profile data, and on admin pages, so sensitive data is never kept in browser cache or CDN/proxy intermediaries on shared devices and networks.
+- **Source:** Gemini batch 07.

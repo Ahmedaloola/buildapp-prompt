@@ -50,3 +50,9 @@
 - **Goal:** no unencrypted connection or user certificate slips into release.
 - **Prompt:** In {project name} on Android, create `res/xml/network_security_config.xml` and link it in `AndroidManifest.xml` through `android:networkSecurityConfig`. Set `cleartextTrafficPermitted="false"` in `<base-config>` to block any plain HTTP connection in production, and confine user-added debug certificates (`<certificates src="user" />`) to `<debug-overrides>` only so they never leak into the release build.
 - **Source:** Gemini batch 06; Android Developers — https://developer.android.com/privacy-and-security/security-config
+
+### Biometric authentication with BiometricPrompt — [android | detailed | free]
+
+- **Goal:** real system biometrics guarding real keys, no fake lock screens.
+- **Prompt:** For fingerprint or face unlock in {project name} on Android, use the official `androidx.biometric` library (`BiometricPrompt`) and never draw a fake verification screen. Check capability first with `BiometricManager.canAuthenticate(...)`, bind sensitive actions to a `CryptoObject` that unlocks a key inside `AndroidKeyStore`, and provide a clear password fallback when biometrics are absent or fail.
+- **Source:** Gemini batch 07; Android Developers — https://developer.android.com/identity/sign-in/biometric-auth

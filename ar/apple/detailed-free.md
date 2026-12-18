@@ -31,3 +31,9 @@
 - **الهدف:** طلب موافقة التتبع بالطريقة الصحيحة ومعالجة كل حالة.
 - **البرومبت:** إذا كان {اسم المشروع} يجمع بيانات ويشاركها مع شركات أخرى لتتبع المستخدم عبر التطبيقات أو المواقع، فاستدعِ `ATTrackingManager.requestTrackingAuthorization` بعد أن يصبح التطبيق نشطًا وبعد شاشة تمهيدية واضحة، مع نص صريح مباشر في `NSUserTrackingUsageDescription` داخل `Info.plist`. عالج الحالات الأربع (`notDetermined` و`denied` و`restricted` و`authorized`) منفصلة وأعد فحص الحالة في كل جلسة.
 - **المصدر:** Gemini الدفعة السادسة؛ Apple Developer — https://developer.apple.com/documentation/apptrackingtransparency
+
+### تدقيق حزم الطرف الثالث قبل الأرشفة — [apple | مفصل | مجاني]
+
+- **الهدف:** ما فيه مفاجآت SDK عند مراجعة App Store.
+- **البرومبت:** قبل رفع أي إصدار من {اسم المشروع} إلى App Store Connect راجع جميع مكتبات الطرف الثالث Swift Packages وCocoaPods للتأكد من توفر ملفات الخصوصية `PrivacyInfo.xcprivacy` وتوقيعها المطلوب من Apple، وأزل أي SDK غير مستخدم لتحليلات أو إعلانات لأنه يضيف التزامات خصوصية وقد يتسبب برفض المراجعة.
+- **المصدر:** Gemini الدفعة السابعة.
