@@ -27,4 +27,8 @@
 
 ## البرومبتات
 
-بانتظار أول دفعة.
+### Clear iOS permission strings — [apple | easy | free]
+
+- **Goal:** permission prompts users understand and accept.
+- **Prompt:** Before requesting any iOS permission in {project name} (camera, location, notifications, photos), write an explicit purpose string in `Info.plist` stating the direct benefit in the user's language, not generic wording. Never ask at first launch; ask at the moment the feature needs it, with a clear path if the user declines.
+- **Source:** Gemini batch 03.

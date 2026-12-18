@@ -28,3 +28,7 @@
 ## Offline-first sync queue — [shared | detailed | free]
 
 The connection layer is asynchronous and offline-first: when the connection drops or the server is down, edits are stored locally in the project's own store and queued, then synced automatically when the connection returns, with conflict checks before applying. No data may be lost to a disconnect, and no shallow sync code. Source: Gemini, batch 02.
+
+## Timeouts and circuit breaker — [shared | detailed | paid]
+
+Every call from {project name} to an external or paid API gets an explicit timeout (for example 5–10 seconds) so threads never hang and drain resources. Retry only transient errors (`429`/`503`) with exponential backoff plus jitter, at most 3 attempts, and add a circuit breaker that pauses requests on repeated failure and shows the user a clear fallback state. Source: Gemini batch 03.

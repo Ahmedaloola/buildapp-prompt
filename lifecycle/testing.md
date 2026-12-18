@@ -28,3 +28,7 @@
 ## Deterministic verification on every code slice — [shared | easy+detailed | free]
 
 No file is delivered without deterministic checks on the generated code slice: the build passes, access permissions are verified, and no placeholder comments or fake code stand in for real behavior. Secret-leak and double-click checks already live in lifecycle/security and lifecycle/design-ui and are not repeated here. Source: Gemini, batch 02.
+
+## E2E smoke suite for critical journeys — [shared | detailed | paid]
+
+Before merging any major change in {project name}, run a light automated suite covering at least 4 critical paths: sign-in and session renewal; the core operation (write and read); blocking one user from another user's data (`403`/`404`); and sign-out with session invalidation. Block merge and production deploy if any of the four fails. This builds on the deterministic verification rule above without repeating it. Source: Gemini batch 03.

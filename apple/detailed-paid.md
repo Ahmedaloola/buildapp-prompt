@@ -27,4 +27,8 @@
 
 ## البرومبتات
 
-بانتظار أول دفعة.
+### Sign in with Apple and token revocation — [apple | detailed | paid]
+
+- **Goal:** App Store compliance for third-party sign-in, and real unlinking on deletion.
+- **Prompt:** If {project name} on iOS offers third-party sign-in (such as Google), add Sign in with Apple per App Store guidelines. When a user deletes their account, call Apple's official token-revocation endpoint from your server to end the link for real; deleting the local record alone is not enough.
+- **Source:** Gemini batch 03.

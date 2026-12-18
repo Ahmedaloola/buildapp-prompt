@@ -27,4 +27,8 @@
 
 ## البرومبتات
 
-بانتظار أول دفعة.
+### Strict CORS on the server — [web | easy | free]
+
+- **Goal:** no cross-origin hole in the web/API server.
+- **Prompt:** In the web and API server of {project name}, never set `Access-Control-Allow-Origin: *` together with `Access-Control-Allow-Credentials: true`. Define an exact origin allowlist for production and development through environment variables, and reject unused headers and HTTP methods.
+- **Source:** Gemini batch 03.

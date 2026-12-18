@@ -27,4 +27,8 @@
 
 ## البرومبتات
 
-بانتظار أول دفعة.
+### Verified Android App Links — [android | detailed | free]
+
+- **Goal:** deep links that open the app, verified by Android.
+- **Prompt:** For verified deep links in {project name} on Android, add `android:autoVerify="true"` to the `<intent-filter>` for each target domain, and host `assetlinks.json` at `https://{domain}/.well-known/assetlinks.json` returning a direct `HTTP 200` with `application/json` and no redirects (301/302). Use the SHA-256 fingerprint of the Play App Signing certificate from Google Play Console, not the local debug certificate, then verify with `adb shell pm get-app-links`.
+- **Source:** Gemini batch 03; Android Developers — https://developer.android.com/training/app-links/verify-applinks

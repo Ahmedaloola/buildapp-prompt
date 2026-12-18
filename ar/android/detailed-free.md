@@ -15,3 +15,9 @@
 ## الوحدات
 
 بانتظار أول دفعة. [TEXT_HERE]
+
+### توثيق روابط Android App Links والتحقق من الشهادة — [android | مفصّل | مجاني]
+
+- الهدف: روابط عميقة موثقة تفتح التطبيق ويتحقق منها Android.
+- البرومبت: لتفعيل الروابط العميقة الموثقة في تطبيق {اسم المشروع} على Android أضف `android:autoVerify="true"` داخل `<intent-filter>` لكل نطاق مستهدف، واستضف ملف `assetlinks.json` على `https://{النطاق}/.well-known/assetlinks.json` برد `HTTP 200` مباشر دون تحويلات وبنوع `application/json`. استخدم بصمة SHA-256 لشهادة Play App Signing من Google Play Console لا شهادة التطوير المحلية، ثم تحقق عبر `adb shell pm get-app-links`.
+- المصدر: Gemini الدفعة الثالثة؛ Android Developers — https://developer.android.com/training/app-links/verify-applinks

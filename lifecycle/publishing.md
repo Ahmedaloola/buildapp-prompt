@@ -28,3 +28,7 @@
 ## Store-readiness pack by country — [apple/android | detailed | free]
 
 Before the final build, assemble a store-readiness pack for the user's country: publishing requirements, beta-testing tracks, and privacy-policy requirements for App Store and Google Play (including Expo routes where used), taken from official documentation only. If direct research is not possible, the research-prompt protocol in the deep-platform-audit skill applies. Source: Gemini, batch 02.
+
+## Real in-app account deletion — [shared | easy | free]
+
+If {project name} offers account creation, add a clear account-deletion option in settings. It must actually delete the account record and its linked personal data, not merely deactivate it, explain what gets deleted and what must legally be kept (such as tax invoices), and handle active subscriptions. Never force the user to contact support to finish deletion. Source: Gemini batch 03; Apple App Store Review Guidelines 5.1.1(v) — https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/

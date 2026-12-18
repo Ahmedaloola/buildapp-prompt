@@ -27,4 +27,8 @@
 
 ## البرومبتات
 
-بانتظار أول دفعة.
+### AndroidManifest component and permission safety — [android | easy | free]
+
+- **Goal:** nothing exposed or over-permissioned by default.
+- **Prompt:** In {project name} on Android, set `android:exported="false"` on every `Activity`, `Service`, and `BroadcastReceiver` that does not need to be opened by other apps. Request dangerous permissions at runtime only when needed, with the narrowest scope, and remove surplus permissions pulled in by SDK dependencies the app does not use.
+- **Source:** Gemini batch 03.
