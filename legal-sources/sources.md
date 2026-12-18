@@ -17,6 +17,6 @@
 
 - آخر تحقق من الروابط: [TEXT_HERE: التاريخ]
 
-## Saudi e-commerce compliance — [shared | detailed | free]
+## Research the law of the user's country — [shared | detailed | free]
 
-If {project name} is an online store or sells goods or services inside Saudi Arabia, review the official Ministry of Commerce compliance checklist, the executive regulation of the E-Commerce Law, and the cybersecurity guidance for e-commerce service providers: clear merchant and registration details, invoices, exchange and return policy, and transparent pricing and costs before payment. Source: Gemini batch 09; Saudi Ministry of Commerce — https://mc.gov.sa/ar/ECC/pages/default.aspx
+Laws differ from country to country. When {project name} needs any legal compliance (e-commerce, privacy, consumer rights, taxes, or otherwise), the user's own AI researches the law of the user's country from that country's official government sources at the time it builds the project, and applies what it finds. This repository does not write out every country's full laws, and no unit here is a specific country's law. If the AI cannot verify an official source, it writes [TEXT_HERE] instead of inventing legal text.
