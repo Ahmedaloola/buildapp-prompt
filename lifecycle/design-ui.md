@@ -36,3 +36,7 @@ No list or dashboard may render as a blank white screen. Empty data gets a usefu
 ## Touch targets and layout separation — [shared | detailed | free]
 
 Interactive targets on phones are at least 44×44px, horizontal scrolling is forbidden, and phone and desktop layouts are separated rather than squeezed versions of each other. Text must stay readable against its background. Colors for every state come from the mandatory [brand-color-engine skill](../skills/brand-color-engine.md). Source: Gemini, PATCH_BATCH_01.
+
+## RTL/LTR direction engineering with logical properties — [shared | detailed | free]
+
+In bilingual {project name} interfaces, use logical direction properties (`margin-inline-start`, `padding-inline-end`, `inset-inline`) instead of fixed `left`/`right`, so screens mirror automatically when switching between Arabic and English. Mirror only directional icons (arrows, back, forward); keep brand, media, and time icons as they are. Format numbers, dates, and currencies through `Intl` for the user's locale, never by manual string joining. Source: Gemini batch 04.

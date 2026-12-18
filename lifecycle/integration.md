@@ -32,3 +32,11 @@ The connection layer is asynchronous and offline-first: when the connection drop
 ## Timeouts and circuit breaker — [shared | detailed | paid]
 
 Every call from {project name} to an external or paid API gets an explicit timeout (for example 5–10 seconds) so threads never hang and drain resources. Retry only transient errors (`429`/`503`) with exponential backoff plus jitter, at most 3 attempts, and add a circuit breaker that pauses requests on repeated failure and shows the user a clear fallback state. Source: Gemini batch 03.
+
+## Kill switch and feature flags — [shared | easy | free]
+
+When launching a sensitive feature or a paid external service in {project name}, gate it behind a feature flag read from the server or remote config. The flag must disable the feature instantly on a discovered flaw, cost spike, or provider outage, without resubmitting the app to the store or waiting for review approval. Source: Gemini batch 04.
+
+## Push notification hygiene — [shared | easy | free]
+
+In {project name}, never put personal, medical, or financial data in push notification text, because it can appear on the lock screen; send a short generic notice and fetch details inside the app after session verification. Clean up expired or invalid device tokens automatically when the push provider errors, and let users control notification categories in settings. Source: Gemini batch 04.

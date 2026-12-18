@@ -27,4 +27,8 @@
 
 ## البرومبتات
 
-بانتظار أول دفعة.
+### Technical SEO and canonical readiness — [web | detailed | paid]
+
+- **Goal:** public pages index once, cleanly, with shareable metadata.
+- **Prompt:** For indexable public pages in {project name}, set an absolute `canonical` tag per page to avoid duplicate content, ship `robots.txt` blocking the admin panel and private routes, and auto-update `sitemap.xml`. Give every page unique `title`, `description`, and Open Graph tags, and make core content available in the returned HTML without depending entirely on late browser fetching.
+- **Source:** Gemini batch 04.

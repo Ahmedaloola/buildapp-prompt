@@ -48,3 +48,15 @@ Before the final mobile build of {project name}, pick the verification level und
 ## AI call security and prompt-injection defense — [shared | detailed | paid]
 
 If {project name} integrates AI models, separate the system prompt from untrusted user input, and never pass model output directly into `eval`, SQL queries, or system commands. Restrict model tools to an allowlist only, validate structured output against a strict JSON schema, and cap tokens per user and per request to prevent draining. Source: Gemini batch 03.
+
+## Rate limits by path sensitivity — [shared | detailed | free]
+
+When rate limiting {project name}, tier limits by path sensitivity: strict limits on sign-in, password reset, OTP, and AI endpoints, wider limits on public reads. Return `HTTP 429 Too Many Requests` with a clear `Retry-After` header, and key the limit on both the authenticated user and the IP address, so protection cannot be bypassed and shared networks are not blocked by mistake. This deepens the platform rate limiting in the deep-platform-audit skill and the break test's request-limit check. Source: Gemini batch 04.
+
+## Correct password hashing and field encryption — [shared | easy | free]
+
+In {project name}, never store passwords in plain text or hash them with fast broken algorithms such as MD5, SHA-1, or plain SHA-256. Use `Argon2id` (preferred) or `bcrypt` with a suitable cost factor. Never invent a custom encryption scheme; use documented standard encryption such as `AES-256-GCM` when sensitive fields need application-level encryption. Source: Gemini batch 04.
+
+## Admin permissions and audit log — [shared | detailed | paid]
+
+In the {project name} admin panel, enforce MFA/2FA on every admin account, and keep an append-only audit table recording who acted (`actor_id`), the action (`action`), the affected resource (`target_id`), before and after values with no secrets, the IP address, and the timestamp. Development and support accounts get no bulk delete or export permission except for documented need. Source: Gemini batch 04.

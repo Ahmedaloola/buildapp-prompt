@@ -24,3 +24,19 @@
 ## التحقق قبل الانتقال للمرحلة التالية
 
 - [ ] [TEXT_HERE]
+
+## Cursor pagination, never pull a whole table — [shared | detailed | free]
+
+In every list and search endpoint of {project name}, never return a whole table at once (`SELECT *` with no limit). Enforce a strict maximum page size (for example 50 or 100 items), and paginate by cursor over an indexed column such as `created_at` plus `id` instead of a large `OFFSET`, keeping performance stable and memory bounded. Source: Gemini batch 04.
+
+## Environment isolation: dev, staging, production — [shared | easy | free]
+
+Separate {project name} data, keys, and domains into three fully independent environments (local/dev, staging, production). A developer machine or test environment must never connect to the production database or use real payment keys outside production. Keep runtime and database engine versions identical between staging and production to avoid surprise deploy failures. Source: Gemini batch 04.
+
+## Error boundaries and no internal detail leaks — [shared | easy | free]
+
+Wrap main screens and modules in {project name} in error boundaries that show a clear message and a retry button instead of a full crash. On the server, never send stack traces, table names, SQL queries, or library versions in production error responses; return a generic message with a `request_id` and log the details internally only. Source: Gemini batch 04.
+
+## Soft delete versus hard delete policy — [shared | detailed | free]
+
+Before building user and transaction tables in {project name}, decide explicitly per table: soft delete (`deleted_at`) or hard delete. Hard-delete authentication and personal content on account deletion, or anonymize identifiers for financial records that must legally be kept. Where `deleted_at` is used, add a data-layer rule that excludes deleted rows from every read query automatically. This completes the account-deletion rule in lifecycle/publishing. Source: Gemini batch 04.

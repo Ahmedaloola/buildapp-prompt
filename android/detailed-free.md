@@ -32,3 +32,9 @@
 - **Goal:** deep links that open the app, verified by Android.
 - **Prompt:** For verified deep links in {project name} on Android, add `android:autoVerify="true"` to the `<intent-filter>` for each target domain, and host `assetlinks.json` at `https://{domain}/.well-known/assetlinks.json` returning a direct `HTTP 200` with `application/json` and no redirects (301/302). Use the SHA-256 fingerprint of the Play App Signing certificate from Google Play Console, not the local debug certificate, then verify with `adb shell pm get-app-links`.
 - **Source:** Gemini batch 03; Android Developers — https://developer.android.com/training/app-links/verify-applinks
+
+### Android data extraction and backup rules — [android | detailed | free]
+
+- **Goal:** tokens and session data never ride into cloud backup or device transfer.
+- **Prompt:** In {project name} for Android 12 and above (API 31+), declare backup and device-transfer rules explicitly in an XML file linked by `android:dataExtractionRules` in `AndroidManifest.xml`, plus `android:fullBackupContent` for older versions. Exclude token files, sensitive databases, and session `SharedPreferences` from cloud backup automatically, or disable backup for apps that do not need it.
+- **Source:** Gemini batch 04; Android Developers — https://developer.android.com/identity/data/autobackup

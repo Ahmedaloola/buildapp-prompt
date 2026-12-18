@@ -32,3 +32,9 @@
 - **Goal:** App Store compliance for third-party sign-in, and real unlinking on deletion.
 - **Prompt:** If {project name} on iOS offers third-party sign-in (such as Google), add Sign in with Apple per App Store guidelines. When a user deletes their account, call Apple's official token-revocation endpoint from your server to end the link for real; deleting the local record alone is not enough.
 - **Source:** Gemini batch 03.
+
+### StoreKit 2 server-side subscription verification — [apple | detailed | paid]
+
+- **Goal:** paid features unlock only on server-verified Apple transactions.
+- **Prompt:** When selling subscriptions or in-app purchases in {project name} on iOS, never unlock paid features from a local flag on the user's device. Verify signed transactions (JWS) on the server and listen to App Store Server Notifications to sync renewal, cancellation, and refunds into the database automatically.
+- **Source:** Gemini batch 04.

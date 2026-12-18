@@ -27,4 +27,8 @@
 
 ## البرومبتات
 
-بانتظار أول دفعة.
+### Local file protection and iCloud backup exclusion — [apple | detailed | free]
+
+- **Goal:** sensitive local data stays encrypted on device and out of cloud backup.
+- **Prompt:** In {project name} on iOS, apply the right protection class (`FileProtectionType.complete` or `completeUnlessOpen`) to any local file holding user data or sensitive cache. Exclude temporary files and sensitive databases from cloud backup with `isExcludedFromBackup = true` so they are not copied off the device without need.
+- **Source:** Gemini batch 04.

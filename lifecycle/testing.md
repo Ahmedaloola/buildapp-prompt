@@ -32,3 +32,7 @@ No file is delivered without deterministic checks on the generated code slice: t
 ## E2E smoke suite for critical journeys — [shared | detailed | paid]
 
 Before merging any major change in {project name}, run a light automated suite covering at least 4 critical paths: sign-in and session renewal; the core operation (write and read); blocking one user from another user's data (`403`/`404`); and sign-out with session invalidation. Block merge and production deploy if any of the four fails. This builds on the deterministic verification rule above without repeating it. Source: Gemini batch 03.
+
+## Load testing gate before launch — [shared | detailed | paid]
+
+Before launch or paid marketing campaigns for {project name}, run a load test (such as k6 or Artillery) on staging at 2x to 3x expected peak traffic across the top 3 read and write paths. Record p95 and p99 latency, error rate, and database consumption, and stop the launch to fix index or connection-pooling bottlenecks if errors exceed 1%. Source: Gemini batch 04.

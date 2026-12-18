@@ -14,10 +14,15 @@
 
 ## الوحدات
 
-بانتظار أول دفعة. [TEXT_HERE]
 
 ### إغلاق CORS الصارم على الخادم — [web | سهل | مجاني]
 
 - الهدف: لا ثغرة أصول متقاطعة في خادم الويب والـ API.
 - البرومبت: في خادم الويب والـ API الخاص بـ {اسم المشروع} يُمنع ضبط `Access-Control-Allow-Origin: *` مع `Access-Control-Allow-Credentials: true`. حدّد قائمة نطاقات صريحة لبيئات الإنتاج والتطوير عبر متغيرات البيئة، وارفض ترويسات وطرق HTTP غير المستخدمة.
 - المصدر: Gemini الدفعة الثالثة.
+
+### تفعيل HSTS وإجبار HTTPS الدائم — [web | سهل | مجاني]
+
+- الهدف: لا رجوع للمتصفح إلى HTTP العادي على نطاق الإنتاج.
+- البرومبت: على نطاق إنتاج {اسم المشروع} اضبط إعادة توجيه دائمة `301` من HTTP إلى HTTPS، وأرسل ترويسة `Strict-Transport-Security: max-age=31536000; includeSubDomains` على استجابات HTTPS فقط لا على استجابات HTTP. وتحقق أن كل النطاقات الفرعية تدعم HTTPS قبل تفعيل `includeSubDomains` أو `preload`.
+- المصدر: Gemini الدفعة الرابعة؛ MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security

@@ -32,3 +32,9 @@
 - **Goal:** no cross-origin hole in the web/API server.
 - **Prompt:** In the web and API server of {project name}, never set `Access-Control-Allow-Origin: *` together with `Access-Control-Allow-Credentials: true`. Define an exact origin allowlist for production and development through environment variables, and reject unused headers and HTTP methods.
 - **Source:** Gemini batch 03.
+
+### HSTS and permanent HTTPS — [web | easy | free]
+
+- **Goal:** browsers never fall back to plain HTTP on the production domain.
+- **Prompt:** On the production domain of {project name}, permanently redirect HTTP to HTTPS with `301`, and send `Strict-Transport-Security: max-age=31536000; includeSubDomains` on HTTPS responses only, never on HTTP responses. Verify every subdomain supports HTTPS before enabling `includeSubDomains` or `preload`.
+- **Source:** Gemini batch 04; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security

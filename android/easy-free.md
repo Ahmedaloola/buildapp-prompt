@@ -32,3 +32,9 @@
 - **Goal:** nothing exposed or over-permissioned by default.
 - **Prompt:** In {project name} on Android, set `android:exported="false"` on every `Activity`, `Service`, and `BroadcastReceiver` that does not need to be opened by other apps. Request dangerous permissions at runtime only when needed, with the narrowest scope, and remove surplus permissions pulled in by SDK dependencies the app does not use.
 - **Source:** Gemini batch 03.
+
+### Google Play Data safety and account deletion link — [android | easy | free]
+
+- **Goal:** the Play listing matches what the app and its SDKs actually collect.
+- **Prompt:** Before uploading {project name} to Google Play, complete the Data safety section in Play Console accurately, covering everything the app and every embedded SDK collects and shares, matching the privacy policy exactly. If the app offers account creation, provide account deletion both inside the app and through a dedicated external web link, and keep the privacy policy on a public, active, non-geo-blocked URL, not a PDF.
+- **Source:** Gemini batch 04; Google Play Console Help — https://support.google.com/googleplay/android-developer/answer/10787469?hl=en
