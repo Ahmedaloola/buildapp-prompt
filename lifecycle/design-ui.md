@@ -44,3 +44,7 @@ In bilingual {project name} interfaces, use logical direction properties (`margi
 ## Keyboard and screen-reader accessibility — [shared | easy | free]
 
 In {project name}, every button, field, and link must be keyboard-focusable on the web with a clear `focus-visible` outline and a logical reading order. Add `aria-label` on web or `accessibilityLabel` on mobile to every icon-only button, tie every input to an explicit `label`, and never rely on color alone to show error or success. Source: Gemini batch 05.
+
+## Long forms never lose user input — [shared | easy | free]
+
+In multi-field create and edit forms in {project name}, preserve everything the user typed when validation fails or the network drops; never reset the fields. Move focus to the first field with an error, with a specific message under it, and keep a temporary local draft for long forms that is cleared immediately on successful submission. Source: Gemini batch 06.

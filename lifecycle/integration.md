@@ -44,3 +44,11 @@ In {project name}, never put personal, medical, or financial data in push notifi
 ## Forced-upgrade gate and retiring old versions — [shared | detailed | paid]
 
 Using the `client_version` sent with {project name} requests, provide a server version check defining `min_supported_version` and `latest_version` per platform. On a security flaw or breaking contract change, return `HTTP 426 Upgrade Required` with a clear update screen and direct store link; for stable old versions, show a non-blocking update notice. This builds on the client_version field in the contract-first schema. Source: Gemini batch 05.
+
+## Idempotency key against duplicate writes on weak networks — [shared | easy | free]
+
+When submitting a sensitive form in {project name} (order, transfer, ticket, booking), generate a unique `idempotency_key` (UUID) on the client for each new submission attempt and send it in the request header. The server stores the key with its result and returns the same response if the same request arrives again due to a disconnect or retry. This complements the offline-first sync queue above. Source: Gemini batch 06.
+
+## Proactive monitoring and critical alerts — [shared | detailed | paid]
+
+Connect {project name} production to crash tracking and instant alerts (such as Sentry or the hosting provider) with at least three rules: 5xx error rate above 1% for 5 minutes; repeated failure receiving payment or notification webhooks; and p95 response time crossing the approved threshold. Send alerts to a clear operational channel, not a neglected inbox. Source: Gemini batch 06.

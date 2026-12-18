@@ -44,3 +44,9 @@
 - **Goal:** no button or content hidden under system bars or keyboard.
 - **Prompt:** In {project name} on Android, respect status bar, navigation bar, and keyboard areas through `WindowInsets` (`safeDrawing` or `imePadding` in Compose, `ViewCompat.setOnApplyWindowInsetsListener` in Views). Test the main screens with gesture navigation, three-button navigation, and the keyboard open, confirming the submit button and content stay visible.
 - **Source:** Gemini batch 05.
+
+### Rotation and multi-window size support — [android | easy | free]
+
+- **Goal:** rotating or resizing never restarts the user's flow.
+- **Prompt:** In {project name} on Android, never close the app or send the user back to the start of a flow on rotation or window resize (split screen, foldables). Hold screen state in a `ViewModel`, evaluate layout with Window Size Classes, and test the main screens in portrait and landscape.
+- **Source:** Gemini batch 06.

@@ -44,3 +44,7 @@ Before building user and transaction tables in {project name}, decide explicitly
 ## Race conditions and optimistic locking — [shared | detailed | free]
 
 In operations that deduct balance, reserve stock, or consume a coupon in {project name}, verify and deduct inside one database transaction using optimistic locking (a `version` column confirming the row did not change) or a unique constraint. The read-then-check-in-code-then-write pattern is forbidden, because concurrent requests can overdraw the balance. Source: Gemini batch 05.
+
+## Separate business logic from transport and UI layers — [shared | detailed | free]
+
+In the {project name} architecture, keep three clear layers: controllers/routes receive the request and verify identity and inputs only; services hold business rules, calculations, and permission checks; repositories talk to the database. Payment or permission rules must never be written inside UI components or route files directly. Source: Gemini batch 06.

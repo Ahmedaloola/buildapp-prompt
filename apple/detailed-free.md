@@ -38,3 +38,9 @@
 - **Goal:** Apple review passes without back-and-forth rejection.
 - **Prompt:** Before submitting {project name} for Apple review, prepare an active demo account filled with realistic data, plus a backup if the app allows account deletion. In App Review Information, write the exact path for sign-in and account deletion and any fixed review-environment OTP. Confirm every button and link in the submitted build works, with no coming-soon screens or broken links.
 - **Source:** Gemini batch 05.
+
+### App Tracking Transparency in iOS — [apple | detailed | free]
+
+- **Goal:** tracking consent asked correctly, with every state handled.
+- **Prompt:** If {project name} collects data and shares it with other companies to track the user across apps or websites, call `ATTrackingManager.requestTrackingAuthorization` only after the app becomes active and after a clear pre-prompt screen, with an explicit direct string in `NSUserTrackingUsageDescription` in `Info.plist`. Handle the four states (`notDetermined`, `denied`, `restricted`, `authorized`) separately and re-check the status every session.
+- **Source:** Gemini batch 06; Apple Developer — https://developer.apple.com/documentation/apptrackingtransparency

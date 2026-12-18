@@ -32,3 +32,9 @@
 - الهدف: حزمة إصدار أصغر وأسرع وكود معتّم.
 - البرومبت: في إعدادات `release` لتطبيق {اسم المشروع} على Android فعّل `isMinifyEnabled = true` و`isShrinkResources = true` مع `proguard-android-optimize.txt` لإزالة الكود والموارد غير المستخدمة وتعتيم أسماء الفئات والطرق وتقليل الحجم وتسريع الإقلاع. واكتب قواعد `keep` ضيقة فقط للنماذج المعتمدة على Reflection أو التسلسل، وارفع ملف `mapping.txt` إلى Play Console لفك تشفير تقارير الأعطال.
 - المصدر: Gemini الدفعة الخامسة؛ Android Developers — https://developer.android.com/topic/performance/app-optimization/enable-app-optimization
+
+### إعداد أمان الشبكة ومنع الاتصال غير المشفر — [android | مفصل | مجاني]
+
+- **الهدف:** لا اتصال غير مشفر ولا شهادة مستخدم تتسرب للإصدار.
+- **البرومبت:** في {اسم المشروع} على Android، أنشئ `res/xml/network_security_config.xml` واربطه في `AndroidManifest.xml` عبر `android:networkSecurityConfig`. اضبط `cleartextTrafficPermitted="false"` داخل `<base-config>` لمنع أي HTTP غير مشفر في الإنتاج، واقصر شهادات التصحيح المضافة من المستخدم (`<certificates src="user" />`) داخل `<debug-overrides>` فقط حتى لا تتسرب لنسخة الإصدار.
+- **المصدر:** Gemini الدفعة السادسة؛ Android Developers — https://developer.android.com/privacy-and-security/security-config

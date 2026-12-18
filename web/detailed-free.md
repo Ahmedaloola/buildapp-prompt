@@ -44,3 +44,9 @@
 - **Goal:** a tampered CDN file never runs on the site.
 - **Prompt:** If {project name} must load JavaScript or CSS from an external CDN (self-hosting is preferred), add `integrity="sha384-..."` with `crossorigin="anonymous"` to the `<script>` or `<link>` tag. The browser verifies the cryptographic hash and refuses to run the file if it was tampered with or the supply chain was compromised.
 - **Source:** Gemini batch 05; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity
+
+### Admin routes isolated and guarded on the server — [web | detailed | free]
+
+- **Goal:** hiding admin buttons is never the protection.
+- **Prompt:** In {project name}, never rely on hiding admin panel buttons in the frontend or putting them behind a secret URL; check the `admin` role on the server for every admin API and route before returning a single byte. Where possible, separate the admin panel onto its own subdomain with shorter-lived sessions and stricter rate limits.
+- **Source:** Gemini batch 06.

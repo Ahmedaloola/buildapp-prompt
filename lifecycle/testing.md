@@ -36,3 +36,7 @@ Before merging any major change in {project name}, run a light automated suite c
 ## Load testing gate before launch — [shared | detailed | paid]
 
 Before launch or paid marketing campaigns for {project name}, run a load test (such as k6 or Artillery) on staging at 2x to 3x expected peak traffic across the top 3 read and write paths. Record p95 and p99 latency, error rate, and database consumption, and stop the launch to fix index or connection-pooling bottlenecks if errors exceed 1%. Source: Gemini batch 04.
+
+## Automated test pyramid in CI — [shared | detailed | paid]
+
+Add three automated test layers to {project name} running in CI before merge: unit tests for calculations, business rules, and discounts; integration tests verifying permission rules against a real test database; and contract tests guaranteeing API responses match the agreed schema so older mobile apps never break. This builds on the E2E smoke suite above. Source: Gemini batch 06.

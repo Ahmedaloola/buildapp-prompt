@@ -44,3 +44,9 @@
 - **Goal:** the first page stays light and fast.
 - **Prompt:** In the {project name} web app, cap the initial JavaScript loaded on the home page (for example 200KB gzipped as a starting limit), and lazy-load secondary routes, admin panels, and heavy charts with dynamic imports. Never add a whole library just to call one function that can be imported alone or written locally.
 - **Source:** Gemini batch 05.
+
+### Permissions-Policy browser capability lockdown — [web | easy | free]
+
+- **Goal:** embedded scripts and iframes cannot request device permissions behind the user.
+- **Prompt:** On the {project name} site, send a `Permissions-Policy` header disabling unneeded browser capabilities by default (for example `microphone=(), camera=(), geolocation=()`). If a feature is required, scope it to your own origin only `(self)` or to explicitly trusted origins.
+- **Source:** Gemini batch 06; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy

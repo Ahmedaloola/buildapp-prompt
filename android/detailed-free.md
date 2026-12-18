@@ -44,3 +44,9 @@
 - **Goal:** smaller, faster release packages with obfuscated code.
 - **Prompt:** In the `release` build of {project name} on Android, enable `isMinifyEnabled = true` and `isShrinkResources = true` with `proguard-android-optimize.txt` to remove unused code and resources, obfuscate class and method names, and speed up startup. Write narrow `keep` rules only for models relying on reflection or serialization, and upload `mapping.txt` to Play Console to de-obfuscate crash reports.
 - **Source:** Gemini batch 05; Android Developers — https://developer.android.com/topic/performance/app-optimization/enable-app-optimization
+
+### Network security config and no cleartext traffic — [android | detailed | free]
+
+- **Goal:** no unencrypted connection or user certificate slips into release.
+- **Prompt:** In {project name} on Android, create `res/xml/network_security_config.xml` and link it in `AndroidManifest.xml` through `android:networkSecurityConfig`. Set `cleartextTrafficPermitted="false"` in `<base-config>` to block any plain HTTP connection in production, and confine user-added debug certificates (`<certificates src="user" />`) to `<debug-overrides>` only so they never leak into the release build.
+- **Source:** Gemini batch 06; Android Developers — https://developer.android.com/privacy-and-security/security-config

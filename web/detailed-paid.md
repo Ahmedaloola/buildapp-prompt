@@ -38,3 +38,9 @@
 - **Goal:** deploys and restarts never drop in-flight requests.
 - **Prompt:** In the {project name} server, expose two separate endpoints: `/healthz` proving the process is alive and responding immediately, and `/readyz` verifying the database and critical dependencies. Handle `SIGTERM` by stopping new requests, finishing in-flight ones, then closing database connections cleanly before restart during deploys.
 - **Source:** Gemini batch 05.
+
+### Safe Service Worker caching, no private data — [web | detailed | paid]
+
+- **Goal:** offline speed without leaking one user's data to the next.
+- **Prompt:** If the {project name} site uses a Service Worker for offline support or speed, cache only public static interface files (CSS/JS/public images). Never store account-private API responses or token-protected content in shared Cache Storage, and clear the cache on sign-out so a previous user's data never appears on a shared device.
+- **Source:** Gemini batch 06.

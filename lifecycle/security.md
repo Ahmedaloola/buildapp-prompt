@@ -76,3 +76,19 @@ For every external service key and encryption certificate in {project name}, rot
 ## Incident response runbook — [shared | detailed | paid]
 
 Keep a short emergency file ready in the {project name} repository defining the first 60 minutes after a breach or data leak is discovered: isolate the service or trigger the kill switch, revoke and rotate keys and sessions immediately, snapshot logs for investigation before wiping anything, then decide whether users or the competent authority must be notified under local legal deadlines, with draft notification templates ready. Source: Gemini batch 05.
+
+## Single-use recovery and verification links — [shared | easy | free]
+
+Every emailed link in {project name} (password reset, account activation, team invite) must use a long CSPRNG token stored hashed in the database, with a short lifetime (15–60 minutes), invalidated immediately after the first successful use. On password change, invalidate all older recovery links and other active sessions at once. Source: Gemini batch 06.
+
+## Prices, discounts, and permissions computed on the server only — [shared | detailed | free]
+
+In any purchase, subscription, or upgrade in {project name}, never trust a price, discount percentage, `is_paid` flag, or `role` arriving from the frontend or device. The server reads the real price from the database, verifies coupon eligibility and expiry, and recomputes the total and tax before creating the payment order. Source: Gemini batch 06.
+
+## Stored XSS prevention and output sanitization — [shared | easy | free]
+
+In {project name} interfaces, rely on the framework's auto-escaping, and never use `innerHTML`, `dangerouslySetInnerHTML`, or `v-html` with any text coming from users or an external API. If rich text or Markdown must render, pass it through a documented sanitizer with a narrow tag and attribute allowlist (such as DOMPurify), and give external links `rel="noopener noreferrer"`. Source: Gemini batch 06.
+
+## Step-up authentication for critical operations — [shared | detailed | paid]
+
+In {project name}, even with a valid session, require a fresh quick verification (password, biometrics, or a recent OTP) before high-risk operations: changing email or phone number, changing the password, adding a payout method, creating an API key, or deleting the account. Source: Gemini batch 06.

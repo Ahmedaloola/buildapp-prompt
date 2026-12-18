@@ -38,3 +38,9 @@
 - **Goal:** text stays readable at every system font size.
 - **Prompt:** In {project name} on Apple platforms, use semantic font styles (`Font.body`, `Font.headline`, and similar in SwiftUI) instead of fixed point sizes, and confirm text wraps or scrolls vertically when the system font is enlarged, so no important button or title gets clipped.
 - **Source:** Gemini batch 05.
+
+### Adaptive layout for iPhone and iPad — [apple | easy | free]
+
+- **Goal:** a real iPad layout, not a stretched phone screen.
+- **Prompt:** If {project name} supports iPad as well as iPhone, use adaptive layout systems (`horizontalSizeClass`/`verticalSizeClass` in SwiftUI or Auto Layout) instead of fixed sizes. Verify sheets, the keyboard, and Split View all show content fully without clipping or overlap.
+- **Source:** Gemini batch 06.
