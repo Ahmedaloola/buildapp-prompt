@@ -86,3 +86,9 @@
 - **Goal:** an energy or launch-time regression in a new release is caught before scaling up.
 - **Prompt:** Periodically track power, performance, and diagnostic metrics for published {project name} builds on iOS through Power and Performance Metrics in App Store Connect or its API, and compare every new release with the previous one before expanding marketing. Verify by exporting the current release report and matching energy use and launch time against the previous version.
 - **Source:** Gemini batch 12.
+
+### Privacy-preserving ad attribution with AdAttributionKit — [apple | detailed | free] [C-I]
+
+- **Goal:** aggregated, signature-verified ad conversions without personal identifiers.
+- **Prompt:** Support aggregated ad conversion measurement in {project name} on iOS with the `AdAttributionKit` framework, configuring `AdAttributionKitConfigurations` attribution windows and cooldown periods and verifying `postbacks` signatures on the server. Verify by testing attribution in Developer Mode and receiving a valid, signature-verified postback.
+- **Source:** Gemini batch 13; Apple Developer — https://developer.apple.com/documentation/adattributionkit

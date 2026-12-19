@@ -52,3 +52,7 @@ In multi-field create and edit forms in {project name}, preserve everything the 
 ## Confirm critical actions, undo simple ones — [shared | detailed | free]
 
 In {project name} interfaces, separate simple deletions (an `Undo` bar for a few seconds, no annoying dialog) from irreversible operations (deleting an account or project, cancelling a paid subscription), which require a clear confirmation dialog naming exactly what will be deleted, with a warning button separate from the cancel button. Source: Gemini batch 10.
+
+## Progressive onboarding to first value — [shared | detailed | free] [B-L]
+
+Build the first-run screens in {project name} as short steps limited to what is needed to reach the first real value (time-to-first-value), with a clear skip option and secondary requests deferred into actual use. Verify by measuring new users' completion rate of the first activation step and confirming the flow never breaks when skip is chosen. Source: Gemini batch 13.

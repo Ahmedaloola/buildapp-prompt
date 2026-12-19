@@ -86,3 +86,9 @@
 - **Goal:** test and production builds coexist on one device without mixing data or keys.
 - **Prompt:** Define three build flavors, `dev`, `staging`, and `prod`, for {project name} on Android using `productFlavors` and `applicationIdSuffix` values such as `.dev` and `.staging`, with separate API keys per flavor. Verify by installing the `staging` and `prod` builds together on the same device and confirming they run independently with no data overlap.
 - **Source:** Gemini batch 12.
+
+### In-app rating prompt with the Google Play In-App Reviews API — [android | easy | free] [C-D]
+
+- **Goal:** the native rating card appears only at a genuine moment of satisfaction.
+- **Prompt:** Launch the native rating card in {project name} on Android with `ReviewManager` and `launchReviewFlow` after the user reaches a genuine moment of satisfaction, with no pre-screening opinion questions and no restyling or programmatic dismissal of the card, respecting the store's display quota `[verify live at build time]`. Verify by testing the flow on the Internal Testing track and confirming the app resumes smoothly after the card.
+- **Source:** Gemini batch 13; Android Developers — https://developer.android.com/guide/playcore/in-app-review

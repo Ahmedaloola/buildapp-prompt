@@ -56,3 +56,19 @@ Before switching {project name} to public production, complete a written checkli
 ## Quarterly maintenance schedule — [shared | detailed | free] [B-L]
 
 Run a written quarterly maintenance routine for {project name} in which the team removes departed members' access from the repository, hosting, and stores, deletes abandoned keys, branches, and temporary copies, and reviews unused cloud services for cancellation. Verify by recording the date of the last review, its outcome, and the closed action list in a maintenance log inside the repository. Source: Gemini batch 12.
+
+## Clean measurement event dictionary with no personal data — [shared | easy | free] [B-L]
+
+Document every analytics event in {project name} in one naming table using `object_action` such as `signup_completed`, and never pass email, phone number, name, or free user text inside event properties. Verify by reviewing the central tracking function and adding a check that rejects sensitive keys before any event is sent. Source: Gemini batch 13.
+
+## Weekly and monthly cohort retention measured from the database — [shared | detailed | free] [C-L]
+
+Run a read-only analytical SQL query in the {project name} database using signup date and the real activity table to compute each user cohort's return rate in week one and month one, without third-party cookies. Verify by matching query results against a sample of known accounts in staging. Source: Gemini batch 13.
+
+## Welcome and win-back messages through a paid email/CRM platform — [shared | easy | paid] [B-L]
+
+Automate welcome and finish-signup reminder messages for {project name} users with a paid email/CRM service (pricing by subscriber count `[verify live at build time]`), with a clear instant unsubscribe link in every message and sending stopped immediately on unsubscribe. Verify by sending a test message, clicking the unsubscribe link, and confirming later messages stop. Source: Gemini batch 13.
+
+## Short in-app satisfaction micro-survey — [shared | detailed | paid] [C-L]
+
+Collect user opinion on a specific feature in {project name} with a paid survey tool (plans `[verify live at build time]`) shown only once after a core task is completed, with an instant close button and a frequency cap that prevents annoyance. Verify by closing the survey on a test device and confirming it does not reappear for the same user within the set period. Source: Gemini batch 13.

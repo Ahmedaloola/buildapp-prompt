@@ -92,3 +92,9 @@
 - **Goal:** users and search engines see a planned temporary stop, not a permanent failure.
 - **Prompt:** During upgrades of {project name} that require downtime, serve a temporary maintenance page with HTTP `503`, a `Retry-After` header (seconds or an HTTP date), and `Cache-Control: no-store` so the maintenance page is never cached. Verify while maintenance is on by checking the domain with `curl -I` and confirming `503`, `Retry-After`, and no caching.
 - **Source:** Gemini batch 12; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/503 and https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After
+
+### Native sharing with the Web Share API — [web | easy | free] [C-W]
+
+- **Goal:** one-tap sharing through the system sheet, with a fallback that always works.
+- **Prompt:** Implement page and product sharing in {project name} with `navigator.canShare()` and `navigator.share()` in an HTTPS context on user tap, plus an automatic fallback that copies the link to the clipboard in unsupported browsers. Verify by tapping the button on a supporting phone and seeing the system sheet, and on a desktop browser seeing the link copied with a confirmation message.
+- **Source:** Gemini batch 13; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/API/Web_Share_API

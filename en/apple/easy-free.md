@@ -80,3 +80,15 @@
 - **Goal:** interface respects the user's motion and contrast preferences.
 - **Prompt:** In {project name} on iOS, honor `accessibilityReduceMotion` by stopping decorative motion and heavy transitions in favor of a simple fade, and use semantic system colors so the interface adapts automatically to Increase Contrast and dark mode.
 - **Source:** Gemini batch 11.
+
+### Custom product pages for acquisition campaigns — [apple | easy | free] [C-I]
+
+- **Goal:** the store page matches the ad message the user came from.
+- **Prompt:** Link each ad campaign for {project name} on iOS to a Custom Product Page in App Store Connect showing screenshots and promotional text that match the ad message. Verify by opening each campaign link, confirming its custom screenshots appear, and measuring its conversion rate against the default page.
+- **Source:** Gemini batch 13.
+
+### Asking for an app rating at the right moment on iOS — [apple | easy | free] [C-I]
+
+- **Goal:** the rating prompt follows real value, never first launch.
+- **Prompt:** Show the rating prompt in {project name} with SwiftUI `RequestReviewAction` or `AppStore.requestReview(in:)` after the user completes a successful task several times, with a short delay and no direct button trigger, respecting the system display limit `[verify live at build time]`. Verify the prompt appears in the development environment and never on first launch.
+- **Source:** Gemini batch 13; Apple Developer — https://developer.apple.com/documentation/storekit/requesting-app-store-reviews

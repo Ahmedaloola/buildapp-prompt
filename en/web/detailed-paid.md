@@ -74,3 +74,9 @@
 - **Goal:** common attacks are stopped at the edge before reaching the server, without blocking legitimate customers.
 - **Prompt:** Enable a WAF in front of {domain} for {project name} through a CDN/edge provider (pricing and plans `[verify live at build time]`), start rules in log/monitor mode to tune legitimate exceptions, then enforce blocking on admin paths and common injection attempts. Verify that normal customer traffic passes unblocked and that a test request carrying a known attack pattern is logged as blocked.
 - **Source:** Gemini batch 12.
+
+### Session replay with automatic personal-data masking — [web | detailed | paid] [C-W]
+
+- **Goal:** see friction points without recording users' personal data.
+- **Prompt:** Diagnose interface friction in {project name} on the web with a paid session replay service (limits and pricing `[verify live at build time]`) with default masking of all inputs and sensitive text enabled before data leaves the browser. Verify with a test recording of a sign-in page or form and confirm fields and personal data appear fully masked in the tool dashboard.
+- **Source:** Gemini batch 13.
