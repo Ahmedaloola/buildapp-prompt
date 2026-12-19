@@ -98,3 +98,9 @@
 - **Goal:** meaning-based search that never leaks one user's snippets to another.
 - **Prompt:** Implement meaning-based search over {project name} content with a paid text-embedding service and vector database (pricing `[verify live at build time]`), applying `tenant_id` or `user_id` permission filtering on the server before returning results. Verify by searching from another account and confirming no snippet it does not own appears.
 - **Source:** Gemini batch 14.
+
+### Internal panels and dev tools isolated behind a zero-trust proxy — [web | detailed | paid] [B-W]
+
+- **Goal:** staging environments and internal tools never appear on the public internet at all.
+- **Prompt:** Close {project name} staging environments and internal tools to the public internet with a paid zero-trust access proxy service (plans `[verify live at build time]`) requiring organizational identity and two-factor authentication before the sign-in page even appears. Verify by opening the staging URL from an unauthorized browser and confirming the protection layer intercepts it before it reaches the server.
+- **Source:** Gemini batch 15.

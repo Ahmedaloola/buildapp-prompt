@@ -92,3 +92,9 @@
 - **Goal:** the native rating card appears only at a genuine moment of satisfaction.
 - **Prompt:** Launch the native rating card in {project name} on Android with `ReviewManager` and `launchReviewFlow` after the user reaches a genuine moment of satisfaction, with no pre-screening opinion questions and no restyling or programmatic dismissal of the card, respecting the store's display quota `[verify live at build time]`. Verify by testing the flow on the Internal Testing track and confirming the app resumes smoothly after the card.
 - **Source:** Gemini batch 13; Android Developers — https://developer.android.com/guide/playcore/in-app-review
+
+### Sensitive data flagged when copied to the Android clipboard — [android | easy | free] [B-D]
+
+- **Goal:** copied tokens never show in the visual clipboard preview.
+- **Prompt:** Flag any verification code, password, or key the user copies from {project name} on Android with `ClipDescription.EXTRA_IS_SENSITIVE` to hide its content from the system clipboard preview. Verify by copying a key from the app and confirming the content appears hidden in the system preview window.
+- **Source:** Gemini batch 15.

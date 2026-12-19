@@ -9,6 +9,10 @@
 - [humanizer-ar-en.md](humanizer-ar-en.md) — نصوص واجهة عربية وإنجليزية طبيعية، وعبارات ذكاء اصطناعي محظورة.
 - [deep-platform-audit.md](deep-platform-audit.md) — إعداد أمان وسرعة المنصة كاملة، وبروتوكول العجز عن البحث. [مشترك | مفصّل | مجاني]
 - [brand-color-engine.md](brand-color-engine.md) — باليتات منظمة وبوابات تباين وألوان حالات الأزرار ورموز هوية البراند. [مشترك | مفصّل | أساس مجاني + إضافات مدفوعة]
+- [threat-modeling-gate.md](threat-modeling-gate.md) — نمذجة تهديدات وحدود ثقة قبل أي ميزة حساسة. [مشترك | مفصل | مجاني] [A-K]
+- [dependency-license-gate.md](dependency-license-gate.md) — فحص ترخيص وصيانة وبديل قياسي قبل أي حزمة جديدة. [مشترك | مفصل | مجاني] [B-K]
+- [silent-failure-audit.md](silent-failure-audit.md) — كشف catch فارغة وقيم مضللة ووعود غير منتظرة قبل التسليم. [مشترك | مفصل | مجاني] [B-K]
+- [public-repo-hygiene.md](public-repo-hygiene.md) — فحص ملفات وتاريخ وصور وروابط قبل إتاحة المستودع عامًا. [مشترك | مفصل | مجاني] [A-K]
 - وسم [humanizer-ar-en.md](humanizer-ar-en.md): [مشترك | مفصّل | مجاني].
 
 كل مهارة وكل وحدة فيها مصنفة مجاني أو مدفوع مع منصتها ومستواها؛ لا وحدة بلا تصنيف تدخل السلة.

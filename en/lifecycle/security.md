@@ -160,3 +160,35 @@ In {project name}, generate a brand-new session ID and invalidate the previous o
 ## Automated dependency and security updates with Dependabot or Renovate — [shared | detailed | free] [B-S]
 
 Schedule weekly dependency updates for {project name} with an automated tool such as Dependabot or Renovate, grouping minor updates and requiring all build and security tests to pass before merging, while critical security updates get immediate priority. Verify by opening an automated update pull request and confirming CI runs on it and blocks the merge when tests fail. Source: Gemini batch 12.
+
+## Software bill of materials (SBOM) generation with CycloneDX — [shared | detailed | free] [B-S]
+
+Generate an SBOM file automatically with every production release of {project name} using the OWASP CycloneDX standard in JSON or XML, listing all dependencies, versions, and licenses. Verify a valid SBOM is attached to every release and queryable the moment a new vulnerability appears. Source: Gemini batch 15; OWASP CycloneDX — https://cyclonedx.org/
+
+## Build pipeline integrity documentation with SLSA — [shared | detailed | free] [B-S]
+
+Secure the {project name} release build chain with SLSA framework controls: isolated automated CI builds, no manual building or uploading from personal machines, and generated build provenance. Verify that any production package without provenance from the approved CI platform is rejected. Source: Gemini batch 15; SLSA — https://slsa.dev/
+
+## Limiting excessive agency and data disclosure in AI features — [shared | detailed | free] [A-S]
+
+Audit any agent or AI feature in {project name} against the OWASP GenAI LLM Top 10, especially excessive agency by scoping permissions and never allowing destructive actions without human confirmation, and sensitive information disclosure by never returning another user's data or secrets in a reply. Verify with a request that pushes the agent to delete a record or reveal private context and confirm it is blocked. Source: Gemini batch 15; OWASP — https://owasp.org/projects/top-10-for-large-language-model-applications
+
+## Responsible disclosure file (security.txt) — [shared | detailed | free] [C-S]
+
+Host a clear text file at `https://{domain}/.well-known/security.txt` for {project name} stating the official security contact channel, preferred languages, responsible-disclosure policy link, and the file expiry date (Expires). Verify by opening the path in a browser and confirming `HTTP 200` with a valid expiry date. Source: Gemini batch 15.
+
+## Continuous automated SAST and DAST scanning in CI — [shared | detailed | paid] [A-S]
+
+Scan {project name} code and running output automatically with paid SAST and DAST services (plans and limits `[verify live at build time]`), blocking merges when a critical or high vulnerability appears. Verify by running the scan on a test pull request containing a known vulnerability and confirming the merge is stopped automatically. Source: Gemini batch 15.
+
+## Central secrets management through a managed vault — [shared | detailed | paid] [A-S]
+
+Move all production keys and certificates in {project name} into a paid Secrets Manager or Vault service (pricing `[verify live at build time]`) that grants each service read access only to its own secrets and logs every read. Verify by removing static secrets from deployment configuration and reading them at runtime from the vault without appearing in logs. Source: Gemini batch 15.
+
+## Constant-time comparison for security tokens and signatures — [shared | easy | free] [A-S]
+
+Compare webhook signatures, API keys, and verification tokens on the {project name} server with a constant-time function such as `crypto.timingSafeEqual` or its language equivalent instead of ordinary equality, preventing timing attacks. Verify by code review and by testing that a correct signature is accepted and a wrong one rejected through the same path. Source: Gemini batch 15.
+
+## Independent penetration test before wide or financial launch — [shared | detailed | paid] [B-S]
+
+Run an external penetration test on {project name} with a paid specialist security firm (cost and scope `[verify live at build time]`) before opening a financial or wide-scale launch, requiring all critical and high vulnerabilities to be closed and retested. Verify with a retest report proving the critical items are closed. Source: Gemini batch 15.

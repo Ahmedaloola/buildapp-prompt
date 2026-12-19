@@ -45,6 +45,10 @@ Priority order on any conflict: security > accuracy and no invention > completen
 - [x] [skills/classification-letters.md](skills/classification-letters.md) — كود حرفين لكل وحدة: الأهمية أولًا (A قاتل، B أساسي، C تحسين) ثم التصنيف (S أمان، W ويب، I آبل، D أندرويد، L دورة حياة، K مهارة)، مثال `A-S`؛ ابحث بالكود أو بحرف واحد، وكل وحدة جديدة تأخذ كودها.
 - [x] [skills/model-knowledge.md](skills/model-knowledge.md) — معرفة النماذج من الخطوة ٢؛ **إجباري: أي ذكاء اصطناعي يقرأ السلة والملف ذا قبل الشغل**، لأن السلة بدون قراءتها ممكن تكون عشوائية ومو منطقية، وقراءتها تعرّفه وش مختار ووش واجب ووش فرّغته النماذج قبله.
 - [x] [skills/README.md](skills/README.md) — مهارات الأمان والمهارات الإلزامية التي يقرأها الذكاء الاصطناعي قبل التنفيذ.
+- [x] [threat-modeling-gate.md](skills/threat-modeling-gate.md) — threat modeling and trust boundaries before any sensitive feature. [shared | detailed | free] [A-K]
+- [x] [dependency-license-gate.md](skills/dependency-license-gate.md) — license, maintenance, and standard-library check before any new package. [shared | detailed | free] [B-K]
+- [x] [silent-failure-audit.md](skills/silent-failure-audit.md) — empty catch blocks, misleading defaults, and unhandled promises before delivery. [shared | detailed | free] [B-K]
+- [x] [public-repo-hygiene.md](skills/public-repo-hygiene.md) — files, history, images, and links scanned before a repository goes public. [shared | detailed | free] [A-K]
 - [x] [lifecycle/security.md](lifecycle/security.md) — مرحلة الأمان، مع مرحلة التطوير الحالية من [lifecycle/](lifecycle/): planning، design-ui، code، integration، testing، publishing.
 - [x] قواعد الأسرار: لا مفاتيح API ولا كلمات سر ولا بيانات مستخدمين في أي ملف منقول من هنا أو في مستودع عام؛ الأسرار في مستودعك الـ Private وإعدادات بيئته فقط.
 - [x] [legal-sources/README.md](legal-sources/README.md) — قواعد عامة منشورة وقاعدة بحث قانون دولتك وقت بناء مشروعك، بلا قانون دولة محددة.

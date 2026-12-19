@@ -92,3 +92,9 @@
 - **Goal:** the rating prompt follows real value, never first launch.
 - **Prompt:** Show the rating prompt in {project name} with SwiftUI `RequestReviewAction` or `AppStore.requestReview(in:)` after the user completes a successful task several times, with a short delay and no direct button trigger, respecting the system display limit `[verify live at build time]`. Verify the prompt appears in the development environment and never on first launch.
 - **Source:** Gemini batch 13; Apple Developer — https://developer.apple.com/documentation/storekit/requesting-app-store-reviews
+
+### Hardened secret and token fields in iOS interfaces — [apple | easy | free] [B-I]
+
+- **Goal:** secrets are never stored in the keyboard dictionary or shown as suggestions.
+- **Prompt:** Configure password, recovery-code, and secret-key fields in {project name} on iOS with `SecureField` or `isSecureTextEntry = true` and autocorrection disabled via `autocorrectionDisabled(true)`. Verify by typing secret text and confirming it stays hidden and never appears in typing suggestions.
+- **Source:** Gemini batch 15.

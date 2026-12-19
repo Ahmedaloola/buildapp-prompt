@@ -45,6 +45,10 @@
 - [x] [skills/classification-letters.md](skills/classification-letters.md) — كود حرفين لكل وحدة: الأهمية أولًا (A قاتل، B أساسي، C تحسين) ثم التصنيف (S أمان، W ويب، I آبل، D أندرويد، L دورة حياة، K مهارة)، مثال `A-S`؛ ابحث بالكود أو بحرف واحد، وكل وحدة جديدة تأخذ كودها.
 - [x] [skills/model-knowledge.md](skills/model-knowledge.md) — معرفة النماذج من الخطوة ٢؛ **إجباري: أي ذكاء اصطناعي يقرأ السلة والملف ذا قبل الشغل**، لأن السلة بدون قراءتها ممكن تكون عشوائية ومو منطقية، وقراءتها تعرّفه وش مختار ووش واجب ووش فرّغته النماذج قبله.
 - [x] [skills/README.md](skills/README.md) — المهارات الإلزامية قبل التنفيذ.
+- [x] [threat-modeling-gate.md](skills/threat-modeling-gate.md) — نمذجة تهديدات وحدود ثقة قبل أي ميزة حساسة. [مشترك | مفصل | مجاني] [A-K]
+- [x] [dependency-license-gate.md](skills/dependency-license-gate.md) — فحص ترخيص وصيانة وبديل قياسي قبل أي حزمة جديدة. [مشترك | مفصل | مجاني] [B-K]
+- [x] [silent-failure-audit.md](skills/silent-failure-audit.md) — كشف catch فارغة وقيم مضللة ووعود غير منتظرة قبل التسليم. [مشترك | مفصل | مجاني] [B-K]
+- [x] [public-repo-hygiene.md](skills/public-repo-hygiene.md) — فحص ملفات وتاريخ وصور وروابط قبل إتاحة المستودع عامًا. [مشترك | مفصل | مجاني] [A-K]
 - [x] [lifecycle/security.md](lifecycle/security.md) — مرحلة الأمان.
 - [x] قواعد الأسرار: لا مفاتيح ولا كلمات سر ولا بيانات مستخدمين في مستودع عام؛ الأسرار في مستودعك الخاص وإعدادات بيئته فقط.
 - [x] [legal-sources/README.md](legal-sources/README.md) — قواعد عامة منشورة وقاعدة بحث قانون دولتك وقت بناء مشروعك، بلا قانون دولة محددة.

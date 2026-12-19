@@ -92,3 +92,9 @@
 - **Goal:** large structured data locally, without blocking the interface or surviving sign-out.
 - **Prompt:** Store large structured data in the {project name} browser with `IndexedDB` using asynchronous transactions, `IDBIndex` indexes, and explicit schema-upgrade handling inside `onupgradeneeded`, deleting private data stores on sign-out. Verify by opening a new schema version over old data and confirming data integrity with no interface-thread blocking.
 - **Source:** Gemini batch 14; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API
+
+### Security values generated only through the Web Crypto API — [web | detailed | free] [A-W]
+
+- **Goal:** real cryptographic randomness, never `Math.random()` in any security path.
+- **Prompt:** Create every random token, nonce, or cryptographic challenge in the {project name} browser with `window.crypto.getRandomValues()` and `SubtleCrypto` in an HTTPS context only, instead of insecure `Math.random()`. Verify by searching frontend code and confirming `Math.random()` is absent from every authentication or security path.
+- **Source:** Gemini batch 15; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/API/Web_Crypto_API
