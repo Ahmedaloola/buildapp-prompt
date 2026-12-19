@@ -92,3 +92,9 @@
 - **Goal:** an app update never wipes user data when the schema changes.
 - **Prompt:** Upgrade Room/SQLite tables in {project name} with explicit `Migration` objects, remove any `fallbackToDestructiveMigration` call from production builds, and add an automated test that starts from the previous schema and ends on the new one. Verify with `MigrationTestHelper` passing in CI and user records surviving an app update intact.
 - **Source:** Gemini batch 12.
+
+### Fast local search with Android AppSearch — [android | detailed | free] [C-D]
+
+- **Goal:** instant offline search isolated per account on the same device.
+- **Prompt:** Implement instant offline search in {project name} on Android with `AppSearch` using a clear document schema, each account's data separated in its own `namespace`, and a TTL for temporary data. Verify by switching accounts on the same device and confirming the first account's documents never appear in the second account's results.
+- **Source:** Gemini batch 14; Android Developers — https://developer.android.com/develop/ui/views/search/appsearch

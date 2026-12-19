@@ -92,3 +92,15 @@
 - **Goal:** aggregated, signature-verified ad conversions without personal identifiers.
 - **Prompt:** Support aggregated ad conversion measurement in {project name} on iOS with the `AdAttributionKit` framework, configuring `AdAttributionKitConfigurations` attribution windows and cooldown periods and verifying `postbacks` signatures on the server. Verify by testing attribution in Developer Mode and receiving a valid, signature-verified postback.
 - **Source:** Gemini batch 13; Apple Developer — https://developer.apple.com/documentation/adattributionkit
+
+### Private data sync with CloudKit on iOS — [apple | detailed | free] [B-I]
+
+- **Goal:** the user's private data syncs across their devices and degrades with a clear message, not a crash.
+- **Prompt:** Sync the user's private data across their devices in {project name} with `CloudKit` using `privateCloudDatabase` and `CKSyncEngine`, checking `accountStatus` before starting and handling `CKErrorRetryAfterKey` and `CKErrorUserDidResetEncryptedDataKey`. Verify on a device not signed in to iCloud and confirm a clear message appears instead of a crash.
+- **Source:** Gemini batch 14; Apple Developer — https://developer.apple.com/documentation/cloudkit
+
+### Local content indexing with Core Spotlight on iOS — [apple | detailed | free] [C-I]
+
+- **Goal:** user items appear in system search and vanish the moment they are deleted.
+- **Prompt:** Surface user items in system search for {project name} with `Core Spotlight` using a custom encrypted index `CSSearchableIndex(name:protectionClass:.complete)` instead of the default index, removing each item from the index as soon as it is deleted in the app. Verify by deleting an item, searching for it in Spotlight, and confirming it is gone.
+- **Source:** Gemini batch 14; Apple Developer — https://developer.apple.com/documentation/corespotlight

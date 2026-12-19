@@ -80,3 +80,21 @@
 - **Goal:** see friction points without recording users' personal data.
 - **Prompt:** Diagnose interface friction in {project name} on the web with a paid session replay service (limits and pricing `[verify live at build time]`) with default masking of all inputs and sensitive text enabled before data leaves the browser. Verify with a test recording of a sign-in page or form and confirm fields and personal data appear fully masked in the tool dashboard.
 - **Source:** Gemini batch 13.
+
+### Managed search engine sync with protected indexing keys — [web | detailed | paid] [B-W]
+
+- **Goal:** fast search with a frontend key that cannot write or delete.
+- **Prompt:** Implement fast search in {project name} with a paid managed search engine (plans and limits `[verify live at build time]`), pushing changes from the server only and giving the frontend a scoped search-only key. Verify by attempting to add or delete a record with the frontend key and confirming the engine rejects it.
+- **Source:** Gemini batch 14.
+
+### Image transformation and delivery through a managed media service — [web | detailed | paid] [B-W]
+
+- **Goal:** only known image sizes exist, never endless variants draining quota.
+- **Prompt:** Resize and convert user images in {project name} with a paid media processing service (cost by transformation and bandwidth `[verify live at build time]`) behind a strict allowlist of permitted sizes and formats. Verify by requesting a size not on the allowlist and confirming the transformation is rejected.
+- **Source:** Gemini batch 14.
+
+### Semantic search through a vector database — [web | detailed | paid] [C-W]
+
+- **Goal:** meaning-based search that never leaks one user's snippets to another.
+- **Prompt:** Implement meaning-based search over {project name} content with a paid text-embedding service and vector database (pricing `[verify live at build time]`), applying `tenant_id` or `user_id` permission filtering on the server before returning results. Verify by searching from another account and confirming no snippet it does not own appears.
+- **Source:** Gemini batch 14.

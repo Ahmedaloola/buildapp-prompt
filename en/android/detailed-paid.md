@@ -50,3 +50,15 @@
 - **Goal:** crashes, accessibility, performance, and security warnings caught on real devices before production.
 - **Prompt:** When uploading an internal test build of {project name} to Google Play Console, review the automated pre-launch report for crashes, accessibility issues, performance problems, and security warnings across real devices before promoting to the production track.
 - **Source:** Gemini batch 10.
+
+### Live data sync with consumption discipline on Android — [android | detailed | paid] [B-D]
+
+- **Goal:** realtime state without a constant background stream draining battery and data.
+- **Prompt:** Sync realtime state in {project name} on Android with a paid managed realtime/sync service (plans and limits `[verify live at build time]`), closing subscriptions when the app moves to the background in `onStop` and sending diffs only instead of whole objects. Verify by watching network connections when the app is minimized and confirming the stream stops and resumes smoothly on return.
+- **Source:** Gemini batch 14.
+
+### Large file uploads with resume through managed cloud storage — [android | detailed | paid] [B-D]
+
+- **Goal:** a dropped connection never restarts a large upload from zero.
+- **Prompt:** Upload large video or documents from {project name} on Android to a paid cloud storage service (storage and transfer cost `[verify live at build time]`) through temporary signed upload URLs and a resumable upload protocol. Verify by cutting the connection mid-upload, restoring it, and confirming the upload resumes instead of restarting.
+- **Source:** Gemini batch 14.

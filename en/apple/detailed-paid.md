@@ -56,3 +56,15 @@
 - **Goal:** no export-compliance delay on every TestFlight or App Store upload.
 - **Prompt:** In the `Info.plist` of {project name} on iOS, set `ITSAppUsesNonExemptEncryption` accurately according to actual encryption use (for example standard HTTPS/ATS only, or system exemptions), so TestFlight and App Store review are not delayed by encryption export questions on every upload.
 - **Source:** Gemini batch 11.
+
+### Realtime data sync through a managed cloud service on iOS — [apple | detailed | paid] [B-I]
+
+- **Goal:** instant updates across devices with server-enforced access per record.
+- **Prompt:** Implement realtime updates between {project name} on iOS and the server with a paid cloud sync service (plans and limits `[verify live at build time]`), enforcing server access rules per record and capping active subscriptions per session. Verify by editing a record on one device, seeing it update on a second, and confirming an unauthorized account is refused the same record.
+- **Source:** Gemini batch 14.
+
+### Unified cloud search with field filtering on iOS — [apple | detailed | paid] [C-I]
+
+- **Goal:** instant typo-tolerant search with no private fields and no excess requests.
+- **Prompt:** Implement instant typo-tolerant filtered search in {project name} on iOS with a paid cloud search service (pricing `[verify live at build time]`), fetching only public searchable fields and debouncing input to cut requests. Verify by typing a word quickly and observing exactly one request after typing stops, with no private fields returned.
+- **Source:** Gemini batch 14.

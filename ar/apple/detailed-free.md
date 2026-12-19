@@ -79,3 +79,15 @@
 - **الهدف:** تحويلات إعلانية مجمعة موثقة التوقيع دون معرّفات شخصية.
 - **البرومبت:** ادعم قياس التحويلات الإعلانية المجمعة في تطبيق {اسم المشروع} على iOS بإطار `AdAttributionKit`، مع ضبط `AdAttributionKitConfigurations` لنوافذ الإحالة وفترات التهدئة والتحقق من توقيع `postbacks` في الخادم. يُتحقق باختبار الإحالة في Developer Mode واستلام إشعار postback صالح ومتحقق التوقيع.
 - **المصدر:** دفعة Gemini الثالثة عشرة؛ Apple Developer — https://developer.apple.com/documentation/adattributionkit
+
+### مزامنة البيانات الخاصة عبر CloudKit في iOS — [apple | مفصل | مجاني] [B-I]
+
+- **الهدف:** بيانات المستخدم الخاصة تتزامن عبر أجهزته وتتدهور برسالة واضحة لا تعطل.
+- **البرومبت:** زامِن بيانات المستخدم الخاصة عبر أجهزته في {اسم المشروع} باستخدام `CloudKit` مع `privateCloudDatabase` و`CKSyncEngine`، وافحص `accountStatus` قبل البدء وعالج أخطاء `CKErrorRetryAfterKey` و`CKErrorUserDidResetEncryptedDataKey`. يُتحقق باختبار التطبيق على جهاز غير مسجل في iCloud والتأكد من ظهور رسالة واضحة بدل تعطل التطبيق.
+- **المصدر:** دفعة Gemini الرابعة عشرة؛ Apple Developer — https://developer.apple.com/documentation/cloudkit
+
+### فهرسة المحتوى للبحث المحلي عبر Core Spotlight في iOS — [apple | مفصل | مجاني] [C-I]
+
+- **الهدف:** عناصر المستخدم في بحث النظام، وتختفي فور حذفها.
+- **البرومبت:** أظهر عناصر المستخدم داخل بحث النظام في {اسم المشروع} باستخدام `Core Spotlight` بفهرس مخصص مشفر `CSSearchableIndex(name:protectionClass:.complete)` بدل الفهرس الافتراضي، وأزل كل عنصر من الفهرس فور حذفه من التطبيق. يُتحقق بحذف عنصر ثم البحث عنه في Spotlight وتأكيد اختفائه.
+- **المصدر:** دفعة Gemini الرابعة عشرة؛ Apple Developer — https://developer.apple.com/documentation/corespotlight

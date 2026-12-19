@@ -76,3 +76,19 @@ When {project name} has multiple services or depends on external APIs, pass one 
 ## Payments: general idea and worldwide providers — [shared | detailed | paid]
 
 Explain payments in {project name} as a general idea first: checkout, payment provider, webhook confirmation on the server, refunds, and subscriptions, using the famous payment services used across countries (such as Stripe, PayPal, Adyen, Checkout.com, and wallet payments like Apple Pay and Google Pay) as the general options. Availability and conditions differ from country to country — a provider may be addable in one country while another country has its own conditions — so the user's AI researches the conditions of the user's country at build time instead of assuming one country's setup applies everywhere. Source: Ahmed's rule, batch 11 session.
+
+## Heavy report queries separated from the transactional database — [shared | detailed | paid] [B-L]
+
+Route admin reports, analytics, and large exports in {project name} to a separate read replica or a scheduled aggregated query instead of running them on the primary write database. Verify by inspecting the reporting connection settings and confirming they use the separate read connection without affecting critical request latency. Source: Gemini batch 14.
+
+## External subscription revocation and integration cleanup on disconnect — [shared | detailed | free] [B-L]
+
+Implement a disconnect-integration flow in {project name} that calls the official token revocation endpoint and deletes webhook subscriptions when an external account is disconnected or the user account is deleted. Verify by disconnecting a test integration and confirming new webhook events stop and link keys are wiped from the database. Source: Gemini batch 14.
+
+## Analytical CDC/ETL pipeline with personal-data masking — [shared | detailed | paid] [B-L]
+
+Feed the {project name} analytics warehouse with a paid managed CDC or ETL service (pricing `[verify live at build time]`) that moves changes periodically from the production database while stripping or hashing personal columns (PII masking) before they enter the warehouse. Verify by inspecting sample warehouse rows and confirming they contain no plain email, passwords, or ID numbers. Source: Gemini batch 14.
+
+## Search index consistency on edit or delete — [shared | detailed | free] [B-L]
+
+Update or delete the search document in {project name} through an asynchronous event tied to the database transaction, with a periodic reconciliation job that cleans orphaned or stale entries. Verify by deleting a record from the database, searching for it, and confirming it disappears from results with no dead links or deleted data returned. Source: Gemini batch 14.

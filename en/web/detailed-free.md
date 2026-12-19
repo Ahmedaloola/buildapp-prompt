@@ -86,3 +86,9 @@
 - **Goal:** user-uploaded SVG never executes script inside the site origin.
 - **Prompt:** Never render user-uploaded `SVG` files directly inside an `<iframe>`, `<object>`, or inline `<svg>` in {project name}, because SVG can execute JavaScript. Convert uploaded images to a safe raster format (`WebP`/`PNG`), or serve SVG through an `<img>` tag from a separate domain with `Content-Disposition: attachment` on direct download.
 - **Source:** Gemini batch 11.
+
+### Structured local storage and indexing with IndexedDB — [web | detailed | free] [B-W]
+
+- **Goal:** large structured data locally, without blocking the interface or surviving sign-out.
+- **Prompt:** Store large structured data in the {project name} browser with `IndexedDB` using asynchronous transactions, `IDBIndex` indexes, and explicit schema-upgrade handling inside `onupgradeneeded`, deleting private data stores on sign-out. Verify by opening a new schema version over old data and confirming data integrity with no interface-thread blocking.
+- **Source:** Gemini batch 14; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API
