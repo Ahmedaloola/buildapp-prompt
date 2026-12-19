@@ -62,3 +62,15 @@
 - **Goal:** short secrets cannot be inferred from compression size differences.
 - **Prompt:** In {project name}, never mix short secrets or static CSRF tokens into the same compressed (`Gzip`/`Brotli`) HTML/JSON response that reflects user-controlled input in the same request. Keep CSRF tokens in separate headers or cookies, or randomize the token per request (masking), so the secret cannot be inferred from compression size differences.
 - **Source:** Gemini batch 11.
+
+### External synthetic check after deployment — [web | detailed | paid] [B-W]
+
+- **Goal:** deployment success is measured from outside the server, as users see it, not only inside the pipeline.
+- **Prompt:** After every production deployment of {project name}, run an external automated check from CI or an outside monitoring service that visits the home page, tests a public read API endpoint, and validates the TLS certificate; block the success announcement if any step fails. Verify on staging by simulating a bad response or an expired certificate and confirming the pipeline stops automatically.
+- **Source:** Gemini batch 12.
+
+### Edge protection with a web application firewall (WAF) — [web | detailed | paid] [A-W]
+
+- **Goal:** common attacks are stopped at the edge before reaching the server, without blocking legitimate customers.
+- **Prompt:** Enable a WAF in front of {domain} for {project name} through a CDN/edge provider (pricing and plans `[verify live at build time]`), start rules in log/monitor mode to tune legitimate exceptions, then enforce blocking on admin paths and common injection attempts. Verify that normal customer traffic passes unblocked and that a test request carrying a known attack pattern is logged as blocked.
+- **Source:** Gemini batch 12.

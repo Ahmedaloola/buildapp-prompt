@@ -27,4 +27,9 @@
 
 ## البرومبتات
 
-بانتظار أول دفعة.
+
+### Isolated preview environments per pull request — [web | easy | paid] [B-W]
+
+- **Goal:** every change is reviewed on a live isolated URL before it reaches production.
+- **Prompt:** Enable an automatic preview environment for every pull request in {project name} using the hosting provider's Preview feature (plan limits `[verify live at build time]`), lock it behind authentication or a password, and connect it to a staging database, never production. Verify by opening the preview URL in a private browser window and confirming it asks for sign-in and cannot reach production data.
+- **Source:** Gemini batch 12.

@@ -156,3 +156,7 @@ When generating temporary access links (signed URLs) for private files or images
 ## Session fixation prevention — [shared | detailed | free]
 
 In {project name}, generate a brand-new session ID and invalidate the previous one on successful sign-in, on privilege elevation (such as entering admin mode), and when two-factor authentication is enabled. Never accept a session ID arriving from a URL (`?sid=`). Source: Gemini batch 11.
+
+## Automated dependency and security updates with Dependabot or Renovate — [shared | detailed | free] [B-S]
+
+Schedule weekly dependency updates for {project name} with an automated tool such as Dependabot or Renovate, grouping minor updates and requiring all build and security tests to pass before merging, while critical security updates get immediate priority. Verify by opening an automated update pull request and confirming CI runs on it and blocks the merge when tests fail. Source: Gemini batch 12.

@@ -74,3 +74,21 @@
 - **Goal:** exported components treat every incoming value as untrusted.
 - **Prompt:** In any `Activity`, `Service`, or `Receiver` in {project name} that is openable from outside the app (`exported="true"`), treat all values in `intent.extras` and `intent.data` as untrusted input: verify presence, type, length, and range, and never perform internal redirection using an `Intent` passed from an external party.
 - **Source:** Gemini batch 11.
+
+### Release track automation with the Google Play Developer API — [android | detailed | free] [B-D]
+
+- **Goal:** bundles are uploaded and promoted between tracks automatically from CI, not by hand in Play Console.
+- **Prompt:** Upload AAB bundles, create release drafts, and promote them through `internal`, then `alpha`/`beta`, then `production` for {project name} using the Google Play Developer API transactional Edits flow: `upload`, then `tracks:update`, then `commit`, with a least-privilege service account kept in CI secrets. Verify by uploading a draft build to the internal track automatically and confirming it appears in Play Console.
+- **Source:** Gemini batch 12; Google Play Developer API — https://developers.google.com/android-publisher/tracks
+
+### Automated Android Vitals pulls through the Reporting API — [android | detailed | free] [C-D]
+
+- **Goal:** every release's quality is compared with fixed numbers, not impressions.
+- **Prompt:** Run a scheduled maintenance job for {project name} on Android that pulls quality metrics (wake-ups, wake-locks, recurring errors, and background usage) through the Google Play Developer Reporting API while respecting its query limits `[verify live at build time]`. Verify by running the job periodically and saving a comparable summary for each version code.
+- **Source:** Gemini batch 12.
+
+### Tested local database migrations with no destructive fallback on Android — [android | detailed | free] [B-D]
+
+- **Goal:** an app update never wipes user data when the schema changes.
+- **Prompt:** Upgrade Room/SQLite tables in {project name} with explicit `Migration` objects, remove any `fallbackToDestructiveMigration` call from production builds, and add an automated test that starts from the previous schema and ends on the new one. Verify with `MigrationTestHelper` passing in CI and user records surviving an app update intact.
+- **Source:** Gemini batch 12.

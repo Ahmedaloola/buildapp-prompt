@@ -80,3 +80,9 @@
 - **Goal:** external apps cannot mutate your intents or borrow your permissions.
 - **Prompt:** When creating a `PendingIntent` for notifications, widgets, or alarms in {project name} on Android, always use `PendingIntent.FLAG_IMMUTABLE` unless the system explicitly requires mutability, so external apps cannot alter the intent destination or data and abuse your app's permissions.
 - **Source:** Gemini batch 11.
+
+### Separate Android build flavors — [android | easy | free] [B-D]
+
+- **Goal:** test and production builds coexist on one device without mixing data or keys.
+- **Prompt:** Define three build flavors, `dev`, `staging`, and `prod`, for {project name} on Android using `productFlavors` and `applicationIdSuffix` values such as `.dev` and `.staging`, with separate API keys per flavor. Verify by installing the `staging` and `prod` builds together on the same device and confirming they run independently with no data overlap.
+- **Source:** Gemini batch 12.

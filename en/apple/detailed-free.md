@@ -74,3 +74,15 @@
 - **Goal:** signing, hashing, and encryption through Apple's official framework, private keys never leaving secure hardware.
 - **Prompt:** When {project name} on Apple platforms needs a digital signature, hashing, or data encryption, use the official `CryptoKit` framework (`SHA256`, `HMAC`, `AES.GCM`, `ChaChaPoly`) instead of unverified third-party libraries. For highly sensitive private signing keys, create them inside the `SecureEnclave` so the private key never leaves the secure hardware.
 - **Source:** Gemini batch 11; Apple Developer — https://developer.apple.com/documentation/cryptokit
+
+### Release management automation with the App Store Connect API — [apple | detailed | free] [B-I]
+
+- **Goal:** release metadata and screenshots are managed automatically from CI instead of by hand every time.
+- **Prompt:** Manage metadata, versions, and screenshots for {project name} through the App Store Connect API with signed JWT keys scoped to the least role required, store the private key only in CI secrets, and respect rate limits `[verify live at build time]`. Verify by reading or updating a draft test release from CI with the key never appearing in logs or the repository.
+- **Source:** Gemini batch 12; Apple Developer — https://developer.apple.com/documentation/appstoreconnectapi
+
+### Energy and performance monitoring through App Store Connect diagnostics — [apple | detailed | free] [C-I]
+
+- **Goal:** an energy or launch-time regression in a new release is caught before scaling up.
+- **Prompt:** Periodically track power, performance, and diagnostic metrics for published {project name} builds on iOS through Power and Performance Metrics in App Store Connect or its API, and compare every new release with the previous one before expanding marketing. Verify by exporting the current release report and matching energy use and launch time against the previous version.
+- **Source:** Gemini batch 12.

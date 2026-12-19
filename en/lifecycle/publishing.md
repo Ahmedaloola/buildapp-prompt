@@ -44,3 +44,15 @@ Where {project name} has team data, shared projects, or subscriptions, design a 
 ## Fast rollback playbook — [shared | detailed | paid]
 
 For every production release of {project name}, keep the previous version ready for instant restore with step-by-step rollback instructions executable within minutes during a critical failure: revert the code, disable the feature flag, and confirm the database stays compatible with the previous version without losing new data. Source: Gemini batch 09.
+
+## Service status page independent of the main server — [shared | easy | paid] [C-L]
+
+Publish an external status page for {project name} with an independent provider (plans and pricing `[verify live at build time]`) for outages, scheduled maintenance, and return times. Verify by opening the page from an outside network and confirming it keeps working even while the main app domain is down. Source: Gemini batch 12.
+
+## Operations readiness checklist before public launch — [shared | easy | free] [B-L]
+
+Before switching {project name} to public production, complete a written checklist in the repository covering production secrets separated from test ones, HTTPS certificates enabled, test accounts not meant for review removed, and a named follow-up owner with a contact path. Verify by actually checking off every item in the release file before pressing publish. Source: Gemini batch 12.
+
+## Quarterly maintenance schedule — [shared | detailed | free] [B-L]
+
+Run a written quarterly maintenance routine for {project name} in which the team removes departed members' access from the repository, hosting, and stores, deletes abandoned keys, branches, and temporary copies, and reviews unused cloud services for cancellation. Verify by recording the date of the last review, its outcome, and the closed action list in a maintenance log inside the repository. Source: Gemini batch 12.

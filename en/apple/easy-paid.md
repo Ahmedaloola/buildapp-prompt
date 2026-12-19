@@ -27,4 +27,15 @@
 
 ## البرومبتات
 
-بانتظار أول دفعة.
+
+### Cloud build and archive automation with Xcode Cloud — [apple | easy | paid] [B-I]
+
+- **Goal:** one consistent cloud build, test, and archive path that does not depend on a single developer's machine.
+- **Prompt:** Connect the private {project name} repository to Xcode Cloud to build, test, and archive the app in the cloud on every change to the main branch, and require a successful build before merging (build-hour quota and pricing `[verify live at build time]`). Verify by opening a pull request and confirming the cloud build starts automatically and blocks the merge when it fails.
+- **Source:** Gemini batch 12; Apple Developer — https://developer.apple.com/documentation/xcode/xcode-cloud
+
+### Team governance of distribution certificates and provisioning profiles — [apple | easy | paid] [A-I]
+
+- **Goal:** signing belongs to the team, not a person, so one departure never blocks releases.
+- **Prompt:** Manage distribution certificates and provisioning profiles for {project name} with automatic signing or an encrypted team vault, tied to the organization account rather than an individual developer account. Verify that a clean CI build machine can archive and sign without depending on local files on one person's computer.
+- **Source:** Gemini batch 12.

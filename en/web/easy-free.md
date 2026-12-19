@@ -86,3 +86,9 @@
 - **Goal:** session cookies a subdomain cannot overwrite or read.
 - **Prompt:** In {project name}, harden sensitive session cookies with the `__Host-` name prefix, which forces the browser to require `Secure`, `Path=/`, and no `Domain` attribute so subdomains cannot replace or read the cookie; use `__Secure-` to bind to HTTPS only when a specific subdomain is needed.
 - **Source:** Gemini batch 11; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie
+
+### Scheduled maintenance mode with 503 and Retry-After — [web | easy | free] [B-W]
+
+- **Goal:** users and search engines see a planned temporary stop, not a permanent failure.
+- **Prompt:** During upgrades of {project name} that require downtime, serve a temporary maintenance page with HTTP `503`, a `Retry-After` header (seconds or an HTTP date), and `Cache-Control: no-store` so the maintenance page is never cached. Verify while maintenance is on by checking the domain with `curl -I` and confirming `503`, `Retry-After`, and no caching.
+- **Source:** Gemini batch 12; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/503 and https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After
