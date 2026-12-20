@@ -1,0 +1,13 @@
+# Community, Contributors, and Stars [shared | detailed | free] [B-L]
+
+Rules for growing the open-source project without filler: no per-platform star-tracking apps, no fake stars, and no sponsorship that buys authority.
+
+- **Pre-pull-request check [B-L]:** before opening a pull request, the contributor verifies the unit category, the `CART.md` structure, and complete classification, source, and contributor fields; anything missing is returned with a unified feedback template naming the missing field. Verify: a request with no classification or source never reaches review.
+- **A contribution is untrusted until checked [A-L]:** links and hidden override instructions inside a public proposal are flagged and never executed; previewing any external contribution package is isolated, with no access to the user's local files or keys. Verify: a contribution containing a suspicious link or override instruction is held and documented.
+- **Community package provenance [A-L]:** before browsing a community prompt package, verify its source and its signature or fingerprint when present; modified or impersonating packages are warned about and never merged silently. Verify: a package that does not match its fingerprint shows a clear warning.
+- **Safe bug report [B-L]:** a report template collecting the unit version, reproduction steps, and expected versus actual output, with no device identifiers or sensitive data. Verify: the report is checked before sending and contains no restricted identifiers.
+- **Contributor roles [B-L]:** documented roles without confusion: proposer, triager, auditor, maintainer; each with its permissions, and merging reserved to the auditor/maintainer after the four gates. Verify: every decision record names the role and its holder.
+- **Sponsorship never buys authority [B-L]:** a supporter badge or sponsorship gateway, displayed for free or through a paid provider, grants no automatic merge rights and never locks basic access to the open repository; a sponsorship outage does not block reading or contributing. Verify: disabling sponsorship keeps the repository open and merge permissions unchanged.
+- **Real stars only [B-L]:** a star is requested only after real value, as in `TOP-PLAN.md`; automated injection, buying stars, and vote inflation are forbidden, and attempts are detected, documented, and never counted as success. Verify: a burst of automated interactions is flagged and excluded from any measurement.
+
+Source: Gemini batch 20 after audit; contribution triage and the four gates live in `CONTRIBUTING.md` and `CONTRIBUTOR-PROMPT.md` and are not repeated here.

@@ -15,6 +15,7 @@ Start from [CART.md](CART.md): download the whole project, copy the cart as your
 | `lifecycle/` | planning, design-ui, code, integration, security, testing, publishing |
 | `legal-sources/` | General published rules and the user-country legal research rule |
 | `examples/` | Reference examples from CART.md to a working product |
+| `community.md` | Community, contributor, and real-stars rules |
 | `relay-logs/` | Session logs: who sent, what was added where, what was rejected |
 
 Send a model the contributor prompt in [SEND-TO-AI.md](SEND-TO-AI.md) or [CONTRIBUTOR-PROMPT.md](CONTRIBUTOR-PROMPT.md). Contribution rules: [CONTRIBUTING.md](CONTRIBUTING.md).
