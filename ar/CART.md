@@ -53,6 +53,25 @@
 - [x] قواعد الأسرار: لا مفاتيح ولا كلمات سر ولا بيانات مستخدمين في مستودع عام؛ الأسرار في مستودعك الخاص وإعدادات بيئته فقط.
 - [x] [legal-sources/README.md](legal-sources/README.md) — قواعد عامة منشورة وقاعدة بحث قانون دولتك وقت بناء مشروعك، بلا قانون دولة محددة.
 
+## مهارات تطوير المواقع — مجموعة متوازنة
+
+تُحمّل عبر الموجّه حسب المرحلة؛ لا تُفعّل كلها دفعة واحدة.
+
+- [ ] [skills/skill-router-balance.md](skills/skill-router-balance.md) — موجّه المهارات والتوازن: تحميل مهارات المرحلة فقط والأولوية عند التعارض. [مشترك | مفصل | مجاني] [B-K]
+- [ ] [skills/system-design-gate.md](skills/system-design-gate.md) — بوابة تصميم النظام: حدود وعقود وأنماط فشل وأبسط حل مناسب. [مشترك | مفصل | مجاني] [B-K]
+- [ ] [skills/api-contract-design.md](skills/api-contract-design.md) — تصميم عقد API: أخطاء وإصدارات وتحقق وتفويض. [مشترك | مفصل | مجاني] [B-K]
+- [ ] [skills/database-design-performance.md](skills/database-design-performance.md) — تصميم قاعدة البيانات وأداؤها: قيود وIndexes وترحيلات. [مشترك | مفصل | مجاني] [B-K]
+- [ ] [skills/testing-strategy.md](skills/testing-strategy.md) — استراتيجية الاختبار: اختبار سلوك وRegression وCI حتمي. [مشترك | مفصل | مجاني] [B-K]
+- [ ] [skills/debugging-root-cause.md](skills/debugging-root-cause.md) — تصحيح الأخطاء من الجذر: إعادة إنتاج وفرضية وإصلاح السبب. [مشترك | مفصل | مجاني] [B-K]
+- [ ] [skills/code-review-gate.md](skills/code-review-gate.md) — بوابة مراجعة الكود: مراجعة Diff وكود AI غير موثوق وتغييرات صغيرة. [مشترك | مفصل | مجاني] [B-K]
+- [ ] [skills/refactoring-safety.md](skills/refactoring-safety.md) — إعادة هيكلة آمنة: اختبارات توصيف وخطوات صغيرة قابلة للعكس. [مشترك | مفصل | مجاني] [C-K]
+- [ ] [skills/frontend-state-forms.md](skills/frontend-state-forms.md) — حالة الواجهة والنماذج: فصل الحالة وحالات الشاشة الأربع. [مشترك | مفصل | مجاني] [B-K]
+- [ ] [skills/web-performance-budget.md](skills/web-performance-budget.md) — ميزانية أداء الويب: Bundle وLCP وCLS وINP بملف جوال. [مشترك | مفصل | مجاني] [B-K]
+- [ ] [skills/accessibility-audit.md](skills/accessibility-audit.md) — تدقيق إمكانية الوصول: Semantic HTML ولوحة مفاتيح وWCAG 2.2 AA. [مشترك | مفصل | مجاني] [B-K]
+- [ ] [skills/seo-discoverability.md](skills/seo-discoverability.md) — SEO وقابلية الاكتشاف: Canonical وStructured Data وSitemap. [مشترك | مفصل | مجاني] [C-K]
+- [ ] [skills/observability-production.md](skills/observability-production.md) — المراقبة في الإنتاج: Logs منظمة وتنبيهات وCorrelation IDs. [مشترك | مفصل | مجاني] [B-K]
+- [ ] [skills/ci-cd-release-safety.md](skills/ci-cd-release-safety.md) — أمان النشر CI/CD: بوابات وFeature Flags وRollback. [مشترك | مفصل | مجاني] [B-K]
+
 ## قواعد السلة
 
 - مفتاح منصة غير مفعّل يعني لا برومبتات من تلك المنصة، والأمان يبقى مفعّلًا على كل حال.

@@ -1,60 +1,80 @@
-# CART — سلة البرومبتات 🛒
+# CART — Prompt Cart
 
-السلة تحمل كل ملفات المشروع كاملة. نزّل المشروع كله من GitHub أولًا، ثم انسخ هذا الملف نسختك الخاصة وعلّم فيه على ما تريده واترك ما لا تريده. لا تأخذ كل شيء؛ خذ ما يناسب منصاتك ومستواك وميزانيتك — ما عدا الأمان: واجب دائمًا كما في قسمه تحت.
+The cart carries the whole project. Download the full project from GitHub first, then copy this file as your own copy and mark what you want and leave what you do not want. Security alone is always mandatory, as in its section below.
 
 Priority order on any conflict: security > accuracy and no invention > completeness of scope > brevity and presentation. The cart is a stage-based loader: activate only your current stage's rules plus the core security rules.
 
-## خطوات البدء
+## Getting started
 
-1. **نزّل المشروع كاملًا** من GitHub: زر **Code ← Download ZIP** أو `git clone`، حتى تكون كل الملفات عندك وتتقضى منها محليًا.
-2. **انسخ `CART.md` نسختك الخاصة** واشتغل على النسخة: علّم على ما تريده واترك الباقي بدون تعليم. الأصل يبقى نظيفًا لأي مشروع ثانٍ.
-3. **اختر منصاتك** وفعّل مفاتيحها فقط:
-   - [ ] `LINK_WEB` — مشروعك موقع.
-   - [ ] `LINK_APPLE` — مشروعك تطبيق Apple.
-   - [ ] `LINK_ANDROID` — مشروعك تطبيق Android.
-   - [ ] `FUTURE_PLATFORM` — تنوي إضافة منصة لاحقًا؛ جهّز قاعدة البيانات والـ API من البداية بشكل يقبل التوسع.
-4. **علّم على ملفاتك** من أقسام المنصات تحت: سهل/مفصّل × مجاني/مدفوع.
-5. **أنشئ مستودع Private خاصًا بمشروعك.** هذا المستودع عام للبرومبتات والقوالب فقط؛ كودك ومفاتيحك وبياناتك لا توضع في مستودع عام أبدًا.
-6. **انسخ المختار** إلى مستودعك الخاص، وفعّل المفاتيح التي علمت عليها، واجعل نموذج الذكاء الاصطناعي يقرأ الملفات المختارة وملفات `skills/` الإلزامية ومرحلة `lifecycle/` المناسبة وقسم الأمان الواجب تحت قبل التنفيذ.
+1. Download the full project: Code button, then Download ZIP, or clone it.
+2. Copy `CART.md` as your own copy and work on the copy; keep the original clean.
+3. Choose your platforms and enable only their keys:
+   - [ ] `LINK_WEB` — your project is a website.
+   - [ ] `LINK_APPLE` — your project is an Apple app.
+   - [ ] `LINK_ANDROID` — your project is an Android app.
+   - [ ] `FUTURE_PLATFORM` — you plan to add a platform later; prepare the database and API for expansion from the start.
+4. Mark your files from the platform sections below.
+5. Create a Private repository for your project; your code, keys, and data never go in a public repository.
+6. Copy the selection into your private repository, and have the AI read the selected files, the `skills/` files, the matching `lifecycle/` stage, and the security section before executing.
 
-## Web — `LINK_WEB`
+## Web — LINK_WEB
 
-- [ ] [web/easy-free.md](web/easy-free.md) — سهل، مجاني
-- [ ] [web/easy-paid.md](web/easy-paid.md) — سهل، مدفوع
-- [ ] [web/detailed-free.md](web/detailed-free.md) — مفصّل، مجاني
-- [ ] [web/detailed-paid.md](web/detailed-paid.md) — مفصّل، مدفوع
+- [ ] [web/easy-free.md](web/easy-free.md) — easy, free
+- [ ] [web/easy-paid.md](web/easy-paid.md) — easy, paid
+- [ ] [web/detailed-free.md](web/detailed-free.md) — detailed, free
+- [ ] [web/detailed-paid.md](web/detailed-paid.md) — detailed, paid
 
-## Apple — `LINK_APPLE`
+## Apple — LINK_APPLE
 
-- [ ] [apple/easy-free.md](apple/easy-free.md) — سهل، مجاني
-- [ ] [apple/easy-paid.md](apple/easy-paid.md) — سهل، مدفوع
-- [ ] [apple/detailed-free.md](apple/detailed-free.md) — مفصّل، مجاني
-- [ ] [apple/detailed-paid.md](apple/detailed-paid.md) — مفصّل، مدفوع
+- [ ] [apple/easy-free.md](apple/easy-free.md) — easy, free
+- [ ] [apple/easy-paid.md](apple/easy-paid.md) — easy, paid
+- [ ] [apple/detailed-free.md](apple/detailed-free.md) — detailed, free
+- [ ] [apple/detailed-paid.md](apple/detailed-paid.md) — detailed, paid
 
-## Android — `LINK_ANDROID`
+## Android — LINK_ANDROID
 
-- [ ] [android/easy-free.md](android/easy-free.md) — سهل، مجاني
-- [ ] [android/easy-paid.md](android/easy-paid.md) — سهل، مدفوع
-- [ ] [android/detailed-free.md](android/detailed-free.md) — مفصّل، مجاني
-- [ ] [android/detailed-paid.md](android/detailed-paid.md) — مفصّل، مدفوع
+- [ ] [android/easy-free.md](android/easy-free.md) — easy, free
+- [ ] [android/easy-paid.md](android/easy-paid.md) — easy, paid
+- [ ] [android/detailed-free.md](android/detailed-free.md) — detailed, free
+- [ ] [android/detailed-paid.md](android/detailed-paid.md) — detailed, paid
 
-## الأمان — واجب دائمًا 🔒
+## Security — always mandatory
 
-هذا القسم لا يُلغى ولا يحتاج اختيارًا ولا طلبًا منك: يُفعَّل تلقائيًا مع أي اختيار في السلة، مهما كانت منصتك أو مستواك. لا يُسأل عنه إلا إذا وجب السؤال فعلًا، مثل تعارض بين قاعدتين أو قرار منتج يغيّر التنفيذ.
+This section cannot be cancelled and needs no selection: it activates automatically with any cart selection, and is only questioned when genuinely necessary, such as a conflict or a product decision.
 
-- [x] [skills/classification-letters.md](skills/classification-letters.md) — كود حرفين لكل وحدة: الأهمية أولًا (A قاتل، B أساسي، C تحسين) ثم التصنيف (S أمان، W ويب، I آبل، D أندرويد، L دورة حياة، K مهارة)، مثال `A-S`؛ ابحث بالكود أو بحرف واحد، وكل وحدة جديدة تأخذ كودها.
-- [x] [skills/model-knowledge.md](skills/model-knowledge.md) — معرفة النماذج من الخطوة ٢؛ **إجباري: أي ذكاء اصطناعي يقرأ السلة والملف ذا قبل الشغل**، لأن السلة بدون قراءتها ممكن تكون عشوائية ومو منطقية، وقراءتها تعرّفه وش مختار ووش واجب ووش فرّغته النماذج قبله.
-- [x] [skills/README.md](skills/README.md) — مهارات الأمان والمهارات الإلزامية التي يقرأها الذكاء الاصطناعي قبل التنفيذ.
+- [x] [skills/classification-letters.md](skills/classification-letters.md) — two-letter code per unit: importance first (A critical, B core, C improvement), then category (S security, W web, I Apple, D Android, L lifecycle, K skill), e.g. `A-S`; search by full code or one letter, and every new unit takes its code.
+- [x] [skills/model-knowledge.md](skills/model-knowledge.md) — model knowledge from Step 2; mandatory: every AI reads the cart and this file before working, so the cart is never random or illogical, and it knows what is selected, what is mandatory, and what earlier models emptied.
+- [x] [skills/README.md](skills/README.md) — mandatory skills before execution.
+- [x] [skills/skill-router-balance.md](skills/skill-router-balance.md) — load only stage skills plus core security; precedence on conflict. [shared | detailed | free] [B-K]
 - [x] [threat-modeling-gate.md](skills/threat-modeling-gate.md) — threat modeling and trust boundaries before any sensitive feature. [shared | detailed | free] [A-K]
 - [x] [dependency-license-gate.md](skills/dependency-license-gate.md) — license, maintenance, and standard-library check before any new package. [shared | detailed | free] [B-K]
-- [x] [silent-failure-audit.md](skills/silent-failure-audit.md) — empty catch blocks, misleading defaults, and unhandled promises before delivery. [shared | detailed | free] [B-K]
+- [x] [silent-failure-audit.md](skills/silent-failure-audit.md) — empty catch blocks, misleading defaults, unhandled promises before delivery. [shared | detailed | free] [B-K]
 - [x] [public-repo-hygiene.md](skills/public-repo-hygiene.md) — files, history, images, and links scanned before a repository goes public. [shared | detailed | free] [A-K]
-- [x] [lifecycle/security.md](lifecycle/security.md) — مرحلة الأمان، مع مرحلة التطوير الحالية من [lifecycle/](lifecycle/): planning، design-ui، code، integration، testing، publishing.
-- [x] قواعد الأسرار: لا مفاتيح API ولا كلمات سر ولا بيانات مستخدمين في أي ملف منقول من هنا أو في مستودع عام؛ الأسرار في مستودعك الـ Private وإعدادات بيئته فقط.
-- [x] [legal-sources/README.md](legal-sources/README.md) — قواعد عامة منشورة وقاعدة بحث قانون دولتك وقت بناء مشروعك، بلا قانون دولة محددة.
+- [x] [lifecycle/security.md](lifecycle/security.md) — the security stage.
+- [x] Secret rules: no API keys, passwords, or user data in a public repository; secrets live only in your private repository and its environment settings.
+- [x] [legal-sources/README.md](legal-sources/README.md) — general published rules and the rule to research your own country's law when building, with no country-specific law.
 
-## قواعد السلة
+## Web development skills — balanced set
 
-- مفتاح منصة غير مفعّل يعني: لا برومبتات ولا مهارات من تلك المنصة في مشروعك — والأمان يبقى مفعّلًا على كل حال.
-- المشترك بين المنصات يُنسخ مرة واحدة مع روابط منصاته، لا يُكرر لكل منصة.
-- ما لم تعلّم عليه لا يدخل مشروعك؛ وما في قسم الأمان يدخل دائمًا بدون تعليم.
+Load through the router by stage; never activate all at once.
+
+- [ ] [skills/skill-router-balance.md](skills/skill-router-balance.md) — Skill router and balance: load only stage skills, precedence on conflict. [shared | detailed | free] [B-K]
+- [ ] [skills/system-design-gate.md](skills/system-design-gate.md) — System design gate: boundaries, contracts, failure modes, simplest fit. [shared | detailed | free] [B-K]
+- [ ] [skills/api-contract-design.md](skills/api-contract-design.md) — API contract design: errors, versioning, validation, authorization. [shared | detailed | free] [B-K]
+- [ ] [skills/database-design-performance.md](skills/database-design-performance.md) — Database design and performance: constraints, indexes, migrations. [shared | detailed | free] [B-K]
+- [ ] [skills/testing-strategy.md](skills/testing-strategy.md) — Testing strategy: behavior tests, regression tests, deterministic CI. [shared | detailed | free] [B-K]
+- [ ] [skills/debugging-root-cause.md](skills/debugging-root-cause.md) — Root-cause debugging: reproduce, hypothesize, fix the cause. [shared | detailed | free] [B-K]
+- [ ] [skills/code-review-gate.md](skills/code-review-gate.md) — Code review gate: diff review, untrusted AI code, small changes. [shared | detailed | free] [B-K]
+- [ ] [skills/refactoring-safety.md](skills/refactoring-safety.md) — Safe refactoring: characterization tests, small reversible steps. [shared | detailed | free] [C-K]
+- [ ] [skills/frontend-state-forms.md](skills/frontend-state-forms.md) — Frontend state and forms: state separation, four screen states. [shared | detailed | free] [B-K]
+- [ ] [skills/web-performance-budget.md](skills/web-performance-budget.md) — Web performance budget: bundle, LCP, CLS, INP on phone profile. [shared | detailed | free] [B-K]
+- [ ] [skills/accessibility-audit.md](skills/accessibility-audit.md) — Accessibility audit: semantic HTML, keyboard, WCAG 2.2 AA. [shared | detailed | free] [B-K]
+- [ ] [skills/seo-discoverability.md](skills/seo-discoverability.md) — SEO and discoverability: canonical, structured data, sitemap. [shared | detailed | free] [C-K]
+- [ ] [skills/observability-production.md](skills/observability-production.md) — Observability: structured logs, alerts, correlation ids. [shared | detailed | free] [B-K]
+- [ ] [skills/ci-cd-release-safety.md](skills/ci-cd-release-safety.md) — CI/CD release safety: gates, feature flags, rollback. [shared | detailed | free] [B-K]
+
+## Cart rules
+
+- A disabled platform key means no prompts from that platform, and security stays active regardless.
+- Shared material is copied once, never duplicated per platform.
+- What you do not mark does not enter your project; what is in the security section always enters.

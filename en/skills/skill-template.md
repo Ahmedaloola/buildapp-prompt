@@ -1,17 +1,19 @@
-# [TEXT_HERE: اسم المهارة]
+# [TEXT_HERE: skill name] — [shared | detailed | free] [B-K]
 
-- **متى تُقرأ:** [TEXT_HERE: قبل أي مرحلة أو نوع برومبت]
-- **المنصات:** [TEXT_HERE: web / apple / android / الكل]
-- **التصنيف الإلزامي:** مستوى (easy/detailed) | نوع (free مجاني/paid مدفوع) — وكل وحدة داخل المهارة تُوسم free/paid في عنوانها
+- When to read: [TEXT_HERE: before which stage or prompt type]
+- Platforms: [TEXT_HERE: web / apple / android / all]
+- Classification: level (easy/detailed) | type (free/paid); every unit inside is tagged free/paid in its heading.
 
-## القواعد الإلزامية
+## Rules
 
 1. [TEXT_HERE]
 
-## الممنوعات
+## Forbidden
 
 - [TEXT_HERE]
 
-## التحقق قبل الانتهاء
+## Verify before done
 
 - [ ] [TEXT_HERE]
+
+- Source note: [TEXT_HERE: original, or inspired-by source with license]
