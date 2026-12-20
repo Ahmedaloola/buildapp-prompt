@@ -19,3 +19,12 @@ Score every prompt: does it carry a measurable acceptance criterion and an expli
 
 ## Platform state conflicts [B-I]
 In Apple prompts, detect commands that conflict with lock state, background state, or energy budgets before execution, and reject or defer what cannot run instead of failing silently. Verify with system-state conflict scenarios.
+
+## Fair before/after measurement protocol [shared | detailed | free] [B-K]
+Source: Gemini batch 24, after duplication audit. No invented numbers: every figure comes from a documented actual run, and whatever was not measured is written as "not measured", never estimated.
+
+- **Fair sample and manual baseline card [B-K]:** Before running, fix the baseline card: the same task, the same inputs, the model and its settings, and the correction-round limit agreed in advance. "Before" and "after" run on the same sample, changing one variable at a time so any difference is attributable. Verify by matching both cards before comparing.
+- **Reproduction record [B-K]:** For every run record its date, the prompt version or fingerprint, the model, the inputs, and the full output, so someone else can rerun it and reach the same result or document the difference. Without a record there is no measurement, only an impression.
+- **Truncation detector [B-K]:** Inspect the output for silent cut-off: an unfinished list, a section announced but never delivered, or an ending cut with no signal. Truncation is a completeness error recorded with its location, never counted as silent partial success. Verify by comparing announced sections with delivered ones.
+- **Correction-round log and stopping rule [B-K]:** Log every correction round: the error, the correction requested, and whether it was fixed or a new error appeared. Stop at the limit fixed on the baseline card, or immediately if a round repeats the same error; report the actual round count, not a wished one.
+- **Error severity classifier [B-K]:** Classify every measured error: fatal (security, leakage, or a broken explicit constraint), basic (a declared condition not executed), improvement (wording or ordering). One fatal error fails the whole measurement however much the other figures improved.
