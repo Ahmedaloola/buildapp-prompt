@@ -31,3 +31,14 @@ Everything a model says in **Step 2** (emptying its knowledge) is filed here as 
 - [shared | detailed | free] **Micro Contrast Pairs:** A two-line weak-versus-correct example, kept exact, teaches the standard faster than a long explanation.
 - [shared | detailed | free] **Token Efficiency:** Pass models a compact index of name plus a 5–8 word fingerprint of each idea, and keep the full detail with Muse.
 - [shared | detailed | free] **Its private boundary:** It does not reveal internal architecture, weights, training data, system prompts, or an internal version that is not visible to it.
+
+### ChatGPT — Step 2
+
+- [shared | detailed | free] [B-K] **A prompt is an engineering contract:** Shape it as role + goal + context + inputs + requirements + constraints + strategy + output contract + acceptance criteria + failure criteria, so success and failure are defined before execution, not after.
+- [shared | detailed | free] [B-K] **A role is responsibility, not status:** A role defines what the model does, what it does not do, and where its decisions stop; it grants no self-approval. Whoever executes does not approve their own output alone; approval belongs to an independent reviewer or check gate.
+- [shared | detailed | free] [B-K] **Context is a resource, not filler:** Classify every piece of context as required, optional, inferable, or delegated to the model's judgment, and delete whatever changes no decision instead of diluting attention.
+- [shared | detailed | free] [B-K] **Requirement strength and measurability:** Tag each requirement MUST, SHOULD, MAY, or MUST NOT, and turn ambiguity of every kind (scope, reference, limit, priority) into measurable constraints or specific questions before execution.
+- [shared | detailed | free] [B-K] **GIVEN / WHEN / THEN acceptance:** Write acceptance criteria in given/when/then form, and verify the meaning of the output against the goal, not only its shape and headings.
+- [shared | detailed | free] [B-K] **Decomposition and composition:** Split work by its size and cost of error into single-responsibility units with declared dependencies, and end with a composition layer that unifies variables and surfaces conflicts between units before delivery.
+- [shared | detailed | free] [A-K] **Knowledge states:** Tag every claim VERIFIED, PROVIDED, INFERRED, PROPOSED, UNKNOWN, or UNTESTED, and never let an inference or proposal rise to confirmed status through phrasing alone.
+- [shared | detailed | free] [A-K] **Tool capabilities are separate:** Writing, executing, testing, and publishing are independent capabilities and permissions; having one assumes none of the others, and each is requested and verified on its own.
