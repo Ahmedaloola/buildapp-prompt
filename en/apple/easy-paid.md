@@ -1,31 +1,31 @@
-# Apple — iOS / iPadOS / macOS — سهل مدفوع (Easy Paid)
+# Apple — iOS / iPadOS / macOS — Easy Paid
 
-برومبتات قصيرة جاهزة بأدوات أو خدمات مدفوعة.
+Short, ready-to-use prompts using paid tools or services.
 
-> الحالة: بانتظار أول دفعة. لا يُلصق هنا إلا ما يخص Apple — iOS / iPadOS / macOS بنوع «سهل مدفوع» فقط، وكل برومبت في قسمه المستقل.
+> Status: Awaiting the first batch. Only Apple — iOS / iPadOS / macOS prompts in the “Easy Paid” category belong here, and each prompt must be in its own section.
 
-## قالب إضافة برومبت
+## Template for adding a prompt
 
-انسخ هذا القالب لكل برومبت جديد، ولا تكدّس البرومبتات تحت بعضها بدون أقسام:
+Copy this template for each new prompt, and do not stack prompts one after another without sections:
 
-### [TEXT_HERE: اسم البرومبت]
+### [TEXT_HERE: prompt name]
 
-- **التصنيف الإلزامي:** منصة | مستوى (easy/detailed) | نوع (free مجاني/paid مدفوع)
-- **الهدف:** [TEXT_HERE]
-- **متى يُستخدم:** [TEXT_HERE]
-- **الأدوات المطلوبة:** [TEXT_HERE]
-- **المتغيرات:** [TEXT_HERE]
+- **Required classification:** platform | level (easy/detailed) | type (free/paid)
+- **Goal:** [TEXT_HERE]
+- **When to use it:** [TEXT_HERE]
+- **Required tools:** [TEXT_HERE]
+- **Variables:** [TEXT_HERE]
 
-**البرومبت:**
+**Prompt:**
 
 ```text
 [TEXT_HERE]
 ```
 
-- **ملاحظات:** [TEXT_HERE]
-- **المصدر / المساهم:** [TEXT_HERE]
+- **Notes:** [TEXT_HERE]
+- **Source / contributor:** [TEXT_HERE]
 
-## البرومبتات
+## Prompts
 
 
 ### Cloud build and archive automation with Xcode Cloud — [apple | easy | paid] [B-I]

@@ -1,9 +1,9 @@
-# الشروط — terms
+# Terms — terms
 
-> التصنيف الإلزامي: كل وحدة هنا تُوسم في عنوانها [منصة | مستوى easy/detailed | free مجاني أو paid مدفوع]، بدون استثناء.
+> Mandatory classification: every unit here is tagged in its heading [platform | level easy/detailed | free or paid], without exception.
 
-لا كلام حكومي ولا قانون دولة محددة هنا: الأشياء العامة المنشورة بس، مثل OWASP وMDN ووثائق Apple وAndroid وW3C، وذي ما تعتبر حكومية. والقانوني قاعدة بحث بس: ذكاء المستخدم يبحث قانون دولة مستخدمه وقت بناء مشروعه ويطبق ما يجده، ومو شغلنا نكتب قوانين كل دولة.
+No government talk and no specific country's law here: only general published material, such as OWASP, MDN, Apple and Android documentation, and W3C, none of which counts as government content. Legal matters are a research rule only: the user's AI researches the law of the user's country when building their project and applies what it finds; writing every country's laws is not our job.
 
-## الوحدات العامة المنشورة
+## General published units
 
-بانتظار أول دفعة عامة منشورة. [TEXT_HERE]
+Awaiting the first general published batch. [TEXT_HERE]

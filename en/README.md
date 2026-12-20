@@ -1,4 +1,4 @@
-# BuildApp Prompt — برومبت اصنع تطبيقك
+# BuildApp Prompt
 
 Organized prompts to build Web, Apple, and Android apps the easiest way, with a Prompt Cart.
 

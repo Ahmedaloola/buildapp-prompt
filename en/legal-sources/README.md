@@ -1,17 +1,17 @@
-# المصادر القانونية — Legal Sources
+# Legal Sources
 
-لا كلام حكومي ولا قانون دولة محددة هنا: الأشياء العامة المنشورة بس، مثل OWASP وMDN ووثائق Apple وAndroid وW3C، وذي ما تعتبر حكومية. والقانوني قاعدة بحث بس: ذكاء المستخدم يبحث قانون دولة مستخدمه وقت بناء مشروعه ويطبق ما يجده، ومو شغلنا نكتب قوانين كل دولة.
+No government talk and no specific country's law here: only general published material, such as OWASP, MDN, Apple and Android documentation, and W3C, none of which counts as government content. Legal matters are a research rule only: the user's AI researches the law of the user's country when building their project and applies what it finds; writing every country's laws is not our job.
 
-## قواعد صارمة
+## Strict rules
 
-- لا وحدات قانون دولة محددة، ولا كلام حكومي.
-- الأشياء العامة المنشورة بس، مثل OWASP وMDN ووثائق Apple وAndroid وW3C.
-- لا نصوص قانونية مخترعة؛ القانوني قاعدة بحث حسب دولة المستخدم وقت بناء مشروعه.
-- هذا المجلد مرجع عام، وليس استشارة قانونية.
+- No units on a specific country's law, and no government talk.
+- Only general published material, such as OWASP, MDN, Apple and Android documentation, and W3C.
+- No invented legal text; legal matters are a research rule based on the user's country when they build their project.
+- This folder is a general reference, not legal advice.
 
-## الملفات
+## Files
 
-- [cookies.md](cookies.md) — قواعد عامة منشورة عن الكوكيز وموافقة التتبع.
-- [terms.md](terms.md) — قواعد عامة منشورة عن الشروط والأحكام.
-- [privacy.md](privacy.md) — قواعد عامة منشورة عن الخصوصية وحماية البيانات.
-- [sources.md](sources.md) — مصادر عامة منشورة موثوقة وقاعدة بحث قانون دولة المستخدم.
+- [cookies.md](cookies.md) — general published rules on cookies and tracking consent.
+- [terms.md](terms.md) — general published rules on terms and conditions.
+- [privacy.md](privacy.md) — general published rules on privacy and data protection.
+- [sources.md](sources.md) — trusted general published sources and the rule for researching the law of the user's country.

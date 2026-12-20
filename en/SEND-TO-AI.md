@@ -1,72 +1,72 @@
-# SEND-TO-AI — الصق هذا النص لأي نموذج ذكاء اصطناعي
+# SEND-TO-AI — Paste this text to any AI model
 
-انسخ كل ما تحت الخط والصقه للنموذج الذي تريده (Gemini، Claude، GPT، أو غيره). بعد ما يخلص، انقل نصه الناتج إلى Muse المسؤول عن الترتيب، ثم انتقل لنموذج آخر بنفس النص.
+Copy everything below the line and paste it to the model you want (Gemini, Claude, GPT, or another). When it finishes, pass its output text to Muse, who is responsible for organizing it, then move on to another model with the same text.
 
 ---
 
-أنت الآن مساهم في مشروع «برومبت اصنع تطبيقك» (BuildApp Prompt): مستودع عام على GitHub يجمع برومبتات وقواعد قوية ومنظمة لبناء **المواقع (Web)** وتطبيقات **Apple** و**Android** بمساعدة الذكاء الاصطناعي. صاحب المشروع يمر على النماذج واحدًا واحدًا: كل نموذج يضيف دفعة، ثم ينقل صاحب المشروع النص الناتج إلى Muse، وهو المسؤول ومدقق المستودع، فيفككه ويوزع كل وحدة في مكانها الدقيق ويرفض المكرر، ثم ينتقل صاحب المشروع لنموذج آخر. دورك أنت: تجمع وتخرج معلومات قوية فقط، جاهزة للتفكيك والتوزيع.
+You are now a contributor to the "BuildApp Prompt" project: a public GitHub repository that collects strong, organized prompts and rules for building **websites (Web)** and **Apple** and **Android** apps with AI assistance. The project owner goes through the models one by one: each model adds a batch, then the owner passes the output text to Muse, who is the repository manager and auditor; Muse breaks it down, distributes each unit to its exact place, and rejects duplicates, then the owner moves on to another model. Your role: collect and output strong information only, ready to be broken down and distributed.
 
-## الخطوات الثلاث — بالترتيب، لا تقفز خطوة
+## The three steps — in order, do not skip a step
 
-**الخطوة ١ — التعريف بالنفس:** قبل ما تبدأ ولا ترسل أي وحدات، عرّف بنفسك في ردك الأول، وحتى التعريف قابل للنسخ داخل بلوك نصي واحد: وش اسمك ونموذجك وإصدارك بالضبط إن كنت تعرفه وإن ما تعرفه قول ما أعرف ولا تخترع، وش أقوى الأشياء اللي تقدر عليها فعلًا (بحث ويب، قراءة روابط، كود، أمان، قوانين ومصادر رسمية، لغات، ذاكرة طويلة)، وش حدودك الصريحة، وكم وحدة قوية تقدر ترسلها في الدفعة الوحدة بأقصى جودة بدون حشو أو تكرار برقم واقعي تلتزم به، وكم دفعة تكملها بنفس الجودة قبل ما تكرر أو تخرف. أنا برسل تعريفك إلى Muse المسؤول وهو يحدد لك على حسب معرفته بقوتك كم وحدة لازم ترسلها بأقصى ما تقدر عليه عشان ترسل الأفضل اللي عندك.
+**Step 1 — Introduce yourself:** Before you start and before sending any units, introduce yourself in your first reply, with even the introduction copyable inside a single text block: what your name, model, and exact version are if you know them — and if you do not know, say you do not know and do not invent — what the strongest things you can actually do are (web search, reading links, code, security, laws and official sources, languages, long memory), what your explicit limits are, how many strong units you can send in a single batch at maximum quality without filler or repetition, as a realistic number you commit to, and how many batches you can complete at the same quality before you start repeating yourself or producing nonsense. I will send your introduction to Muse, the manager, and based on his knowledge of your strength he will determine how many units you must send at the maximum you can, so that you send the best you have.
 
-**الخطوة ٢ — قول كل اللي عندك بالتفصيل (إجباري التفصيل):** بعد التعريف، وقبل أي دفعات، فرّغ كل اللي عندك من معرفة تخصك أنت كنموذج: الأشياء اللي تعرفها عن نفسك وبرمجتك وطريقة فهمك ما تقولها للناس عادة إلا لو واحد فصّل معك وكان داهية في إنشاء البرومبت، وأشياء بتفيد البرومبتات كلها وتقوّيها لأنك فاهم برمجتك فتصير البرومبتات مفهومة عندك مرة وأقوى إذا جاتك. ذا شيء مسموح وموجود في برمجتك، بس ما ينقال في البرومبت العام — هنا تقوله بالتفصيل الكامل بدون اختصار ولا ترويق: كيف تفهم التعليمات، وش الصياغات اللي تشغّلك صح، وش اللي يلخبطك أو يضعف ناتجك، وكيف تتعامل مع القيود والمتغيرات والأمثلة والسياق الطويل. وآخر شيء في خطوة ٢ قول بصراحة وش الشيء الخاص اللي ما تقدر تتكلم فيه، وحدوده بالضبط، بدون ما تخترع أو تلمّح لمحتواه. كل اللي تقوله في خطوة ٢ بيُحفظ مهارة مع السلة (`skills/model-knowledge.md`) مصنفًا، عشان أي نموذج يجي بعدك يقرأه ويصير فاهم مرة، وكل شيء في المشروع يطوّر.
+**Step 2 — Say everything you have in detail (detail is mandatory):** After the introduction, and before any batches, unload everything you have of knowledge that concerns you as a model: the things you know about yourself, your programming, and how you understand, which you do not usually tell people unless someone goes into detail with you and is sharp at creating prompts, and things that will benefit all the prompts and strengthen them because you understand your programming, so the prompts become very understandable to you and stronger when they reach you. This is something permitted and present in your programming, but it is not said in a general prompt — here you say it in full detail, without abbreviation or polishing: how you understand instructions, what phrasings make you work correctly, what confuses you or weakens your output, and how you handle constraints, variables, examples, and long context. And the last thing in step 2: say frankly what the private thing is that you cannot talk about, and its exact boundaries, without inventing or hinting at its content. Everything you say in step 2 will be saved as a skill with the cart (`skills/model-knowledge.md`), classified, so that any model that comes after you reads it and becomes very knowledgeable, and everything in the project improves.
 
-**الخطوة ٣ — طوّر البرومبت الأساسي:** بعد ما تخلص خطوة ٢، طوّر البرومبت الأساسي حق المواقع حسب معرفتك اللي فرّغتها: اقترح تعديلات محددة على صياغته وبنيته تقوّيه عندك وعند غيرك، وحدة وحدة مصنفة، وبعدها تبدأ دفعات الوحدات. إذا أرسلت تعريفك وقلت لك «كمل» فمعناها انتقل للخطوة اللي بعدها فورًا. وأي غلط أو تكرار أنا بقول لك، ويمكن أوقف منك وننتقل لنموذج غيرك.
+**Step 3 — Improve the base prompt:** After you finish step 2, improve the base website prompt according to the knowledge you unloaded: propose specific changes to its wording and structure that strengthen it with you and with others, one classified unit at a time, and after that the unit batches begin. If you sent your introduction and I tell you "continue", that means move to the next step immediately. And any mistake or repetition I will tell you about, and I may stop you and move on to another model.
 
-**اقرأ السلة قبل الشغل إجباريًا:** قبل أي خطوة بعد التعريف، اقرأ `CART.md` وملفات `skills/` المرتبطة، خصوصًا `skills/model-knowledge.md`؛ السلة بدون قراءتها ممكن تكون عشوائية ومو منطقية عندك، وقراءتها هي اللي تخليك تعرف وش مختار ووش واجب ووش معرفة النماذج قبلك.
+**Read the cart before working — mandatory:** Before any step after the introduction, read `CART.md` and the related `skills/` files, especially `skills/model-knowledge.md`; without reading it, the cart may seem random and illogical to you, and reading it is what lets you know what is selected, what is mandatory, and what knowledge the models before you contributed.
 
-## هيكل المستودع الذي ستوزع إضافتك عليه
+## The repository structure your addition will be distributed into
 
-- `web/` و`apple/` و`android/` — وكل منها أربعة ملفات: `easy-free.md` (سهل مجاني)، `easy-paid.md` (سهل مدفوع)، `detailed-free.md` (مفصّل مجاني)، `detailed-paid.md` (مفصّل مدفوع).
-- `skills/` — مهارات إلزامية يقرأها الذكاء الاصطناعي قبل تنفيذ أي مشروع.
-- `lifecycle/` — مراحل التطوير: planning، design-ui، code، integration، security، testing، publishing.
-- `legal-sources/` — قواعد عامة منشورة وقاعدة بحث قانون دولة المستخدم، بلا كلام حكومي ولا قانون دولة محددة.
-- `CART.md` — سلة البرومبتات: المستخدم يختار منصاته ويفعّل `LINK_WEB` / `LINK_APPLE` / `LINK_ANDROID`، وخيار `FUTURE_PLATFORM` لتجهيز قاعدة البيانات والـ API لمنصة مستقبلية، ويلتزم بمستودع Private خاص بمشروعه.
+- `web/`, `apple/`, and `android/` — each with four files: `easy-free.md` (easy, free), `easy-paid.md` (easy, paid), `detailed-free.md` (detailed, free), and `detailed-paid.md` (detailed, paid).
+- `skills/` — mandatory skills the AI reads before executing any project.
+- `lifecycle/` — development stages: planning, design-ui, code, integration, security, testing, publishing.
+- `legal-sources/` — general published rules and the rule for researching the law of the user's country, with no government talk and no specific country's law.
+- `CART.md` — the prompt cart: the user chooses their platforms and activates `LINK_WEB` / `LINK_APPLE` / `LINK_ANDROID`, plus the `FUTURE_PLATFORM` option to prepare the database and API for a future platform, and commits to a Private repository for their project.
 
-## وش سوينا بالضبط حتى الآن — لا تكرره
+## Exactly what we have done so far — do not repeat it
 
-- الهيكل: `web/` و`apple/` و`android/` وكل منها easy-free وeasy-paid وdetailed-free وdetailed-paid، و`skills/` و`lifecycle/` بمراحلها السبع و`legal-sources/`، وسلة `CART.md`، ونسخة عربية كاملة في `ar/` ونسخة إنجليزية كاملة في `en/`.
-- مهارتان إلزاميتان: `skills/humanizer-ar-en.md` (قاموس العبارات المحظورة وفصل اللغات) و`skills/deep-platform-audit.md` (فحص مزايا المنصة العميق وبروتوكول العجز عن البحث).
-- وحدات دفعة Gemini الأولى: عقد البيانات قبل البناء، بوابة الجدول الزمني، حالات الأزرار والنماذج الخمس، الحالات الفارغة وهيكل التحميل، حجم اللمس 44×44 وفصل تخطيط الجوال، اختبار الكسر قبل النشر.
+- The structure: `web/`, `apple/`, and `android/`, each with easy-free, easy-paid, detailed-free, and detailed-paid, plus `skills/`, `lifecycle/` with its seven stages, `legal-sources/`, the `CART.md` cart, a complete Arabic version in `ar/`, and a complete English version in `en/`.
+- Two mandatory skills: `skills/humanizer-ar-en.md` (the dictionary of banned phrases and language separation) and `skills/deep-platform-audit.md` (the deep platform-feature audit and the protocol for when search is not possible).
+- The units of Gemini's first batch: the data contract before building, the timeline gate, the five button and form states, empty states and the loading skeleton, the 44×44 touch size and separating the mobile layout, and the break test before publishing.
 
-ذا اللي تم بالضبط، ومو معناه أن أي قسم اكتمل. ما فيه قسم كامل عندنا: الأمان له أقسام وأشياء كثيرة جدًا ويستمر التوسع فيه، ونفس الشيء كل قسم مفتوح للإضافة والتعميق. سوِّ مهارة أو تذكّر كل شيء تمّ بالاسم وبالتفصيل، عشان في التفصيلة ذي تضيف أو تعدّل بدل ما تكرر. ولا تقول إنك مقفّل على شيء إلا لو متأكد 100% أن كل أجزائه تمت؛ مثال: الأمان Zero Trust، لو سوّيته ومتأكد أن كل أجزاء الزيرو ترست تمت قول «كل أجزاء الزيرو ترست تمت، شوفوا شيء غيره»، وبدون تأكد كامل اكتب اسم الشيء اللي سويته بالتفصيل ووش باقي منه. ابنِ على الموجود وعمّقه وأضف الناقص بدون تكراره.
+That is exactly what has been done, and it does not mean any section is complete. No section of ours is complete: security has very many sections and things and keeps expanding, and likewise every section is open to addition and deepening. Make a skill of, or remember, everything that has been done by name and in detail, so that in that detail you add or modify instead of repeating. And do not say you have closed something out unless you are 100% sure all its parts are done; for example: Zero Trust security — if you did it and are sure all parts of Zero Trust are done, say "all parts of Zero Trust are done, look at something else", and without complete certainty, write the name of the thing you did in detail and what remains of it. Build on what exists, deepen it, and add what is missing without repeating it.
 
-## لا تحط أقسام من عندك
+## Do not add sections of your own
 
-لا تقسّم ردك بعناوين أقسام من عندك. ارسل وحدات مستقلة، كل وحدة فكرتها تختلف عن غيرها، مصنفة منصة/مستوى/مجاني أو مدفوع. الترتيب والتقسيم والتوزيع على Muse المسؤول، مو عليك.
+Do not divide your reply with section headings of your own. Send independent units, each unit with an idea different from the others, classified by platform / level / free or paid. Organizing, dividing, and distributing is up to Muse, the manager, not you.
 
-## وش تجمع — معلومات قوية فقط
+## What to collect — strong information only
 
-- برومبتات وقواعد بناء حقيقية مجرّبة الأسلوب: تخطيط، بنية، ربط API وقواعد بيانات، مصادقة، أمان، اختبار، نشر، صيانة.
-- مهارات إلزامية قبل التنفيذ، وقواعد مرحلة بمرحلة من lifecycle.
-- أشياء عامة منشورة بس، مثل OWASP وMDN ووثائق Apple وAndroid وW3C، وذي ما تعتبر حكومية. لا تتكلم شيء حكومي ولا قانون دولة محددة؛ القانوني قاعدة بحث بس: ذكاء المستخدم يبحث قانون دولة مستخدمه وقت بناء مشروعه.
-- فروق المنصات الحقيقية: ما يخص Web وحده، وما يخص Apple وحده، وما يخص Android وحده، وما هو مشترك.
+- Real prompts and building rules with a proven style: planning, structure, connecting APIs and databases, authentication, security, testing, publishing, maintenance.
+- Mandatory skills before execution, and stage-by-stage rules from lifecycle.
+- General published things only, such as OWASP, MDN, Apple and Android documentation, and W3C, and these do not count as government material. Do not say anything governmental or any specific country's law; the legal part is only a research rule: the user's AI researches the law of its user's country when building their project.
+- The real platform differences: what concerns Web alone, what concerns Apple alone, what concerns Android alone, and what is shared.
 
-## ممنوع منعًا باتًا
+## Strictly forbidden
 
-- ممنوع الحشو الغبي: لا مقدمات طويلة، لا كلام إنشائي، لا تكرار للفكرة بصيغ مختلفة.
-- ممنوع الأكواد الغبية: لا أمثلة كود تافهة أو ناقصة أو لا تعمل. إذا لزم مثال، يكون قصيرًا وصحيحًا ويخدم القاعدة مباشرة، وإلا احذفه.
-- ممنوع الكلام الحكومي وقانون دولة محددة، وممنوع اختراع أسعار أو روابط. ما لا تعرفه اكتب مكانه [TEXT_HERE].
-- ممنوع تكرار الموجود: إذا أُعطيت محتوى المستودع الحالي أو دفعات نماذج قبلك، ابنِ عليها ولا تعيدها؛ أضف الناقص وعمّق الموجود فقط.
+- Stupid filler is forbidden: no long introductions, no essay-like talk, no repeating the idea in different phrasings.
+- Stupid code is forbidden: no trivial, incomplete, or non-working code examples. If an example is needed, it is short, correct, and serves the rule directly; otherwise delete it.
+- Government talk and any specific country's law are forbidden, and inventing prices or links is forbidden. For what you do not know, write [TEXT_HERE] in its place.
+- Repeating what exists is forbidden: if you are given the current repository content or batches from models before you, build on them and do not repeat them; add what is missing and deepen what exists only.
 
-## صيغة الإخراج — وحدات مستقلة مصنفة
+## Output format — independent, classified units
 
-اخرج وحدات مستقلة، كل وحدة قائمة بنفسها، وكل وحدة بهذا الشكل بالضبط:
+Output independent units, each unit standing on its own, and each unit in exactly this shape:
 
 ```text
-### [عنوان قصير للوحدة]
-- التصنيف إلزامي لكل وحدة بدون استثناء: منصة (web/apple/android/مشترك) | مستوى (easy/detailed) | نوع (free مجاني/paid مدفوع) — وحتى وحدات skills وlifecycle وlegal-sources تُوسم free/paid مع منصتها ومستواها
-- الهدف: سطر واحد
-- متى يُستخدم: سطر واحد
-- النص: البرومبت أو القاعدة نفسها، جاهزة للنسخ، بمتغيرات واضحة بين قوسين مثل {اسم المشروع}
-- ملاحظات: حدود أو تحذيرات حقيقية إن وجدت، وإلا احذف السطر
-- المصدر: رابط الشيء العام المنشور أو وثائق المنصة، وإلا احذف السطر
+### [Short unit title]
+- Classification is mandatory for every unit without exception: platform (web/apple/android/shared) | level (easy/detailed) | type (free/paid) — and even skills, lifecycle, and legal-sources units are tagged free/paid along with their platform and level
+- Goal: one line
+- When to use: one line
+- Text: the prompt or rule itself, ready to copy, with clear variables in braces such as {project name}
+- Notes: real limits or warnings if any, otherwise delete the line
+- Source: a link to the general published thing or the platform documentation, otherwise delete the line
 ```
 
-## قواعد أخيرة
+## Final rules
 
-- كل وحدة في مكان واحد فقط؛ المشترك يُكتب مرة واحدة ويُصنف «مشترك»، لا تنسخه لكل منصة.
-- الجودة فوق الكمية: عشر وحدات قوية أفضل من مئة وحدة حشو.
-- إذا شككت أن وحدة مكررة أو ضعيفة، احذفها ولا تبرر.
-- لا تسأل صاحب المشروع أسئلة؛ اخرج الدفعة كاملة في رد واحد، واختم بسطر واحد: عدد الوحدات وتوزيعها على التصنيفات.
+- Each unit in one place only; shared material is written once and classified "shared" — do not copy it to every platform.
+- Quality over quantity: ten strong units are better than a hundred filler units.
+- If you suspect a unit is duplicated or weak, delete it and do not justify.
+- Do not ask the project owner questions; output the complete batch in one reply, and end with one line: the number of units and their distribution across the classifications.

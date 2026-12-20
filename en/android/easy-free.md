@@ -1,31 +1,31 @@
-# Android — سهل مجاني (Easy Free)
+# Android — Easy Free
 
-برومبتات قصيرة جاهزة بأدوات مجانية، للمبتدئ أو للبداية السريعة.
+Short, ready-to-use prompts using free tools, for beginners or a quick start.
 
-> الحالة: بانتظار أول دفعة. لا يُلصق هنا إلا ما يخص Android بنوع «سهل مجاني» فقط، وكل برومبت في قسمه المستقل.
+> Status: Awaiting the first batch. Only Android prompts in the “Easy Free” category belong here, and each prompt must be in its own section.
 
-## قالب إضافة برومبت
+## Template for adding a prompt
 
-انسخ هذا القالب لكل برومبت جديد، ولا تكدّس البرومبتات تحت بعضها بدون أقسام:
+Copy this template for each new prompt, and do not stack prompts one after another without sections:
 
-### [TEXT_HERE: اسم البرومبت]
+### [TEXT_HERE: prompt name]
 
-- **التصنيف الإلزامي:** منصة | مستوى (easy/detailed) | نوع (free مجاني/paid مدفوع)
-- **الهدف:** [TEXT_HERE]
-- **متى يُستخدم:** [TEXT_HERE]
-- **الأدوات المطلوبة:** [TEXT_HERE]
-- **المتغيرات:** [TEXT_HERE]
+- **Required classification:** platform | level (easy/detailed) | type (free/paid)
+- **Goal:** [TEXT_HERE]
+- **When to use it:** [TEXT_HERE]
+- **Required tools:** [TEXT_HERE]
+- **Variables:** [TEXT_HERE]
 
-**البرومبت:**
+**Prompt:**
 
 ```text
 [TEXT_HERE]
 ```
 
-- **ملاحظات:** [TEXT_HERE]
-- **المصدر / المساهم:** [TEXT_HERE]
+- **Notes:** [TEXT_HERE]
+- **Source / contributor:** [TEXT_HERE]
 
-## البرومبتات
+## Prompts
 
 ### AndroidManifest component and permission safety — [android | easy | free]
 

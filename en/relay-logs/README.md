@@ -1,12 +1,12 @@
-# سجل الجلسات — Relay Logs
+# Relay Logs
 
-سجل كل جلسة ترتيب: من أرسل النص (صاحب المشروع أو نموذج ذكاء اصطناعي)، وما أُضيف، وفي أي ملف وقسم وُضع، وما رُفض لأنه مكرر أو خارج النطاق.
+A log of every filing session: who sent the text (the project owner or an AI model), what was added, in which file and section it was placed, and what was rejected because it was a duplicate or out of scope.
 
-## قالب جلسة
+## Session template
 
-### [TEXT_HERE: التاريخ] — [TEXT_HERE: المرسل]
+### [TEXT_HERE: date] — [TEXT_HERE: sender]
 
-- **الدفعة:** [TEXT_HERE]
-- **أُضيف:** [TEXT_HERE: الفكرة ← الملف والقسم]
-- **رُفض كمكرر:** [TEXT_HERE]
-- **ملاحظات:** [TEXT_HERE]
+- **Batch:** [TEXT_HERE]
+- **Added:** [TEXT_HERE: idea ← file and section]
+- **Rejected as duplicate:** [TEXT_HERE]
+- **Notes:** [TEXT_HERE]

@@ -1,31 +1,31 @@
-# Apple — iOS / iPadOS / macOS — مفصّل مجاني (Detailed Free)
+# Apple — iOS / iPadOS / macOS — Detailed Free
 
-برومبتات مفصّلة خطوة خطوة بأدوات مجانية.
+Detailed step-by-step prompts using free tools.
 
-> الحالة: بانتظار أول دفعة. لا يُلصق هنا إلا ما يخص Apple — iOS / iPadOS / macOS بنوع «مفصّل مجاني» فقط، وكل برومبت في قسمه المستقل.
+> Status: Awaiting the first batch. Only Apple — iOS / iPadOS / macOS prompts in the “Detailed Free” category belong here, and each prompt must be in its own section.
 
-## قالب إضافة برومبت
+## Template for adding a prompt
 
-انسخ هذا القالب لكل برومبت جديد، ولا تكدّس البرومبتات تحت بعضها بدون أقسام:
+Copy this template for each new prompt, and do not stack prompts one after another without sections:
 
-### [TEXT_HERE: اسم البرومبت]
+### [TEXT_HERE: prompt name]
 
-- **التصنيف الإلزامي:** منصة | مستوى (easy/detailed) | نوع (free مجاني/paid مدفوع)
-- **الهدف:** [TEXT_HERE]
-- **متى يُستخدم:** [TEXT_HERE]
-- **الأدوات المطلوبة:** [TEXT_HERE]
-- **المتغيرات:** [TEXT_HERE]
+- **Required classification:** platform | level (easy/detailed) | type (free/paid)
+- **Goal:** [TEXT_HERE]
+- **When to use it:** [TEXT_HERE]
+- **Required tools:** [TEXT_HERE]
+- **Variables:** [TEXT_HERE]
 
-**البرومبت:**
+**Prompt:**
 
 ```text
 [TEXT_HERE]
 ```
 
-- **ملاحظات:** [TEXT_HERE]
-- **المصدر / المساهم:** [TEXT_HERE]
+- **Notes:** [TEXT_HERE]
+- **Source / contributor:** [TEXT_HERE]
 
-## البرومبتات
+## Prompts
 
 ### Local file protection and iCloud backup exclusion — [apple | detailed | free]
 

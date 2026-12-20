@@ -1,34 +1,34 @@
-# قواعد المساهمة والترتيب — Contributing
+# Contribution and Organizing Rules — Contributing
 
-## القاعدة الأولى: ممنوع اللصق العشوائي
+## The first rule: no random pasting
 
-لا تضع النصوص تحت بعضها بشكل متراكم في ملف واحد أو نهاية الملف. كل فكرة أو قاعدة تُفكك وتُوضع في **مكانها الدقيق**:
+Do not stack texts on top of each other, accumulated in a single file or at the end of a file. Every idea or rule is broken down and placed in **its exact place**:
 
-- برومبت منصة → `web/` أو `apple/` أو `android/` ثم النوع المناسب: `easy-free` / `easy-paid` / `detailed-free` / `detailed-paid`.
-- قاعدة تنفيذ إلزامية للذكاء الاصطناعي → `skills/`.
-- خطوة في رحلة التطوير → `lifecycle/` في مرحلتها.
-- قاعدة عامة منشورة أو قاعدة بحث قانون دولة المستخدم → `legal-sources/`، بلا قانون دولة محددة.
-- كل جلسة تُسجل في `relay-logs/`: من أرسل، وما أُضيف، وأين وُضع.
+- A platform prompt → `web/`, `apple/`, or `android/`, then the appropriate type: `easy-free` / `easy-paid` / `detailed-free` / `detailed-paid`.
+- A mandatory execution rule for the AI → `skills/`.
+- A step in the development journey → `lifecycle/`, in its stage.
+- A general published rule or the rule for researching the law of the user's country → `legal-sources/`, with no specific country's law.
+- Every session is recorded in `relay-logs/`: who sent it, what was added, and where it was placed.
 
-## رفض المكرر
+## Rejecting duplicates
 
-قبل الإضافة ابحث في المستودع. إذا الفكرة موجودة، لا تكررها؛ وثّق الرفض وسببه في سجل الجلسة، أو حسّن الموجود في مكانه.
+Before adding, search the repository. If the idea exists, do not repeat it; document the rejection and its reason in the session log, or improve what exists in its place.
 
-## قالب البرومبت
+## Prompt template
 
-كل برومبت له قسم مستقل فيه: الهدف، متى يُستخدم، الأدوات المطلوبة، المتغيرات، نص البرومبت، ملاحظات، المصدر/المساهم.
+Every prompt has its own section containing: the goal, when to use it, the required tools, the variables, the prompt text, notes, and the source/contributor.
 
-## الدوران
+## The two roles
 
-- **المسؤول ومدقق المستودع:** الدور الافتراضي؛ يستلم ويفكك ويرتب ويدقق ويرفض المكرر.
-- **المساهم/المنشئ:** لا يُفعَّل إلا بطلب صريح من صاحب المشروع («تحول إلى مساهم» أو «تحول إلى منشئ»)؛ يقترح إضافات خارج الصندوق بدون تكرار، ثم يعود الدور للمسؤول لوضعها في أقسامها.
+- **The repository manager and auditor:** the default role; receives, breaks down, organizes, audits, and rejects duplicates.
+- **The contributor/creator:** activated only at the project owner's explicit request ("switch to contributor" or "switch to creator"); proposes out-of-the-box additions without repetition, then the role returns to the manager to place them in their sections.
 
-## تطوير معنا من الخارج
+## Developing with us from outside
 
-من يريد تطوير المشروع معنا يبدأ من [CONTRIBUTOR-PROMPT.md](CONTRIBUTOR-PROMPT.md): يقترح إضافته وحدات مستقلة مصنفة بمصدر موثوق، وClaude مسؤول ومدقق المستودع هو من يقبل أو يرفض كل مساهمة بمعايير معلنة (قوة المعلومة، عدم التكرار، التصنيف الصحيح، مصدر موثوق، لا أسرار، لا نصوص منسوخة بحقوق). المقبول يُوزع في مكانه الدقيق ويُنسب لصاحبه، والمرفوض يُوثق في `relay-logs/` بسبب.
+Whoever wants to develop the project with us starts from [CONTRIBUTOR-PROMPT.md](CONTRIBUTOR-PROMPT.md): they propose their addition as independent, classified units with a reliable source, and Muse, the repository manager and auditor, is the one who accepts or rejects every contribution by published criteria (strength of the information, no repetition, correct classification, a reliable source, no secrets, no copyrighted copied texts). What is accepted is distributed to its exact place and attributed to its author, and what is rejected is documented in `relay-logs/` with a reason.
 
-## ممنوعات
+## Forbidden
 
-- لا مفاتيح API أو كلمات سر أو بيانات شخصية.
-- لا كلام حكومي ولا قانون دولة محددة؛ العامة المنشورة بس.
-- مشروعك الخاص في مستودع Private، وهذا المستودع للبرومبتات والقوالب العامة فقط.
+- No API keys, passwords, or personal data.
+- No government talk and no specific country's law; general published material only.
+- Your own project belongs in a Private repository; this repository is for general prompts and templates only.

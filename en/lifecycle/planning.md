@@ -1,27 +1,27 @@
-# التخطيط — planning
+# Planning — planning
 
-> التصنيف الإلزامي: كل وحدة هنا تُوسم في عنوانها [منصة | مستوى easy/detailed | free مجاني أو paid مدفوع]، بدون استثناء.
-تحديد الفكرة والجمهور والمنصات والميزات قبل أي كود.
+> Required classification: every unit here must be tagged in its title as [platform | level easy/detailed | free or paid], with no exceptions.
+Defining the idea, audience, platforms, and features before writing any code.
 
-> الحالة: قالب بانتظار أول دفعة. كل قاعدة أو خطوة تخص هذه المرحلة توضع هنا في قسمها، لا في نهاية ملف آخر.
+> Status: Template awaiting the first batch. Every rule or step for this stage belongs here in its own section, not at the end of another file.
 
-## الهدف من المرحلة
+## Stage goal
 
 [TEXT_HERE]
 
-## المدخلات المطلوبة قبل البدء
+## Required inputs before starting
 
 - [TEXT_HERE]
 
-## الخطوات
+## Steps
 
 1. [TEXT_HERE]
 
-## البرومبتات المرتبطة
+## Related prompts
 
-- [TEXT_HERE: روابط لأقسام في web/apple/android]
+- [TEXT_HERE: links to sections in web/apple/android]
 
-## التحقق قبل الانتقال للمرحلة التالية
+## Verification before moving to the next stage
 
 - [ ] [TEXT_HERE]
 
