@@ -26,6 +26,7 @@
 - [testing-strategy.md](testing-strategy.md) — استراتيجية الاختبار: اختبار سلوك وRegression وCI حتمي. [مشترك | مفصل | مجاني] [B-K]
 - [cart-quick-start.md](cart-quick-start.md) — بداية سلة البرومبتات بخمس دقائق. [مشترك | مفصل | مجاني] [B-K]
 - [prompt-quality-measurement.md](prompt-quality-measurement.md) — قياس جودة البرومبتات: قبل/بعد وغموض واتساق وتغطية شرطية. [مشترك | مفصل | مجاني] [B-K]
+- [prompt-critique.md](prompt-critique.md) — نقد البرومبتات: نية وتفسيرات وعبء قرارات ومسارات مسدودة وأنماط مضللة ومؤشرات مقاومة تحايل. [مشترك | مفصل | مجاني] [B-K]
 - [debugging-root-cause.md](debugging-root-cause.md) — تصحيح الأخطاء من الجذر: إعادة إنتاج وفرضية وإصلاح السبب. [مشترك | مفصل | مجاني] [B-K]
 - [code-review-gate.md](code-review-gate.md) — بوابة مراجعة الكود: مراجعة Diff وكود AI غير موثوق وتغييرات صغيرة. [مشترك | مفصل | مجاني] [B-K]
 - [refactoring-safety.md](refactoring-safety.md) — إعادة هيكلة آمنة: اختبارات توصيف وخطوات صغيرة قابلة للعكس. [مشترك | مفصل | مجاني] [C-K]
