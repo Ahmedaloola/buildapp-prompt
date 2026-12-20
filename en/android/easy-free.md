@@ -73,7 +73,8 @@ Copy this template for each new prompt, and do not stack prompts one after anoth
 
 - **Goal:** deferred work that survives without draining battery or being killed.
 - **Prompt:** In {project name} on Android, use `WorkManager` for deferred or guaranteed work (sync, postponed uploads, cache cleanup) instead of long background threads or continuous services that drain battery and get killed by the system.
-- **Source:** Gemini batch 10.
+- Batch 16 update: set network, battery, and charging constraints, and handle rescheduling after device reboot or app update. Verify by force-stopping the process, restarting, and confirming remaining work completes.
+- **Source:** Gemini batches 10 and 16.
 
 ### Immutable PendingIntent by default on Android — [android | easy | free]
 

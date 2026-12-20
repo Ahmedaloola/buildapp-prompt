@@ -97,10 +97,29 @@ Copy this template for each new prompt, and do not stack prompts one after anoth
 
 - **Goal:** the user's private data syncs across their devices and degrades with a clear message, not a crash.
 - **Prompt:** Sync the user's private data across their devices in {project name} with `CloudKit` using `privateCloudDatabase` and `CKSyncEngine`, checking `accountStatus` before starting and handling `CKErrorRetryAfterKey` and `CKErrorUserDidResetEncryptedDataKey`. Verify on a device not signed in to iCloud and confirm a clear message appears instead of a crash.
-- **Source:** Gemini batch 14; Apple Developer — https://developer.apple.com/documentation/cloudkit
+- Batch 16 update: resolve simultaneous edits from two devices with explicit version-based conflict handling, and resume partial transfers after interruption without exposing sign-in tokens in logs. Verify by editing the same item on two devices and interrupting then resuming a transfer.
+- **Source:** Gemini batches 14 and 16; Apple Developer — https://developer.apple.com/documentation/cloudkit
 
 ### Local content indexing with Core Spotlight on iOS — [apple | detailed | free] [C-I]
 
 - **Goal:** user items appear in system search and vanish the moment they are deleted.
 - **Prompt:** Surface user items in system search for {project name} with `Core Spotlight` using a custom encrypted index `CSSearchableIndex(name:protectionClass:.complete)` instead of the default index, removing each item from the index as soon as it is deleted in the app. Verify by deleting an item, searching for it in Spotlight, and confirming it is gone.
 - **Source:** Gemini batch 14; Apple Developer — https://developer.apple.com/documentation/corespotlight
+
+### Apple background tasks within energy and thermal budgets — [apple | detailed | free] [B-I]
+
+- **Goal:** reliable background updates without battery drain or abrupt cancellation.
+- **Prompt:** Manage the background task lifecycle in {project name} on iOS/macOS within energy and thermal budgets, deferring heavy work to charging or idle states and handling system cancellation under pressure. Verify by monitoring energy use and cancellation behavior under system pressure [live check at build time].
+- **Source:** Gemini batch 16; Apple Developer — https://developer.apple.com/documentation/backgroundtasks
+
+### Native Apple integration: Live Activities, Widgets, and App Intents — [apple | detailed | free] [B-I]
+
+- **Goal:** live state and system shortcuts without leaking sessions or tokens.
+- **Prompt:** Integrate suitable native Apple features into {project name}, such as Live Activities, interactive Widgets, and Siri/App Intents, with secure state sync and no sign-in tokens exposed in logs or widget data. Verify by updating state through the widget and shortcut while the device is locked [live check at build time].
+- **Source:** Gemini batch 16; Apple Developer — https://developer.apple.com/documentation/appintents
+
+### Apple memory pressure and Jetsam prevention — [apple | detailed | free] [B-I]
+
+- **Goal:** low-copy media and memory paths that never get the process killed.
+- **Prompt:** Design low-copy media and memory pipelines in {project name} on Apple platforms to cut peak memory, releasing resources on memory warnings before a Jetsam termination. Verify by tracing peak memory and release behavior on warnings [live check at build time].
+- **Source:** Gemini batch 16; Apple Developer — https://developer.apple.com/documentation/xcode/reducing-your-app-s-memory-use

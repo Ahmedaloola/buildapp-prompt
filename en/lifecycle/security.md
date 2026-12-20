@@ -192,3 +192,9 @@ Compare webhook signatures, API keys, and verification tokens on the {project na
 ## Independent penetration test before wide or financial launch — [shared | detailed | paid] [B-S]
 
 Run an external penetration test on {project name} with a paid specialist security firm (cost and scope `[verify live at build time]`) before opening a financial or wide-scale launch, requiring all critical and high vulnerabilities to be closed and retested. Verify with a retest report proving the critical items are closed. Source: Gemini batch 15.
+
+## Response and archive integrity across platforms — [shared | detailed | free] [A-S]
+
+- **Goal:** malformed inputs and nested paths never breach storage or explode on extraction.
+- **Prompt:** Apply unified response and file integrity checks in {project name} across Web, Apple, and Android that prevent path manipulation and injection, enforcing strict limits on download size, extracted size, and file count before processing. Verify with malformed inputs, nested-path archives, and compression bombs, confirming safe rejection.
+- **Source:** Gemini batch 16; OWASP — https://owasp.org/www-community/vulnerabilities/Path_Traversal

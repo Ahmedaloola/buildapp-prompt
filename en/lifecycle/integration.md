@@ -92,3 +92,9 @@ Feed the {project name} analytics warehouse with a paid managed CDC or ETL servi
 ## Search index consistency on edit or delete — [shared | detailed | free] [B-L]
 
 Update or delete the search document in {project name} through an asynchronous event tied to the database transaction, with a periodic reconciliation job that cleans orphaned or stale entries. Verify by deleting a record from the database, searching for it, and confirming it disappears from results with no dead links or deleted data returned. Source: Gemini batch 14.
+
+## Graceful degradation on service failure or session expiry — [shared | detailed | free] [B-L]
+
+- **Goal:** local reading stays available and writes defer safely without losing user intent.
+- **Prompt:** When a downstream service fails or a token expires in {project name}, keep local reading available and defer writes in a safe queue preserving user intent, never exposing another account's data or writing with an expired session. Verify by disabling a downstream service during an active session and confirming intent is preserved and applied after recovery and session renewal.
+- **Source:** Gemini batch 16.

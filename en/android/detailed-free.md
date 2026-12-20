@@ -98,3 +98,15 @@ Copy this template for each new prompt, and do not stack prompts one after anoth
 - **Goal:** instant offline search isolated per account on the same device.
 - **Prompt:** Implement instant offline search in {project name} on Android with `AppSearch` using a clear document schema, each account's data separated in its own `namespace`, and a TTL for temporary data. Verify by switching accounts on the same device and confirming the first account's documents never appear in the second account's results.
 - **Source:** Gemini batch 14; Android Developers — https://developer.android.com/develop/ui/views/search/appsearch
+
+### Safe Android quick actions and direct share — [android | detailed | free] [C-D]
+
+- **Goal:** fast system shortcuts without permission bypass or data leaks.
+- **Prompt:** Add quick actions, direct share, and system-state integration to {project name} on Android where needed, isolating permissions, protecting data across activity transitions, and strictly validating any external invocation. Verify by testing intents and permission boundaries from an external app [live check at build time].
+- **Source:** Gemini batch 16; Android Developers — https://developer.android.com/develop/ui/views/launch/shortcuts
+
+### Android memory and graphics pressure without leaks — [android | detailed | free] [B-D]
+
+- **Goal:** viewport-sized images and resources, released promptly in the background.
+- **Prompt:** Manage memory and graphics pressure in {project name} on Android by recycling resources, sizing images to the viewport, and releasing them when moving to the background. Verify by watching for reference leaks after screen rotation and task switching [live check at build time].
+- **Source:** Gemini batch 16; Android Developers — https://developer.android.com/topic/performance/memory

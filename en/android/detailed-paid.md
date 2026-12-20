@@ -37,7 +37,8 @@ Copy this template for each new prompt, and do not stack prompts one after anoth
 
 - **Goal:** fast first launch and no frozen-app reports after rollout.
 - **Prompt:** To improve first-run experience in {project name} on Android, set a cold-start time budget and add Baseline Profiles for critical paths (home screen, sign-in, main list) to cut frame jank and ANR rates before widening the staged rollout on Google Play.
-- **Source:** Gemini batch 07.
+- Batch 16 update: separate critical initialization from deferred initialization and reduce heavy layout inflation at startup. Verify by measuring time to first frame and responsiveness after cold and warm starts.
+- **Source:** Gemini batches 07 and 16.
 
 ### Play App Signing and upload key protection in CI — [android | detailed | paid]
 

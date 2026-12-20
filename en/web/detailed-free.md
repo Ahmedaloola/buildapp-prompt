@@ -31,7 +31,8 @@ Copy this template for each new prompt, and do not stack prompts one after anoth
 
 - **Goal:** instant repeat loads without stale pages or layout shift.
 - **Prompt:** In {project name}, serve hashed static assets (JS/CSS) with `Cache-Control: public, max-age=31536000, immutable`, and HTML with revalidation (`no-cache` or `must-revalidate`) so updates land immediately. Fix image `width`/`height` to prevent layout shift (CLS), and defer below-the-fold images and elements with `loading="lazy"`.
-- **Source:** Gemini batch 03.
+- Batch 16 update: for cacheable data use stale-while-revalidate with selective version-key invalidation, and never store account-private data in shared cache. Verify by updating the data and measuring cache-hit rate and version consistency after revalidation.
+- **Source:** Gemini batches 03 and 16.
 
 ### Open redirect prevention — [web | detailed | free]
 
@@ -98,3 +99,9 @@ Copy this template for each new prompt, and do not stack prompts one after anoth
 - **Goal:** real cryptographic randomness, never `Math.random()` in any security path.
 - **Prompt:** Create every random token, nonce, or cryptographic challenge in the {project name} browser with `window.crypto.getRandomValues()` and `SubtleCrypto` in an HTTPS context only, instead of insecure `Math.random()`. Verify by searching frontend code and confirming `Math.random()` is absent from every authentication or security path.
 - **Source:** Gemini batch 15; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/API/Web_Crypto_API
+
+### Heavy processing off the main thread with Web Workers — [web | detailed | free] [B-W]
+
+- **Goal:** large payloads never freeze the interface or delay input.
+- **Prompt:** Move heavy processing in {project name} into `Web Workers` with an isolated interface context, passing large data by ownership transfer (Transferable Objects) instead of repeated copying. Verify by measuring Long Tasks and input response time while processing a large payload [live check at build time].
+- **Source:** Gemini batch 16; MDN Web Docs — https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API
