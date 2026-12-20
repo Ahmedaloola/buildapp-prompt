@@ -63,6 +63,7 @@ Load through the router by stage; never activate all at once.
 - [ ] [skills/api-contract-design.md](skills/api-contract-design.md) — API contract design: errors, versioning, validation, authorization. [shared | detailed | free] [B-K]
 - [ ] [skills/database-design-performance.md](skills/database-design-performance.md) — Database design and performance: constraints, indexes, migrations. [shared | detailed | free] [B-K]
 - [ ] [skills/testing-strategy.md](skills/testing-strategy.md) — Testing strategy: behavior tests, regression tests, deterministic CI. [shared | detailed | free] [B-K]
+- [ ] [skills/prompt-quality-measurement.md](skills/prompt-quality-measurement.md) — Prompt quality measurement: before/after, ambiguity, consistency, conditional coverage. [shared | detailed | free] [B-K]
 - [ ] [skills/debugging-root-cause.md](skills/debugging-root-cause.md) — Root-cause debugging: reproduce, hypothesize, fix the cause. [shared | detailed | free] [B-K]
 - [ ] [skills/code-review-gate.md](skills/code-review-gate.md) — Code review gate: diff review, untrusted AI code, small changes. [shared | detailed | free] [B-K]
 - [ ] [skills/refactoring-safety.md](skills/refactoring-safety.md) — Safe refactoring: characterization tests, small reversible steps. [shared | detailed | free] [C-K]

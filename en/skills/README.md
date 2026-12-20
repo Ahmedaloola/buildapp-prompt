@@ -25,6 +25,7 @@ Original skills informed by verified free public collections (anthropics/skills 
 - [api-contract-design.md](api-contract-design.md) — API contract design: errors, versioning, validation, authorization. [shared | detailed | free] [B-K]
 - [database-design-performance.md](database-design-performance.md) — Database design and performance: constraints, indexes, migrations. [shared | detailed | free] [B-K]
 - [testing-strategy.md](testing-strategy.md) — Testing strategy: behavior tests, regression tests, deterministic CI. [shared | detailed | free] [B-K]
+- [prompt-quality-measurement.md](prompt-quality-measurement.md) — Prompt quality measurement: before/after, ambiguity, consistency, conditional coverage. [shared | detailed | free] [B-K]
 - [debugging-root-cause.md](debugging-root-cause.md) — Root-cause debugging: reproduce, hypothesize, fix the cause. [shared | detailed | free] [B-K]
 - [code-review-gate.md](code-review-gate.md) — Code review gate: diff review, untrusted AI code, small changes. [shared | detailed | free] [B-K]
 - [refactoring-safety.md](refactoring-safety.md) — Safe refactoring: characterization tests, small reversible steps. [shared | detailed | free] [C-K]

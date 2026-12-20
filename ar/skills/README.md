@@ -24,6 +24,7 @@
 - [api-contract-design.md](api-contract-design.md) — تصميم عقد API: أخطاء وإصدارات وتحقق وتفويض. [مشترك | مفصل | مجاني] [B-K]
 - [database-design-performance.md](database-design-performance.md) — تصميم قاعدة البيانات وأداؤها: قيود وIndexes وترحيلات. [مشترك | مفصل | مجاني] [B-K]
 - [testing-strategy.md](testing-strategy.md) — استراتيجية الاختبار: اختبار سلوك وRegression وCI حتمي. [مشترك | مفصل | مجاني] [B-K]
+- [prompt-quality-measurement.md](prompt-quality-measurement.md) — قياس جودة البرومبتات: قبل/بعد وغموض واتساق وتغطية شرطية. [مشترك | مفصل | مجاني] [B-K]
 - [debugging-root-cause.md](debugging-root-cause.md) — تصحيح الأخطاء من الجذر: إعادة إنتاج وفرضية وإصلاح السبب. [مشترك | مفصل | مجاني] [B-K]
 - [code-review-gate.md](code-review-gate.md) — بوابة مراجعة الكود: مراجعة Diff وكود AI غير موثوق وتغييرات صغيرة. [مشترك | مفصل | مجاني] [B-K]
 - [refactoring-safety.md](refactoring-safety.md) — إعادة هيكلة آمنة: اختبارات توصيف وخطوات صغيرة قابلة للعكس. [مشترك | مفصل | مجاني] [C-K]

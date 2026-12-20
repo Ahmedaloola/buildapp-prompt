@@ -62,6 +62,7 @@
 - [ ] [skills/api-contract-design.md](skills/api-contract-design.md) — تصميم عقد API: أخطاء وإصدارات وتحقق وتفويض. [مشترك | مفصل | مجاني] [B-K]
 - [ ] [skills/database-design-performance.md](skills/database-design-performance.md) — تصميم قاعدة البيانات وأداؤها: قيود وIndexes وترحيلات. [مشترك | مفصل | مجاني] [B-K]
 - [ ] [skills/testing-strategy.md](skills/testing-strategy.md) — استراتيجية الاختبار: اختبار سلوك وRegression وCI حتمي. [مشترك | مفصل | مجاني] [B-K]
+- [ ] [skills/prompt-quality-measurement.md](skills/prompt-quality-measurement.md) — قياس جودة البرومبتات: قبل/بعد وغموض واتساق وتغطية شرطية. [مشترك | مفصل | مجاني] [B-K]
 - [ ] [skills/debugging-root-cause.md](skills/debugging-root-cause.md) — تصحيح الأخطاء من الجذر: إعادة إنتاج وفرضية وإصلاح السبب. [مشترك | مفصل | مجاني] [B-K]
 - [ ] [skills/code-review-gate.md](skills/code-review-gate.md) — بوابة مراجعة الكود: مراجعة Diff وكود AI غير موثوق وتغييرات صغيرة. [مشترك | مفصل | مجاني] [B-K]
 - [ ] [skills/refactoring-safety.md](skills/refactoring-safety.md) — إعادة هيكلة آمنة: اختبارات توصيف وخطوات صغيرة قابلة للعكس. [مشترك | مفصل | مجاني] [C-K]
