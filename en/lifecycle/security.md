@@ -197,4 +197,4 @@ Run an external penetration test on {project name} with a paid specialist securi
 
 - **Goal:** malformed inputs and nested paths never breach storage or explode on extraction.
 - **Prompt:** Apply unified response and file integrity checks in {project name} across Web, Apple, and Android that prevent path manipulation and injection, enforcing strict limits on download size, extracted size, and file count before processing. Verify with malformed inputs, nested-path archives, and compression bombs, confirming safe rejection.
-- **Source:** Gemini batch 16; OWASP — https://owasp.org/www-community/vulnerabilities/Path_Traversal
+- **Source:** Gemini batch 16; OWASP — https://owasp.org/www-community/attacks/Path_Traversal

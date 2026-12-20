@@ -48,6 +48,7 @@ The cart is an index of selections, not the whole project. Download the full pro
 | `examples/` | Reference examples from CART.md to a working product |
 | `community.md` | Community, contributor, and real-stars rules |
 | `versions-migration.md` | Versions and CART.md migration without breaking user selections |
+| `release-v0.1.md` | v0.1 release scope, completion condition, and known limitations |
 | `relay-logs/` | Session logs: who sent, what was added where, what was rejected |
 
 ## Fixed rules
