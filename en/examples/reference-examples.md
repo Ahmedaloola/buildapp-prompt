@@ -1,0 +1,9 @@
+# Reference examples from CART.md to a working product [shared | detailed | free] [B-K]
+
+A few strong examples instead of many similar ones; each proves a full path from selecting CART.md units to a working build, and the rest live as variants inside the closest example.
+
+- **Local dashboard, Web [B-W] [free]:** data sorting, saved preferences, and return after refresh. Variant: a calculator tool wiring UI, logic, input state, and result export. Verify: preferences and sorting survive reload; an input-calculate-export scenario for the calculator.
+- **Quick notes, Apple [B-I] [free]:** local storage, search, and editing in a buildable iOS/macOS target. Variant: a timer and scheduler with local notifications and precise pause/resume. Verify: create, edit, and search a note; start and pause the timer and receive the alert.
+- **Task list, Android [B-D] [free]:** local database, home screen, and filtering. Variants: a text reader that saves reading position, and beginner local review flashcards. Verify: add and check a task and restart the app; restore the reading position.
+- **Counter and session timer across platforms [B-K] [free]:** one unified reference example proving identical core behavior on Web, Apple, and Android, with a final verification pipeline: build, basic run, state saving, and an automated smoke check before delivery. Verify: compare run results and state transitions across the three platforms.
+- **Paid feature activation [B-L] [paid]:** one example with three variants: a Web upgrade page with an external payment provider, Apple activation through the official platform mechanism, and Android unlocking through platform billing; failed approval never loses the cart or reveals features before verification. Paid because the product itself is paid. Verify: activated and not-activated states, simulated approval failure, and purchase restore [live check at build time].

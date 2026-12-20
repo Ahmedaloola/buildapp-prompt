@@ -65,6 +65,7 @@ Load through the router by stage; never activate all at once.
 - [ ] [skills/testing-strategy.md](skills/testing-strategy.md) — Testing strategy: behavior tests, regression tests, deterministic CI. [shared | detailed | free] [B-K]
 - [ ] [skills/cart-quick-start.md](skills/cart-quick-start.md) — Five-minute cart quick start: starter template, mandatory dependencies, diff preview, readiness check. [shared | detailed | free] [B-K]
 - [ ] [skills/prompt-quality-measurement.md](skills/prompt-quality-measurement.md) — Prompt quality measurement: before/after, ambiguity, consistency, conditional coverage. [shared | detailed | free] [B-K]
+- [ ] [examples/reference-examples.md](examples/reference-examples.md) — Reference examples from CART.md to a working product, with similar ones as variants. [shared | detailed | free] [B-K]
 - [ ] [skills/debugging-root-cause.md](skills/debugging-root-cause.md) — Root-cause debugging: reproduce, hypothesize, fix the cause. [shared | detailed | free] [B-K]
 - [ ] [skills/code-review-gate.md](skills/code-review-gate.md) — Code review gate: diff review, untrusted AI code, small changes. [shared | detailed | free] [B-K]
 - [ ] [skills/refactoring-safety.md](skills/refactoring-safety.md) — Safe refactoring: characterization tests, small reversible steps. [shared | detailed | free] [C-K]
