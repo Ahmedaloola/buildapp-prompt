@@ -1,6 +1,6 @@
-# Five-Minute Prompt Cart Quick Start [shared | detailed | free] [B-K]
+# Five-Minute Quick Start [shared | detailed | free] [B-K]
 
-CART.md is a prompt and project-file cart, not a shopping cart.
+Start from the main Skill SKILL.md; CART.md is the classified project-file loading index, not a shopping cart and not a step the user goes through.
 
 - **One-click starter template [B-K]:** the smallest unit set needed for a first generation, ready instantly with no account or environment setup; Web, Apple, and Android paths are variants of one shared flow, not separate copies. Verify: first valid CART.md within five minutes.
 - **Bulk selection with mandatory dependencies [B-K]:** picking paths from a ready tree surfaces required dependencies automatically, and the security section always enters as CART states. Verify: no broken reference after selection.

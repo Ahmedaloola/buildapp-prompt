@@ -1,8 +1,8 @@
-# CART — Prompt Cart
+# Skills Loading Index — CART.md
 
-The cart carries the whole project. Download the full project from GitHub first, then copy this file as your own copy and mark what you want and leave what you do not want. Security alone is always mandatory, as in its section below.
+This is a classified index of project files, not a shopping cart and not a step the user goes through. The main Skill in [SKILL.md](SKILL.md) reads this index and loads from it what the user's project needs; security alone is always mandatory, as in its section below.
 
-Priority order on any conflict: security > accuracy and no invention > completeness of scope > brevity and presentation. The cart is a stage-based loader: activate only your current stage's rules plus the core security rules.
+Priority order on any conflict: security > accuracy and no invention > completeness of scope > brevity and presentation. The index is a stage-based loader: activate only your current stage's rules plus the core security rules.
 
 ## Getting started
 
@@ -46,6 +46,12 @@ This section cannot be cancelled and needs no selection: it activates automatica
 - [x] [skills/model-knowledge.md](skills/model-knowledge.md) — model knowledge from Step 2; mandatory: every AI reads the cart and this file before working, so the cart is never random or illogical, and it knows what is selected, what is mandatory, and what earlier models emptied.
 - [x] [skills/question-bank.md](skills/question-bank.md) — Build Your App Question Bank: 107 detailed questions the AI asks before building, true/false and short options with a free-text field; leaving one blank means explain with an example or skip with a safe default. [shared | easy | free] [B-K]
 - [x] [skills/skill-catalog.md](skills/skill-catalog.md) — App-Building Skills Catalog: 42 Skills across design, language, data, security, performance, testing, payment, notifications, maps, media, AI, and publishing, each a binding rule with a verification condition. [shared | detailed | free] [B-K]
+- [x] [SKILL.md](SKILL.md) — The main Skill: the model confesses everything about itself first, loads the Skills, asks the user about their own idea, explains the forgotten plainly, researches multiple official sources, builds for every screen. [shared | easy | free] [B-K]
+- [x] [skills/every-screen.md](skills/every-screen.md) — Every screen and device: phones, foldables, tablets, laptops, PCs, TV, gaming, watches, and keyboard screens, with official boundaries and a verification condition. [shared | detailed | free] [B-K]
+- [x] [skills/teach-the-user.md](skills/teach-the-user.md) — Teach the user and explain the forgotten plainly with meaning and benefit, then ask whether to add it. [shared | easy | free] [B-K]
+- [x] [skills/contribute-back.md](skills/contribute-back.md) — Contribute back: one approval question, approving once means permanent permission and refusing first means never asked again, and a complete improvement message the maintainer reviews. [shared | easy | free] [B-K]
+- [x] [skills/open-skills-sources.md](skills/open-skills-sources.md) — Open-source Skills and models documented with links and licenses, without copying protected content. [shared | detailed | free] [B-K]
+- [x] [skills/build-and-secure.md](skills/build-and-secure.md) — Start, build, publish, and secure: creating an app, publishing Web, Apple, and Android, sign-in and Passkeys, and database security from multiple official sources. [shared | detailed | free] [A-K]
 - [x] [skills/README.md](skills/README.md) — mandatory skills before execution.
 - [x] [skills/skill-router-balance.md](skills/skill-router-balance.md) — load only stage skills plus core security; precedence on conflict. [shared | detailed | free] [B-K]
 - [x] [threat-modeling-gate.md](skills/threat-modeling-gate.md) — threat modeling and trust boundaries before any sensitive feature. [shared | detailed | free] [A-K]

@@ -1,8 +1,8 @@
 # BuildApp Prompt
 
-**Organized prompts to build Web, Apple, and Android apps the easiest way: pick from the Prompt Cart, hand it to an AI, and build safely from the first try.** [shared | easy | free] [B-L]
+**One main Skill you hand to any AI: it confesses everything about itself first, loads many specialized Skills, asks you about your own app idea — any app, game, or anything on the internet — explains plainly what you forgot or do not know, and builds for every screen and device, safely from the first try.** [shared | easy | free] [B-L]
 
-**[Start now from the cart](CART.md)** · [Browse the reference examples](examples/reference-examples.md) · [How to start](#five-minute-start) · [Who is this for?](#who-this-is-for-and-not-for) · [Before and after](#before-and-after) · [Structure](#structure)
+**[Start now from the main Skill](SKILL.md)** · [Browse the reference examples](examples/reference-examples.md) · [How to start](#five-minute-start) · [Who is this for?](#who-this-is-for-and-not-for) · [Before and after](#before-and-after) · [Structure](#structure)
 
 This is the complete English version, written in natural English. The complete Arabic version lives in [`ar/`](../ar/README.md); each version is written in its own language, not machine-translated from the other.
 
@@ -15,21 +15,21 @@ This is the complete English version, written in natural English. The complete A
 
 | Before | After |
 |---|---|
-| "Make me a tasks app" — random output, forgotten security, and every model starting from zero | You pick the Android files, the mandatory skills, and the security section from [CART.md](CART.md); the AI reads them and builds within clear, checkable limits, like the [task list example](examples/reference-examples.md) |
+| "Make me a tasks app" — random output, forgotten security, and every model starting from zero | You hand the AI [SKILL.md](SKILL.md); it loads the specialized Skills and the security section from the [loading index](CART.md), asks about your idea, and builds within clear, checkable limits, like the [task list example](examples/reference-examples.md) |
 
 ## Five-minute start
 
-1. Download the whole project from GitHub and open [CART.md](CART.md).
-2. Copy the cart as your own and mark your platform and files; leave what you do not need. Security is always mandatory and activates automatically.
+1. Download the whole project from GitHub.
+2. Hand [SKILL.md](SKILL.md) to your AI and tell it your app idea in your words; it chooses and loads Skills from the [loading index CART.md](CART.md), and security is always mandatory and activates automatically.
 3. Copy the selected files into your own **Private** repository and have the AI read them before executing.
 
 - `LINK_WEB` for website prompts, `LINK_APPLE` for Apple apps, `LINK_ANDROID` for Android apps.
 - `FUTURE_PLATFORM` if you plan to add a platform later, so the database and API are ready to expand from the start.
 
 <details>
-<summary>First common mistake: you sent the cart alone to the AI and the output came out random</summary>
+<summary>First common mistake: you sent one file alone to the AI and the output came out random</summary>
 
-The cart is an index of selections, not the whole project. Download the full project, copy the files you marked plus the `skills/` and the matching `lifecycle/` stage into your private repository, then ask the AI to read all of it before writing any code.
+The main Skill is the gateway to the whole project, not the project alone. Download the full project and have the AI read SKILL.md and load from it the specialized Skills and the matching `lifecycle/` stage before writing any code.
 
 </details>
 
@@ -45,7 +45,9 @@ The cart is an index of selections, not the whole project. Download the full pro
 | `skills/` | Mandatory skills the AI reads before executing |
 | `lifecycle/` | planning, design-ui, code, integration, security, testing, publishing |
 | `legal-sources/` | General published rules and the user-country legal research rule |
-| `examples/` | Reference examples from CART.md to a working product |
+| `SKILL.md` | The main Skill: the AI's single starting point |
+| `CART.md` | Skills loading index of classified files |
+| `examples/` | Reference examples from idea to working product |
 | `community.md` | Community, contributor, and real-stars rules |
 | `versions-migration.md` | Versions and CART.md migration without breaking user selections |
 | `release-v0.1.md` | v0.1 release scope, completion condition, and known limitations |
