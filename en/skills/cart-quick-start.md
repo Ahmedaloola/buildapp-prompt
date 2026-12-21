@@ -130,3 +130,14 @@ CART.md is a prompt and project-file cart, not a shopping cart.
 - **Escalating serious reports [A-K]:** direct threats and exploitation go to a specialist owner without waiting for routine review. Verify: the owner received the report through the escalation path.
 - **Appealing moderation decisions [B-K]:** review by another owner who took no part in the decision. Verify: a wrong penalty can be corrected with the correction reason documented.
 - **Platform-specific moderation [B-K]:** variants: web spread [A-W] remove banned content from public pages, embed interfaces, and project-controlled caches so it never shows through direct display links; Apple previews [B-I] a neutral notification for reported content instead of replaying the abuse on the lock screen; Android quick reply [A-D] check block state when processing notification replies so the server rejects a violating reply even from an old notification. Verify: the violation never reappears through a platform back door.
+
+## Easiest start: editable true/false questions
+
+- **Simplified binary choice [B-K]:** every independent need is a true-or-false statement with a not-sure option. Verify: answering needs no technical knowledge.
+- **Customizable options [B-K]:** every option group carries a free-text field. Verify: a different answer is possible without being bound to the ready-made ones.
+- **Editing the ready-made answer [B-K]:** the selected option's text is editable. Verify: the prompt adopts the edited text instead of the default.
+- **Branching questions [B-K]:** follow-up questions appear according to previous answers. Verify: no questions about functions the user never chose.
+- **Cancelling dependent answers [B-K]:** drop branch answers that no longer apply after the main choice changes. Verify: their requirements never reach the resulting prompt.
+- **Converting binary answers [B-K]:** approval becomes a requirement, rejection an explicit exclusion, and not-sure becomes [TEXT_HERE]. Verify: the unknown never turns into an assumed decision.
+- **Assembling answers into a prompt [B-K]:** merge choices and free texts into unified instructions without the form's questions. Verify: one standalone copyable text reflecting the final answers.
+- **Platform-specific easy start [B-K]:** variants: web submit [B-W] prevent page reload on Enter inside the customization field so answers stay saved; Apple dictation [B-I] system-keyboard voice dictation with text review before adopting it; Android selection [B-D] RadioButton for single choice and Checkbox for multiple so behavior matches the allowed answer count. Verify: the answer enters the prompt as the user meant it, on their platform.
