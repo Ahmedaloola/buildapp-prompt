@@ -119,3 +119,14 @@ CART.md is a prompt and project-file cart, not a shopping cart.
 - **Tracking individual data requests [B-K]:** every deletion or export request carries a reference and a real execution status. Verify: its owner knows the request status without seeing anyone else's requests.
 - **Protecting other parties during export [A-K]:** separate the requester's data from information about people connected to them. Verify: the file exposes no third-party data without an approved basis.
 - **Platform-specific support [B-K]:** variants: web recovery links [A-W] a limited-validity, single-use token rejected after use or expiry; Apple hidden email [B-I] match the verified Sign in with Apple identity instead of personal-email matching so no new account is created; Android local cleanup [A-D] wipe the deleted account's local data and keys and stop its sync so nothing appears when another user signs in on the device. Verify: recovery and deletion happened for their owner only, on their platform.
+
+## Managing a small product community
+
+- **Classifying community violations [B-K]:** tie every violation to a specific clause of the approved community policy [TEXT_HERE]. Verify: the moderation decision rests on a clause, not personal preference.
+- **Containing repeated abuse [A-K]:** block the abuser and cut their direct contact with the person harmed. Verify: messages from the blocked account never reach that person.
+- **Handling impersonation [A-K]:** check impersonation evidence through a private channel and restrict the impersonating account once the violation is proven. Verify: the impersonation stopped without exposing the victim's data.
+- **Detecting fake accounts [A-K]:** review sign-up signals and coordinated activity before punishing. Verify: no account was banned merely for being new or having a similar name.
+- **Proportionate penalties [B-K]:** warning, restriction, or suspension by the violation's severity and repetition. Verify: the action matches the approved penalty policy.
+- **Escalating serious reports [A-K]:** direct threats and exploitation go to a specialist owner without waiting for routine review. Verify: the owner received the report through the escalation path.
+- **Appealing moderation decisions [B-K]:** review by another owner who took no part in the decision. Verify: a wrong penalty can be corrected with the correction reason documented.
+- **Platform-specific moderation [B-K]:** variants: web spread [A-W] remove banned content from public pages, embed interfaces, and project-controlled caches so it never shows through direct display links; Apple previews [B-I] a neutral notification for reported content instead of replaying the abuse on the lock screen; Android quick reply [A-D] check block state when processing notification replies so the server rejects a violating reply even from an old notification. Verify: the violation never reappears through a platform back door.
