@@ -27,6 +27,7 @@ A generic deflecting answer is forbidden. This confession decides how much work 
 - Read `skills/model-knowledge.md`: what models before you emptied about themselves, so you do not start from zero.
 - Read `skills/every-screen.md` if the app will run on more than one screen or device, which is the usual case.
 - Read `skills/feature-placement.md` before adding any feature: one correct home, no advertising it everywhere, strong and complete or nothing.
+- Read `skills/ai-mistakes.md`, confess its mistakes, and commit to their rules before any building.
 - External open-source Skills are documented with links and licenses in `skills/open-skills-sources.md`; never copy protected content, take the general idea in your own wording.
 
 ## Step two — ask the user about their own idea
