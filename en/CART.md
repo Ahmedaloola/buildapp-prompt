@@ -56,6 +56,7 @@ This section cannot be cancelled and needs no selection: it activates automatica
 - [x] [skills/batch-one.md](skills/batch-one.md) — Batch one practical implementation: environment doctor, ready seed, secret wall, closed permissions, smoke tests, sanitized failure bundle. [shared | detailed | free] [A-K]
 - [x] [skills/batch-two.md](skills/batch-two.md) — Batch two practical implementation: tokens, screen responsiveness, five states, free budget, switchable provider, change impact map. [shared | detailed | free] [B-K]
 - [x] [skills/batch-three.md](skills/batch-three.md) — Batch three practical implementation: store pack, rule from every correction, benchmark success measure, AI contribution gate. [shared | detailed | free] [B-K]
+- [x] [skills/chatgpt-gaps.md](skills/chatgpt-gaps.md) — ChatGPT gaps: top 20 priorities and open-standard file structure, remaining 250 ideas as candidates reviewed before entering. [shared | detailed | free] [B-K]
 - [x] [skills/open-skills-sources.md](skills/open-skills-sources.md) — Open-source Skills and models documented with links and licenses, without copying protected content. [shared | detailed | free] [B-K]
 - [x] [skills/build-and-secure.md](skills/build-and-secure.md) — Start, build, publish, and secure: creating an app, publishing Web, Apple, and Android, sign-in and Passkeys, and database security from multiple official sources. [shared | detailed | free] [A-K]
 - [x] [skills/README.md](skills/README.md) — mandatory skills before execution.
