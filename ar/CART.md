@@ -51,7 +51,7 @@
 - [x] [skills/teach-the-user.md](skills/teach-the-user.md) — علّم المستخدم واشرح المنسي بالعربي بمعناه وفائدته ثم اسأله أضيفه أو لا. [مشترك | سهل | مجاني] [B-K]
 - [x] [skills/contribute-back.md](skills/contribute-back.md) — المساهمة الراجعة: سؤال موافقة واحد، وافق مرة سماح دائم ورفض أول مرة لا يُسأل أبدًا، ورسالة تطوير كاملة يراجعها مسؤول المشروع. [مشترك | سهل | مجاني] [B-K]
 - [x] [skills/feature-placement.md](skills/feature-placement.md) — مكان الميزة وقوتها: بيت واحد صحيح لكل ميزة، لا إعلان عنها في كل صفحة، وقوية كاملة أو لا شيء. [مشترك | سهل | مجاني] [B-K]
-- [x] [skills/ai-mistakes.md](skills/ai-mistakes.md) — اعتراف أخطاء الـAI أثناء البناء: 20 خطأ حقيقيًا وقاعدة مانعة لكل واحد، يعترف بها قبل البناء. [مشترك | مفصل | مجاني] [A-K]
+- [x] [skills/ai-mistakes.md](skills/ai-mistakes.md) — اعتراف أخطاء الـAI أثناء البناء: 45 خطأ حقيقيًا وقاعدة مانعة لكل واحد، يعترف بها قبل البناء. [مشترك | مفصل | مجاني] [A-K]
 - [x] [skills/open-skills-sources.md](skills/open-skills-sources.md) — Skills ونماذج مفتوحة المصدر موثقة بروابطها وتراخيصها دون نسخ محتوى محمي. [مشترك | مفصل | مجاني] [B-K]
 - [x] [skills/build-and-secure.md](skills/build-and-secure.md) — البدء والبناء والنشر والأمان: خطوات إنشاء تطبيق ونشر Web وApple وAndroid وتسجيل دخول وPasskeys وتأمين قاعدة البيانات من مصادر رسمية متعددة. [مشترك | مفصل | مجاني] [A-K]
 - [x] [skills/README.md](skills/README.md) — المهارات الإلزامية قبل التنفيذ.

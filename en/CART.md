@@ -51,7 +51,7 @@ This section cannot be cancelled and needs no selection: it activates automatica
 - [x] [skills/teach-the-user.md](skills/teach-the-user.md) — Teach the user and explain the forgotten plainly with meaning and benefit, then ask whether to add it. [shared | easy | free] [B-K]
 - [x] [skills/contribute-back.md](skills/contribute-back.md) — Contribute back: one approval question, approving once means permanent permission and refusing first means never asked again, and a complete improvement message the maintainer reviews. [shared | easy | free] [B-K]
 - [x] [skills/feature-placement.md](skills/feature-placement.md) — Feature placement and strength: one correct home per feature, no advertising it on every page, strong and complete or nothing. [shared | easy | free] [B-K]
-- [x] [skills/ai-mistakes.md](skills/ai-mistakes.md) — AI mistakes confession while building: 20 real mistakes with a preventing rule each, confessed before building. [shared | detailed | free] [A-K]
+- [x] [skills/ai-mistakes.md](skills/ai-mistakes.md) — AI mistakes confession while building: 45 real mistakes with a preventing rule each, confessed before building. [shared | detailed | free] [A-K]
 - [x] [skills/open-skills-sources.md](skills/open-skills-sources.md) — Open-source Skills and models documented with links and licenses, without copying protected content. [shared | detailed | free] [B-K]
 - [x] [skills/build-and-secure.md](skills/build-and-secure.md) — Start, build, publish, and secure: creating an app, publishing Web, Apple, and Android, sign-in and Passkeys, and database security from multiple official sources. [shared | detailed | free] [A-K]
 - [x] [skills/README.md](skills/README.md) — mandatory skills before execution.
