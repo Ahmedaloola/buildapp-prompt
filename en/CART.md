@@ -53,6 +53,7 @@ This section cannot be cancelled and needs no selection: it activates automatica
 - [x] [skills/feature-placement.md](skills/feature-placement.md) — Feature placement and strength: one correct home per feature, no advertising it on every page, strong and complete or nothing. [shared | easy | free] [B-K]
 - [x] [skills/ai-mistakes.md](skills/ai-mistakes.md) — AI mistakes confession while building: 45 real mistakes with a preventing rule each, confessed before building. [shared | detailed | free] [A-K]
 - [x] [skills/roadmap-gaps.md](skills/roadmap-gaps.md) — Project gaps and easiest-in-the-world plan: 32 items in priority batches, from environment doctor to AI contribution gate. [shared | detailed | free] [B-K]
+- [x] [skills/batch-one.md](skills/batch-one.md) — Batch one practical implementation: environment doctor, ready seed, secret wall, closed permissions, smoke tests, sanitized failure bundle. [shared | detailed | free] [A-K]
 - [x] [skills/open-skills-sources.md](skills/open-skills-sources.md) — Open-source Skills and models documented with links and licenses, without copying protected content. [shared | detailed | free] [B-K]
 - [x] [skills/build-and-secure.md](skills/build-and-secure.md) — Start, build, publish, and secure: creating an app, publishing Web, Apple, and Android, sign-in and Passkeys, and database security from multiple official sources. [shared | detailed | free] [A-K]
 - [x] [skills/README.md](skills/README.md) — mandatory skills before execution.
