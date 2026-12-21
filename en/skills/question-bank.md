@@ -100,3 +100,87 @@ Every question has short options and a free-text field where the user edits thei
 57. Update cadence? Fast fixes, monthly, as needed.
 58. Upgrade plan if user count suddenly grows? True or false.
 59. First-version success measure after one month? Stability, returning users, completed tasks, or free text.
+
+## 13. First run and teaching the user
+
+60. Short welcome screens on first open? 3 screens, one screen, or skip straight in.
+61. Interactive tour inside the real screen instead of text explanation? True, false, or on request.
+62. Ready demo data deletable in one tap? True or false.
+63. Ask the user their main goal to set up the app from the start? True or false.
+64. Replay the usage guide from settings? True or false.
+
+## 14. Search, maps, and location
+
+65. Instant search while typing with suggestions? True, false, or after pressing search.
+66. Save recent search history with a clear button? True or false.
+67. Maps or geolocation? Interactive map, approximate location, not needed.
+68. If location permission is refused? Manual entry, pick a city, limited continuation.
+69. Alerts on arriving at or leaving a place? True or false.
+
+## 15. Chats and comments
+
+70. Direct chats? One-to-one, group, none.
+71. Comments on items or posts? True, nested replies, false.
+72. Typing and read indicators? True, false, or privacy-toggleable.
+73. Handling links and abusive messages? Block and report, automatic filtering, review.
+74. Edit or delete a message after sending? True, within a set time, false.
+
+## 16. Images, video, and files
+
+75. Allowed file types? Images, video, PDF and documents, none.
+76. Compress images automatically before upload? True, false, balanced quality.
+77. Maximum file size or video length? A clear limit you write, or a safe default.
+78. Preview files inside the screen without downloading? True or false.
+79. Remove location data from images when sharing if the user asks? True or false.
+
+## 17. App owner dashboard
+
+80. A private dashboard to manage the app? Web only, inside the app, not needed.
+81. Admin actions? Suspend account, edit content, general announcement.
+82. Enable or disable features remotely without a store update? True or false.
+83. A log of who did which admin action and when? True or false.
+
+## 18. Statistics
+
+84. Usage indicators? Active users, completed tasks, crashes.
+85. Simple charts for the user themselves? Weekly, monthly, not needed.
+86. Anonymous statistics only, respecting privacy? True or false.
+
+## 19. Testing before publishing
+
+87. Ready test scenarios for the most important features? True, or basics only.
+88. Test small and large screen sizes on Android, Apple, and Web? True or basics.
+89. A Sandbox mode that never touches real data? True or false.
+90. A small test group before opening to everyone? True or false.
+
+## 20. Accessibility
+
+91. Font scaling following device settings? True or false.
+92. Screen reader support and element descriptions? True or basics.
+93. Respect motion sensitivity and reduce animations? True or false.
+
+## 21. Offline sync conflicts
+
+94. You edited the same item on two devices offline; which version wins? Newest, ask the user, keep both.
+95. How does the user know changes wait to upload? Small badge, or a message on reconnect.
+96. Block sensitive operations such as payment while offline? True or false.
+
+## 22. Backup and restore
+
+97. Scheduled automatic backup? Daily, weekly, manual only.
+98. Restore an earlier version from inside the account? True, or through support.
+99. Fast rollback plan if a new update causes a general failure? True or false.
+
+## 23. Security and privacy
+
+100. Hide the app screen in the recent-tasks list? True, sensitive content only, false.
+101. Automatic sign-out after long inactivity? True, false, or PIN lock only.
+102. Temporarily limit failed sign-in attempts? True or false.
+103. Ready privacy policy and terms pages? True, or external links.
+
+## 24. Support and customer service
+
+104. Contact channels? Email, in-app tickets, web form.
+105. A FAQ section to search before contacting support? True or false.
+106. Attach non-sensitive diagnostic info to a support message with user consent? True or false.
+107. Notify the user when their ticket or report is answered? True or false.

@@ -44,7 +44,7 @@ This section cannot be cancelled and needs no selection: it activates automatica
 
 - [x] [skills/classification-letters.md](skills/classification-letters.md) — two-letter code per unit: importance first (A critical, B core, C improvement), then category (S security, W web, I Apple, D Android, L lifecycle, K skill), e.g. `A-S`; search by full code or one letter, and every new unit takes its code.
 - [x] [skills/model-knowledge.md](skills/model-knowledge.md) — model knowledge from Step 2; mandatory: every AI reads the cart and this file before working, so the cart is never random or illogical, and it knows what is selected, what is mandatory, and what earlier models emptied.
-- [x] [skills/question-bank.md](skills/question-bank.md) — Build Your App Question Bank: 59 detailed questions the AI asks before building, true/false and short options with a free-text field; leaving one blank means explain with an example or skip with a safe default. [shared | easy | free] [B-K]
+- [x] [skills/question-bank.md](skills/question-bank.md) — Build Your App Question Bank: 107 detailed questions the AI asks before building, true/false and short options with a free-text field; leaving one blank means explain with an example or skip with a safe default. [shared | easy | free] [B-K]
 - [x] [skills/README.md](skills/README.md) — mandatory skills before execution.
 - [x] [skills/skill-router-balance.md](skills/skill-router-balance.md) — load only stage skills plus core security; precedence on conflict. [shared | detailed | free] [B-K]
 - [x] [threat-modeling-gate.md](skills/threat-modeling-gate.md) — threat modeling and trust boundaries before any sensitive feature. [shared | detailed | free] [A-K]
