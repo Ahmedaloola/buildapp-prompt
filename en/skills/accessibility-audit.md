@@ -18,3 +18,12 @@
 - [ ] Keyboard-only completion of critical journeys and an AA contrast report both pass.
 
 - Source note: Inspired by TheGoat395/Agent-Skills accessibility collection (MIT); original text.
+
+## Post-launch additions
+
+- **Gesture alternatives [B-K]:** a direct alternative action for dragging, long-press, and compound gestures. Verify: the task completes without the original gesture.
+- **Audio content alternatives [B-K]:** equivalent text for audio instructions and alerts. Verify: the information is understood and the task completes without hearing the audio.
+- **Announcing changing web content [B-W]:** ARIA live regions when important results update without a page transition. Verify: the screen reader announces the update without forcibly moving focus.
+- **Apple text scaling [B-I]:** Dynamic Type: text and layout adapt to the chosen font size. Verify: content stays readable with no truncation at supported accessibility sizes.
+- **Apple voice control [B-I]:** Voice Control: buttons' semantic names match their visible labels. Verify: elements operate by voice commands.
+- **Android switch control [B-D]:** Switch Access: an organized scanning order with no non-functional focus points. Verify: the task completes with switch keys without touching the screen.
