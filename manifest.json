@@ -1,0 +1,614 @@
+{
+  "name": "buildapp-prompt",
+  "version": "1.0.0",
+  "entry": "SKILL.md",
+  "raw_base_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/",
+  "exclude": [
+    "docs/history/",
+    "docs/model-prompts/",
+    "CONTRIBUTING.md",
+    "CONTRIBUTOR-PROMPT.md",
+    "CREDITS.md",
+    "SEND-TO-AI.md",
+    "TOP-PLAN.md",
+    "community.md",
+    "docs/release-v0.1.md"
+  ],
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/AGENTS.md",
+      "title": "BuildApp Prompt - agent bootstrap",
+      "words": 53,
+      "mandatory": false
+    },
+    {
+      "path": "INDEX.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/INDEX.md",
+      "title": "Skills Loading Index \u2014 INDEX.md",
+      "words": 1769,
+      "mandatory": false
+    },
+    {
+      "path": "README.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/README.md",
+      "title": "BuildApp Prompt",
+      "words": 332,
+      "mandatory": false
+    },
+    {
+      "path": "SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/SKILL.md",
+      "title": "BuildApp Prompt - Main Skill",
+      "words": 1367,
+      "mandatory": true
+    },
+    {
+      "path": "android/detailed-free.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/android/detailed-free.md",
+      "title": "Android \u2014 Detailed Free",
+      "words": 1322,
+      "mandatory": false
+    },
+    {
+      "path": "android/detailed-paid.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/android/detailed-paid.md",
+      "title": "Android \u2014 Detailed Paid",
+      "words": 628,
+      "mandatory": false
+    },
+    {
+      "path": "android/easy-free.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/android/easy-free.md",
+      "title": "Android \u2014 Easy Free",
+      "words": 1088,
+      "mandatory": false
+    },
+    {
+      "path": "android/easy-paid.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/android/easy-paid.md",
+      "title": "Android \u2014 Easy Paid",
+      "words": 290,
+      "mandatory": false
+    },
+    {
+      "path": "apple/detailed-free.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/apple/detailed-free.md",
+      "title": "Apple \u2014 iOS / iPadOS / macOS \u2014 Detailed Free",
+      "words": 1542,
+      "mandatory": false
+    },
+    {
+      "path": "apple/detailed-paid.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/apple/detailed-paid.md",
+      "title": "Apple \u2014 iOS / iPadOS / macOS \u2014 Detailed Paid",
+      "words": 709,
+      "mandatory": false
+    },
+    {
+      "path": "apple/easy-free.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/apple/easy-free.md",
+      "title": "Apple \u2014 iOS / iPadOS / macOS \u2014 Easy Free",
+      "words": 1046,
+      "mandatory": false
+    },
+    {
+      "path": "apple/easy-paid.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/apple/easy-paid.md",
+      "title": "Apple \u2014 iOS / iPadOS / macOS \u2014 Easy Paid",
+      "words": 400,
+      "mandatory": false
+    },
+    {
+      "path": "examples/reference-examples.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/examples/reference-examples.md",
+      "title": "Reference examples from INDEX.md to a working product [shared | detailed | free] [B-K]",
+      "words": 284,
+      "mandatory": false
+    },
+    {
+      "path": "legal-sources/README.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/legal-sources/README.md",
+      "title": "Legal Sources",
+      "words": 180,
+      "mandatory": false
+    },
+    {
+      "path": "legal-sources/cookies.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/legal-sources/cookies.md",
+      "title": "Cookies \u2014 cookies",
+      "words": 100,
+      "mandatory": false
+    },
+    {
+      "path": "legal-sources/privacy.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/legal-sources/privacy.md",
+      "title": "Privacy \u2014 privacy",
+      "words": 100,
+      "mandatory": false
+    },
+    {
+      "path": "legal-sources/sources.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/legal-sources/sources.md",
+      "title": "General Published Sources \u2014 Sources",
+      "words": 247,
+      "mandatory": false
+    },
+    {
+      "path": "legal-sources/terms.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/legal-sources/terms.md",
+      "title": "Terms \u2014 terms",
+      "words": 100,
+      "mandatory": false
+    },
+    {
+      "path": "lifecycle/code.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/lifecycle/code.md",
+      "title": "Code \u2014 code",
+      "words": 1015,
+      "mandatory": false
+    },
+    {
+      "path": "lifecycle/design-ui.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/lifecycle/design-ui.md",
+      "title": "Design, UI, and Buttons \u2014 design-ui",
+      "words": 612,
+      "mandatory": false
+    },
+    {
+      "path": "lifecycle/integration.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/lifecycle/integration.md",
+      "title": "Integration \u2014 integration",
+      "words": 1442,
+      "mandatory": false
+    },
+    {
+      "path": "lifecycle/planning.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/lifecycle/planning.md",
+      "title": "Planning \u2014 planning",
+      "words": 375,
+      "mandatory": false
+    },
+    {
+      "path": "lifecycle/publishing.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/lifecycle/publishing.md",
+      "title": "Publishing \u2014 publishing",
+      "words": 956,
+      "mandatory": false
+    },
+    {
+      "path": "lifecycle/security.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/lifecycle/security.md",
+      "title": "Security \u2014 security",
+      "words": 3017,
+      "mandatory": false
+    },
+    {
+      "path": "lifecycle/testing.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/lifecycle/testing.md",
+      "title": "Testing \u2014 testing",
+      "words": 582,
+      "mandatory": false
+    },
+    {
+      "path": "skills/README.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/README.md",
+      "title": "Mandatory skills",
+      "words": 684,
+      "mandatory": false
+    },
+    {
+      "path": "skills/accessibility-audit.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/accessibility-audit.md",
+      "title": "Accessibility audit \u2014 [shared | detailed | free] [B-K]",
+      "words": 276,
+      "mandatory": false
+    },
+    {
+      "path": "skills/ai-mistakes.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/ai-mistakes.md",
+      "title": "AI Mistakes Confession While Building [shared | detailed | free] [A-K]",
+      "words": 1001,
+      "mandatory": false
+    },
+    {
+      "path": "skills/api-contract-design.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/api-contract-design.md",
+      "title": "API contract design \u2014 [shared | detailed | free] [B-K]",
+      "words": 130,
+      "mandatory": false
+    },
+    {
+      "path": "skills/batch-one.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/batch-one.md",
+      "title": "Batch One: Practical Implementation [shared | detailed | free] [A-K]",
+      "words": 735,
+      "mandatory": false
+    },
+    {
+      "path": "skills/batch-three.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/batch-three.md",
+      "title": "Batch Three: Practical Implementation [shared | detailed | free] [B-K]",
+      "words": 638,
+      "mandatory": false
+    },
+    {
+      "path": "skills/batch-two.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/batch-two.md",
+      "title": "Batch Two: Practical Implementation [shared | detailed | free] [B-K]",
+      "words": 805,
+      "mandatory": false
+    },
+    {
+      "path": "skills/brand-color-engine.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/brand-color-engine.md",
+      "title": "Brand & Color Engine \u2014 organized color and identity",
+      "words": 468,
+      "mandatory": false
+    },
+    {
+      "path": "skills/build-and-secure.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/build-and-secure.md",
+      "title": "Start, Build, Publish, and Secure [shared | detailed | free] [A-K]",
+      "words": 974,
+      "mandatory": true
+    },
+    {
+      "path": "skills/chatgpt-gaps-two.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/chatgpt-gaps-two.md",
+      "title": "ChatGPT Gaps Round Two [shared | detailed | free] [B-K]",
+      "words": 761,
+      "mandatory": false
+    },
+    {
+      "path": "skills/chatgpt-gaps.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/chatgpt-gaps.md",
+      "title": "ChatGPT Gaps and Priorities [shared | detailed | free] [B-K]",
+      "words": 439,
+      "mandatory": false
+    },
+    {
+      "path": "skills/chatgpt-units.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/chatgpt-units.md",
+      "title": "ChatGPT Nine Units Practical Implementation [shared | detailed | free] [B-K]",
+      "words": 1413,
+      "mandatory": false
+    },
+    {
+      "path": "skills/ci-cd-release-safety.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/ci-cd-release-safety.md",
+      "title": "CI/CD release safety \u2014 [shared | detailed | free] [B-K]",
+      "words": 131,
+      "mandatory": false
+    },
+    {
+      "path": "skills/classification-letters.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/classification-letters.md",
+      "title": "Classification Letters \u2014 skills/classification-letters.md",
+      "words": 283,
+      "mandatory": false
+    },
+    {
+      "path": "skills/code-review-gate.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/code-review-gate.md",
+      "title": "Code review gate \u2014 [shared | detailed | free] [B-K]",
+      "words": 133,
+      "mandatory": false
+    },
+    {
+      "path": "skills/contribute-back.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/contribute-back.md",
+      "title": "Contribute Back to the Project [shared | easy | free] [B-K]",
+      "words": 484,
+      "mandatory": false
+    },
+    {
+      "path": "skills/database-design-performance.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/database-design-performance.md",
+      "title": "Database design and performance \u2014 [shared | detailed | free] [B-K]",
+      "words": 143,
+      "mandatory": false
+    },
+    {
+      "path": "skills/debugging-root-cause.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/debugging-root-cause.md",
+      "title": "Root-cause debugging \u2014 [shared | detailed | free] [B-K]",
+      "words": 131,
+      "mandatory": false
+    },
+    {
+      "path": "skills/deep-platform-audit.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/deep-platform-audit.md",
+      "title": "Deep Platform Audit \u2014 use the platform fully",
+      "words": 139,
+      "mandatory": false
+    },
+    {
+      "path": "skills/dependency-license-gate.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/dependency-license-gate.md",
+      "title": "Dependency license and fitness gate \u2014 [shared | detailed | free] [B-K]",
+      "words": 91,
+      "mandatory": false
+    },
+    {
+      "path": "skills/end-to-end-delivery.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/end-to-end-delivery.md",
+      "title": "End-to-End Delivery - beyond design and HTML [shared | detailed | free] [B-K]",
+      "words": 476,
+      "mandatory": true
+    },
+    {
+      "path": "skills/every-screen.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/every-screen.md",
+      "title": "Every Screen and Device [shared | detailed | free] [B-K]",
+      "words": 995,
+      "mandatory": false
+    },
+    {
+      "path": "skills/feature-placement.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/feature-placement.md",
+      "title": "Feature Placement and Strength [shared | easy | free] [B-K]",
+      "words": 332,
+      "mandatory": false
+    },
+    {
+      "path": "skills/frontend-state-forms.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/frontend-state-forms.md",
+      "title": "Frontend state and forms \u2014 [shared | detailed | free] [B-K]",
+      "words": 152,
+      "mandatory": false
+    },
+    {
+      "path": "skills/gemini-gaps-two.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/gemini-gaps-two.md",
+      "title": "Gemini Gaps Round Two [shared | detailed | free] [B-K]",
+      "words": 412,
+      "mandatory": false
+    },
+    {
+      "path": "skills/github-ideas.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/github-ideas.md",
+      "title": "Ideas from GitHub Projects and Skills [shared | detailed | free] [B-K]",
+      "words": 645,
+      "mandatory": false
+    },
+    {
+      "path": "skills/localization-rtl.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/localization-rtl.md",
+      "title": "Humanizer AR/EN \u2014 natural interface text",
+      "words": 97,
+      "mandatory": false
+    },
+    {
+      "path": "skills/mistakes-round-three.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/mistakes-round-three.md",
+      "title": "Mistakes Round Three [shared | detailed | free] [A-K]",
+      "words": 1608,
+      "mandatory": false
+    },
+    {
+      "path": "skills/mistakes-round-two.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/mistakes-round-two.md",
+      "title": "Mistakes Round Two [shared | detailed | free] [A-K]",
+      "words": 654,
+      "mandatory": false
+    },
+    {
+      "path": "skills/model-knowledge.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/model-knowledge.md",
+      "title": "Model Knowledge \u2014 skills/model-knowledge.md",
+      "words": 1130,
+      "mandatory": false
+    },
+    {
+      "path": "skills/monetization-ads.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/monetization-ads.md",
+      "title": "Monetization and Ads - how the client earns [shared | detailed | free] [B-K]",
+      "words": 339,
+      "mandatory": false
+    },
+    {
+      "path": "skills/observability-production.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/observability-production.md",
+      "title": "Observability in production \u2014 [shared | detailed | free] [B-K]",
+      "words": 126,
+      "mandatory": false
+    },
+    {
+      "path": "skills/open-skills-sources.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/open-skills-sources.md",
+      "title": "Open-Source Skills and Models \u2014 Documented Sources [shared | detailed | free] [B-K]",
+      "words": 1017,
+      "mandatory": false
+    },
+    {
+      "path": "skills/perplexity-gaps.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/perplexity-gaps.md",
+      "title": "Perplexity Gaps [shared | detailed | free] [B-K]",
+      "words": 208,
+      "mandatory": false
+    },
+    {
+      "path": "skills/prompt-critique.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/prompt-critique.md",
+      "title": "Prompt Critique \u2014 [shared | detailed | free] [B-K]",
+      "words": 438,
+      "mandatory": false
+    },
+    {
+      "path": "skills/prompt-quality-measurement.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/prompt-quality-measurement.md",
+      "title": "Prompt Quality Measurement \u2014 [shared | detailed | free] [B-K]",
+      "words": 751,
+      "mandatory": false
+    },
+    {
+      "path": "skills/public-repo-hygiene.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/public-repo-hygiene.md",
+      "title": "Public repository hygiene gate \u2014 [shared | detailed | free] [A-K]",
+      "words": 88,
+      "mandatory": false
+    },
+    {
+      "path": "skills/question-bank-three.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/question-bank-three.md",
+      "title": "Question Bank Round Three [shared | detailed | free] [B-K]",
+      "words": 1426,
+      "mandatory": false
+    },
+    {
+      "path": "skills/question-bank-two.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/question-bank-two.md",
+      "title": "Question Bank Round Two [shared | detailed | free] [B-K]",
+      "words": 598,
+      "mandatory": false
+    },
+    {
+      "path": "skills/question-bank.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/question-bank.md",
+      "title": "Build Your App Question Bank [shared | easy | free] [B-K]",
+      "words": 1586,
+      "mandatory": false
+    },
+    {
+      "path": "skills/question-engine.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/question-engine.md",
+      "title": "Question Engine - extract everything without overwhelming the client [shared | detailed | free] [B-K]",
+      "words": 619,
+      "mandatory": true
+    },
+    {
+      "path": "skills/quick-start.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/quick-start.md",
+      "title": "Quick Start [shared | easy | free] [B-K]",
+      "words": 84,
+      "mandatory": false
+    },
+    {
+      "path": "skills/refactoring-safety.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/refactoring-safety.md",
+      "title": "Safe refactoring \u2014 [shared | detailed | free] [C-K]",
+      "words": 120,
+      "mandatory": false
+    },
+    {
+      "path": "skills/roadmap-gaps.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/roadmap-gaps.md",
+      "title": "Project Gaps and the Easiest-in-the-World Plan [shared | detailed | free] [B-K]",
+      "words": 694,
+      "mandatory": false
+    },
+    {
+      "path": "skills/seo-discoverability.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/seo-discoverability.md",
+      "title": "SEO and discoverability \u2014 [shared | detailed | free] [C-K]",
+      "words": 121,
+      "mandatory": false
+    },
+    {
+      "path": "skills/services-wiring.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/services-wiring.md",
+      "title": "Services Wiring - accounts, keys, and handoffs [shared | detailed | free] [B-K]",
+      "words": 358,
+      "mandatory": false
+    },
+    {
+      "path": "skills/silent-failure-audit.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/silent-failure-audit.md",
+      "title": "Silent failure audit before delivery \u2014 [shared | detailed | free] [B-K]",
+      "words": 86,
+      "mandatory": false
+    },
+    {
+      "path": "skills/skill-catalog-two.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/skill-catalog-two.md",
+      "title": "Skill Catalog Round Two [shared | detailed | free] [B-K]",
+      "words": 570,
+      "mandatory": false
+    },
+    {
+      "path": "skills/skill-catalog.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/skill-catalog.md",
+      "title": "App-Building Skills Catalog [shared | detailed | free] [B-K]",
+      "words": 841,
+      "mandatory": false
+    },
+    {
+      "path": "skills/skill-router-balance.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/skill-router-balance.md",
+      "title": "Skill router and balance \u2014 [shared | detailed | free] [B-K]",
+      "words": 150,
+      "mandatory": false
+    },
+    {
+      "path": "skills/skill-template.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/skill-template.md",
+      "title": "[TEXT_HERE: skill name] \u2014 [shared | detailed | free] [B-K]",
+      "words": 74,
+      "mandatory": false
+    },
+    {
+      "path": "skills/system-design-gate.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/system-design-gate.md",
+      "title": "System design gate \u2014 [shared | detailed | free] [B-K]",
+      "words": 139,
+      "mandatory": false
+    },
+    {
+      "path": "skills/teach-the-user.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/teach-the-user.md",
+      "title": "Teach the User and Explain the Forgotten [shared | easy | free] [B-K]",
+      "words": 537,
+      "mandatory": true
+    },
+    {
+      "path": "skills/testing-strategy.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/testing-strategy.md",
+      "title": "Testing strategy \u2014 [shared | detailed | free] [B-K]",
+      "words": 140,
+      "mandatory": false
+    },
+    {
+      "path": "skills/threat-modeling-gate.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/threat-modeling-gate.md",
+      "title": "Threat modeling gate before building \u2014 [shared | detailed | free] [A-K]",
+      "words": 83,
+      "mandatory": false
+    },
+    {
+      "path": "skills/web-performance-budget.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/skills/web-performance-budget.md",
+      "title": "Web performance budget \u2014 [shared | detailed | free] [B-K]",
+      "words": 128,
+      "mandatory": false
+    },
+    {
+      "path": "web/detailed-free.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/web/detailed-free.md",
+      "title": "Web \u2014 Websites \u2014 Detailed Free",
+      "words": 1192,
+      "mandatory": false
+    },
+    {
+      "path": "web/detailed-paid.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/web/detailed-paid.md",
+      "title": "Web \u2014 Websites \u2014 Detailed Paid",
+      "words": 1211,
+      "mandatory": false
+    },
+    {
+      "path": "web/easy-free.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/web/easy-free.md",
+      "title": "Web \u2014 Websites \u2014 Easy Free",
+      "words": 1062,
+      "mandatory": false
+    },
+    {
+      "path": "web/easy-paid.md",
+      "raw_url": "https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/web/easy-paid.md",
+      "title": "Web \u2014 Websites \u2014 Easy Paid",
+      "words": 375,
+      "mandatory": false
+    }
+  ]
+}

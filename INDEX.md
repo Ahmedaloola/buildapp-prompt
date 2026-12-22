@@ -1,0 +1,89 @@
+# Index - every loadable file
+
+85 files. Load by phase, not all at once. Raw base: `https://raw.githubusercontent.com/Ahmedaloola/buildapp-prompt/main/`
+
+- [AGENTS.md](AGENTS.md) - BuildApp Prompt - agent bootstrap
+- [INDEX.md](INDEX.md) - Skills Loading Index — INDEX.md
+- [README.md](README.md) - BuildApp Prompt
+- [SKILL.md](SKILL.md) - BuildApp Prompt - Main Skill **mandatory**
+- [android/detailed-free.md](android/detailed-free.md) - Android — Detailed Free
+- [android/detailed-paid.md](android/detailed-paid.md) - Android — Detailed Paid
+- [android/easy-free.md](android/easy-free.md) - Android — Easy Free
+- [android/easy-paid.md](android/easy-paid.md) - Android — Easy Paid
+- [apple/detailed-free.md](apple/detailed-free.md) - Apple — iOS / iPadOS / macOS — Detailed Free
+- [apple/detailed-paid.md](apple/detailed-paid.md) - Apple — iOS / iPadOS / macOS — Detailed Paid
+- [apple/easy-free.md](apple/easy-free.md) - Apple — iOS / iPadOS / macOS — Easy Free
+- [apple/easy-paid.md](apple/easy-paid.md) - Apple — iOS / iPadOS / macOS — Easy Paid
+- [examples/reference-examples.md](examples/reference-examples.md) - Reference examples from INDEX.md to a working product [shared | detailed | free] [B-K]
+- [legal-sources/README.md](legal-sources/README.md) - Legal Sources
+- [legal-sources/cookies.md](legal-sources/cookies.md) - Cookies — cookies
+- [legal-sources/privacy.md](legal-sources/privacy.md) - Privacy — privacy
+- [legal-sources/sources.md](legal-sources/sources.md) - General Published Sources — Sources
+- [legal-sources/terms.md](legal-sources/terms.md) - Terms — terms
+- [lifecycle/code.md](lifecycle/code.md) - Code — code
+- [lifecycle/design-ui.md](lifecycle/design-ui.md) - Design, UI, and Buttons — design-ui
+- [lifecycle/integration.md](lifecycle/integration.md) - Integration — integration
+- [lifecycle/planning.md](lifecycle/planning.md) - Planning — planning
+- [lifecycle/publishing.md](lifecycle/publishing.md) - Publishing — publishing
+- [lifecycle/security.md](lifecycle/security.md) - Security — security
+- [lifecycle/testing.md](lifecycle/testing.md) - Testing — testing
+- [skills/README.md](skills/README.md) - Mandatory skills
+- [skills/accessibility-audit.md](skills/accessibility-audit.md) - Accessibility audit — [shared | detailed | free] [B-K]
+- [skills/ai-mistakes.md](skills/ai-mistakes.md) - AI Mistakes Confession While Building [shared | detailed | free] [A-K]
+- [skills/api-contract-design.md](skills/api-contract-design.md) - API contract design — [shared | detailed | free] [B-K]
+- [skills/batch-one.md](skills/batch-one.md) - Batch One: Practical Implementation [shared | detailed | free] [A-K]
+- [skills/batch-three.md](skills/batch-three.md) - Batch Three: Practical Implementation [shared | detailed | free] [B-K]
+- [skills/batch-two.md](skills/batch-two.md) - Batch Two: Practical Implementation [shared | detailed | free] [B-K]
+- [skills/brand-color-engine.md](skills/brand-color-engine.md) - Brand & Color Engine — organized color and identity
+- [skills/build-and-secure.md](skills/build-and-secure.md) - Start, Build, Publish, and Secure [shared | detailed | free] [A-K] **mandatory**
+- [skills/chatgpt-gaps-two.md](skills/chatgpt-gaps-two.md) - ChatGPT Gaps Round Two [shared | detailed | free] [B-K]
+- [skills/chatgpt-gaps.md](skills/chatgpt-gaps.md) - ChatGPT Gaps and Priorities [shared | detailed | free] [B-K]
+- [skills/chatgpt-units.md](skills/chatgpt-units.md) - ChatGPT Nine Units Practical Implementation [shared | detailed | free] [B-K]
+- [skills/ci-cd-release-safety.md](skills/ci-cd-release-safety.md) - CI/CD release safety — [shared | detailed | free] [B-K]
+- [skills/classification-letters.md](skills/classification-letters.md) - Classification Letters — skills/classification-letters.md
+- [skills/code-review-gate.md](skills/code-review-gate.md) - Code review gate — [shared | detailed | free] [B-K]
+- [skills/contribute-back.md](skills/contribute-back.md) - Contribute Back to the Project [shared | easy | free] [B-K]
+- [skills/database-design-performance.md](skills/database-design-performance.md) - Database design and performance — [shared | detailed | free] [B-K]
+- [skills/debugging-root-cause.md](skills/debugging-root-cause.md) - Root-cause debugging — [shared | detailed | free] [B-K]
+- [skills/deep-platform-audit.md](skills/deep-platform-audit.md) - Deep Platform Audit — use the platform fully
+- [skills/dependency-license-gate.md](skills/dependency-license-gate.md) - Dependency license and fitness gate — [shared | detailed | free] [B-K]
+- [skills/end-to-end-delivery.md](skills/end-to-end-delivery.md) - End-to-End Delivery - beyond design and HTML [shared | detailed | free] [B-K] **mandatory**
+- [skills/every-screen.md](skills/every-screen.md) - Every Screen and Device [shared | detailed | free] [B-K]
+- [skills/feature-placement.md](skills/feature-placement.md) - Feature Placement and Strength [shared | easy | free] [B-K]
+- [skills/frontend-state-forms.md](skills/frontend-state-forms.md) - Frontend state and forms — [shared | detailed | free] [B-K]
+- [skills/gemini-gaps-two.md](skills/gemini-gaps-two.md) - Gemini Gaps Round Two [shared | detailed | free] [B-K]
+- [skills/github-ideas.md](skills/github-ideas.md) - Ideas from GitHub Projects and Skills [shared | detailed | free] [B-K]
+- [skills/localization-rtl.md](skills/localization-rtl.md) - Humanizer AR/EN — natural interface text
+- [skills/mistakes-round-three.md](skills/mistakes-round-three.md) - Mistakes Round Three [shared | detailed | free] [A-K]
+- [skills/mistakes-round-two.md](skills/mistakes-round-two.md) - Mistakes Round Two [shared | detailed | free] [A-K]
+- [skills/model-knowledge.md](skills/model-knowledge.md) - Model Knowledge — skills/model-knowledge.md
+- [skills/monetization-ads.md](skills/monetization-ads.md) - Monetization and Ads - how the client earns [shared | detailed | free] [B-K]
+- [skills/observability-production.md](skills/observability-production.md) - Observability in production — [shared | detailed | free] [B-K]
+- [skills/open-skills-sources.md](skills/open-skills-sources.md) - Open-Source Skills and Models — Documented Sources [shared | detailed | free] [B-K]
+- [skills/perplexity-gaps.md](skills/perplexity-gaps.md) - Perplexity Gaps [shared | detailed | free] [B-K]
+- [skills/prompt-critique.md](skills/prompt-critique.md) - Prompt Critique — [shared | detailed | free] [B-K]
+- [skills/prompt-quality-measurement.md](skills/prompt-quality-measurement.md) - Prompt Quality Measurement — [shared | detailed | free] [B-K]
+- [skills/public-repo-hygiene.md](skills/public-repo-hygiene.md) - Public repository hygiene gate — [shared | detailed | free] [A-K]
+- [skills/question-bank-three.md](skills/question-bank-three.md) - Question Bank Round Three [shared | detailed | free] [B-K]
+- [skills/question-bank-two.md](skills/question-bank-two.md) - Question Bank Round Two [shared | detailed | free] [B-K]
+- [skills/question-bank.md](skills/question-bank.md) - Build Your App Question Bank [shared | easy | free] [B-K]
+- [skills/question-engine.md](skills/question-engine.md) - Question Engine - extract everything without overwhelming the client [shared | detailed | free] [B-K] **mandatory**
+- [skills/quick-start.md](skills/quick-start.md) - Quick Start [shared | easy | free] [B-K]
+- [skills/refactoring-safety.md](skills/refactoring-safety.md) - Safe refactoring — [shared | detailed | free] [C-K]
+- [skills/roadmap-gaps.md](skills/roadmap-gaps.md) - Project Gaps and the Easiest-in-the-World Plan [shared | detailed | free] [B-K]
+- [skills/seo-discoverability.md](skills/seo-discoverability.md) - SEO and discoverability — [shared | detailed | free] [C-K]
+- [skills/services-wiring.md](skills/services-wiring.md) - Services Wiring - accounts, keys, and handoffs [shared | detailed | free] [B-K]
+- [skills/silent-failure-audit.md](skills/silent-failure-audit.md) - Silent failure audit before delivery — [shared | detailed | free] [B-K]
+- [skills/skill-catalog-two.md](skills/skill-catalog-two.md) - Skill Catalog Round Two [shared | detailed | free] [B-K]
+- [skills/skill-catalog.md](skills/skill-catalog.md) - App-Building Skills Catalog [shared | detailed | free] [B-K]
+- [skills/skill-router-balance.md](skills/skill-router-balance.md) - Skill router and balance — [shared | detailed | free] [B-K]
+- [skills/skill-template.md](skills/skill-template.md) - [TEXT_HERE: skill name] — [shared | detailed | free] [B-K]
+- [skills/system-design-gate.md](skills/system-design-gate.md) - System design gate — [shared | detailed | free] [B-K]
+- [skills/teach-the-user.md](skills/teach-the-user.md) - Teach the User and Explain the Forgotten [shared | easy | free] [B-K] **mandatory**
+- [skills/testing-strategy.md](skills/testing-strategy.md) - Testing strategy — [shared | detailed | free] [B-K]
+- [skills/threat-modeling-gate.md](skills/threat-modeling-gate.md) - Threat modeling gate before building — [shared | detailed | free] [A-K]
+- [skills/web-performance-budget.md](skills/web-performance-budget.md) - Web performance budget — [shared | detailed | free] [B-K]
+- [web/detailed-free.md](web/detailed-free.md) - Web — Websites — Detailed Free
+- [web/detailed-paid.md](web/detailed-paid.md) - Web — Websites — Detailed Paid
+- [web/easy-free.md](web/easy-free.md) - Web — Websites — Easy Free
+- [web/easy-paid.md](web/easy-paid.md) - Web — Websites — Easy Paid
