@@ -58,6 +58,7 @@ This section cannot be cancelled and needs no selection: it activates automatica
 - [x] [skills/batch-three.md](skills/batch-three.md) — Batch three practical implementation: store pack, rule from every correction, benchmark success measure, AI contribution gate. [shared | detailed | free] [B-K]
 - [x] [skills/chatgpt-gaps.md](skills/chatgpt-gaps.md) — ChatGPT gaps: top 20 priorities and open-standard file structure, remaining 250 ideas as candidates reviewed before entering. [shared | detailed | free] [B-K]
 - [x] [skills/chatgpt-units.md](skills/chatgpt-units.md) — ChatGPT nine units: execution proof, memory, handover, capabilities, intent, adaptive questions, requirement-test linking, library and result hallucination prevention. [shared | detailed | free] [B-K]
+- [x] [skills/perplexity-gaps.md](skills/perplexity-gaps.md) — Perplexity gaps: question-bank regression, Skill safety, pre-publish list, weak devices, diagnose before editing, versioning, cost. [shared | detailed | free] [B-K]
 - [x] [skills/open-skills-sources.md](skills/open-skills-sources.md) — Open-source Skills and models documented with links and licenses, without copying protected content. [shared | detailed | free] [B-K]
 - [x] [skills/build-and-secure.md](skills/build-and-secure.md) — Start, build, publish, and secure: creating an app, publishing Web, Apple, and Android, sign-in and Passkeys, and database security from multiple official sources. [shared | detailed | free] [A-K]
 - [x] [skills/README.md](skills/README.md) — mandatory skills before execution.

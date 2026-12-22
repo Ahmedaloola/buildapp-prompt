@@ -58,6 +58,7 @@
 - [x] [skills/batch-three.md](skills/batch-three.md) — الدفعة الثالثة تنفيذ عملي: حزمة متاجر وقاعدة من كل تصحيح ومقياس نجاح معياري وبوابة مساهمات AI. [مشترك | مفصل | مجاني] [B-K]
 - [x] [skills/chatgpt-gaps.md](skills/chatgpt-gaps.md) — نواقص ChatGPT: أعلى 20 أولوية وبنية ملفات معيار مفتوح، وباقي 250 فكرة مرشحات تُراجع قبل الدخول. [مشترك | مفصل | مجاني] [B-K]
 - [x] [skills/chatgpt-units.md](skills/chatgpt-units.md) — وحدات ChatGPT التسع: إثبات تنفيذ وذاكرة وتسليم وقدرات وقصد وأسئلة متكيفة وربط متطلب باختبار ومنع هلوسة مكتبات ونتائج. [مشترك | مفصل | مجاني] [B-K]
+- [x] [skills/perplexity-gaps.md](skills/perplexity-gaps.md) — نواقص Perplexity: تراجع بنك أسئلة وأمان Skill وقائمة قبل نشر وأجهزة ضعيفة وتشخيص قبل تعديل وإصدار وتكلفة. [مشترك | مفصل | مجاني] [B-K]
 - [x] [skills/open-skills-sources.md](skills/open-skills-sources.md) — Skills ونماذج مفتوحة المصدر موثقة بروابطها وتراخيصها دون نسخ محتوى محمي. [مشترك | مفصل | مجاني] [B-K]
 - [x] [skills/build-and-secure.md](skills/build-and-secure.md) — البدء والبناء والنشر والأمان: خطوات إنشاء تطبيق ونشر Web وApple وAndroid وتسجيل دخول وPasskeys وتأمين قاعدة البيانات من مصادر رسمية متعددة. [مشترك | مفصل | مجاني] [A-K]
 - [x] [skills/README.md](skills/README.md) — المهارات الإلزامية قبل التنفيذ.
