@@ -66,6 +66,7 @@ This section cannot be cancelled and needs no selection: it activates automatica
 - [x] [skills/skill-catalog-two.md](skills/skill-catalog-two.md) — Skill catalog round two, 26 skills: router, translator, platforms, layout, navigation, sync, payments, chats, maps, owner, performance. [shared | detailed | free] [B-K]
 - [x] [skills/mistakes-round-three.md](skills/mistakes-round-three.md) — Mistakes round three, 384 candidates across thirty fields and a mother rule: ID, severity, detection, safe action, measurable verification. [shared | detailed | free] [A-K]
 - [x] [skills/gemini-gaps-two.md](skills/gemini-gaps-two.md) — Gemini gaps round two, 25 gaps: governance, licenses, screen simulation, visual regression, migration, widgets, signing keys. [shared | detailed | free] [B-K]
+- [x] [skills/question-bank-three.md](skills/question-bank-three.md) — Question bank round three, 600 candidates across sixty sections, mother rule and internal question fields. [shared | detailed | free] [B-K]
 - [x] [skills/open-skills-sources.md](skills/open-skills-sources.md) — Open-source Skills and models documented with links and licenses, without copying protected content. [shared | detailed | free] [B-K]
 - [x] [skills/build-and-secure.md](skills/build-and-secure.md) — Start, build, publish, and secure: creating an app, publishing Web, Apple, and Android, sign-in and Passkeys, and database security from multiple official sources. [shared | detailed | free] [A-K]
 - [x] [skills/README.md](skills/README.md) — mandatory skills before execution.
