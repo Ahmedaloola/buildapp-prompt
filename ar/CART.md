@@ -61,6 +61,7 @@
 - [x] [skills/perplexity-gaps.md](skills/perplexity-gaps.md) — نواقص Perplexity: تراجع بنك أسئلة وأمان Skill وقائمة قبل نشر وأجهزة ضعيفة وتشخيص قبل تعديل وإصدار وتكلفة. [مشترك | مفصل | مجاني] [B-K]
 - [x] [skills/github-ideas.md](skills/github-ideas.md) — أفكار مشاريع ومهارات GitHub بصياغتنا: مطابقة أخيرة وثقل شغل وبطاقة تغيير ومصفوفة تقييم وMaterial وRLS وتشخيص QA. [مشترك | مفصل | مجاني] [B-K]
 - [x] [skills/mistakes-round-two.md](skills/mistakes-round-two.md) — أخطاء جولة ثانية 41 خطأ بقواعد مانعة: فهم وأسئلة وتصميم وبيانات وأمان ونشر وتكلفة. [مشترك | مفصل | مجاني] [A-K]
+- [x] [skills/question-bank-two.md](skills/question-bank-two.md) — بنك أسئلة جولة ثانية 13 قسمًا: مال وإشعارات وخرائط ومحادثات ووسائط ومالك وإحصاءات واختبار ووصولية ومزامنة ونسخ وأمان ودعم. [مشترك | مفصل | مجاني] [B-K]
 - [x] [skills/open-skills-sources.md](skills/open-skills-sources.md) — Skills ونماذج مفتوحة المصدر موثقة بروابطها وتراخيصها دون نسخ محتوى محمي. [مشترك | مفصل | مجاني] [B-K]
 - [x] [skills/build-and-secure.md](skills/build-and-secure.md) — البدء والبناء والنشر والأمان: خطوات إنشاء تطبيق ونشر Web وApple وAndroid وتسجيل دخول وPasskeys وتأمين قاعدة البيانات من مصادر رسمية متعددة. [مشترك | مفصل | مجاني] [A-K]
 - [x] [skills/README.md](skills/README.md) — المهارات الإلزامية قبل التنفيذ.
