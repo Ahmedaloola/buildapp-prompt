@@ -62,6 +62,7 @@ This section cannot be cancelled and needs no selection: it activates automatica
 - [x] [skills/github-ideas.md](skills/github-ideas.md) — GitHub project and skill ideas in our wording: final matching, work weight, change card, evaluation matrix, Material, RLS, QA diagnosis. [shared | detailed | free] [B-K]
 - [x] [skills/mistakes-round-two.md](skills/mistakes-round-two.md) — Mistakes round two, 41 mistakes with preventing rules: understanding, questions, design, data, security, publishing, cost. [shared | detailed | free] [A-K]
 - [x] [skills/question-bank-two.md](skills/question-bank-two.md) — Question bank round two, 13 sections: money, notifications, maps, chats, media, owner, statistics, testing, accessibility, sync, backup, security, support. [shared | detailed | free] [B-K]
+- [x] [skills/chatgpt-gaps-two.md](skills/chatgpt-gaps-two.md) — ChatGPT gaps round two: policy engine, state machine, intent translator, independent audit, real non-programmer testing. [shared | detailed | free] [B-K]
 - [x] [skills/open-skills-sources.md](skills/open-skills-sources.md) — Open-source Skills and models documented with links and licenses, without copying protected content. [shared | detailed | free] [B-K]
 - [x] [skills/build-and-secure.md](skills/build-and-secure.md) — Start, build, publish, and secure: creating an app, publishing Web, Apple, and Android, sign-in and Passkeys, and database security from multiple official sources. [shared | detailed | free] [A-K]
 - [x] [skills/README.md](skills/README.md) — mandatory skills before execution.
